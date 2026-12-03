@@ -1,0 +1,7 @@
+metric,our_sft_all200_invalid_zero,paper_cold_start,reported_number_delta_vs_cold_start,paper_sarl,reported_number_delta_vs_sarl,comparability
+text_quality,5.535,6.74,-1.205,7.32,-1.785,different test sets/judges/stages; reported-number differences only
+image_quality,5.72,7.11,-1.39,7.6,-1.88,different test sets/judges/stages; reported-number differences only
+layout_composition,4.685,6.7,-2.015,7.44,-2.755,different test sets/judges/stages; reported-number differences only
+instruction_adherence,5.58,6.64,-1.06,7.38,-1.8,different test sets/judges/stages; reported-number differences only
+aesthetics_impact,5.035,6.64,-1.605,7.29,-2.255,different test sets/judges/stages; reported-number differences only
+overall,5.311,6.76,-1.449,7.41,-2.099,different test sets/judges/stages; reported-number differences only

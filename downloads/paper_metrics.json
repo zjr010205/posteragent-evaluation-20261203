@@ -1,0 +1,53 @@
+{
+  "title": "PosterAgent: Agentic Poster Generation via Stage-Aware Reinforcement Learning",
+  "url": "https://openreview.net/pdf?id=ehKGFkxIo7",
+  "table": "Table 1",
+  "pdf_page": 7,
+  "benchmark": "PosterAgent-Test（论文原始 200 条留出测试）",
+  "evaluator": "GPT-5",
+  "source_kind": "Values transcribed from the paper's Table 1; not locally reproduced model outputs",
+  "models": {
+    "base": {
+      "name": "Qwen3-VL-8B",
+      "stage": "论文未训练基座",
+      "scores": {
+        "text_quality": 5.06,
+        "image_quality": 6.04,
+        "layout_composition": 4.74,
+        "instruction_adherence": 4.77,
+        "aesthetics_impact": 4.76
+      },
+      "overall": 5.08
+    },
+    "cold_start": {
+      "name": "PosterAgent (Cold-Start)",
+      "stage": "论文 SFT 阶段",
+      "scores": {
+        "text_quality": 6.74,
+        "image_quality": 7.11,
+        "layout_composition": 6.7,
+        "instruction_adherence": 6.64,
+        "aesthetics_impact": 6.64
+      },
+      "overall": 6.76
+    },
+    "sarl": {
+      "name": "PosterAgent",
+      "stage": "论文完整 SFT + SARL",
+      "scores": {
+        "text_quality": 7.32,
+        "image_quality": 7.6,
+        "layout_composition": 7.44,
+        "instruction_adherence": 7.38,
+        "aesthetics_impact": 7.29
+      },
+      "overall": 7.41
+    }
+  },
+  "comparability": "Different test instructions, judges, image services and training stages. Differences are differences between reported numbers, not controlled estimates of model performance gaps.",
+  "paper_model_run_in_this_project": false,
+  "publication_url": "https://proceedings.mlr.press/v306/yu26br.html",
+  "source_pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/yu26br/yu26br.pdf",
+  "source_pdf_sha256": "bacb60131f18df9f1ee716b802bfbf48fcb49a440fab1532aa6d91bb26f0ddd2",
+  "source_version": "项目存档的 PMLR 正式版，Table 1，第 7 页"
+}

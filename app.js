@@ -7,11 +7,11 @@
   const labels = {text_quality:'文字质量',image_quality:'图片质量',layout_composition:'布局构图',instruction_adherence:'需求遵循',aesthetics_impact:'整体美观'};
   const issueLabels = {excessive_empty_space:'留白过大',weak_hierarchy:'信息层次弱',low_contrast:'对比不足',text_occlusion:'文字遮挡',missing_required_content:'内容遗漏',wrong_visual_style:'风格偏离',misalignment:'对齐不佳',decorative_clutter:'装饰杂乱',text_too_small:'文字过小',image_artifacts:'素材瑕疵'};
   const domainLabels = {'Technology & Innovation':'科技创新','Science & Discovery':'科学探索','History & Culture':'历史文化','Education & Learning':'教育学习','Art & Creativity':'艺术创意','Business & Finance':'商业金融','Lifestyle & Hobbies':'生活兴趣'};
-  const modelLabels = {base:'原始模型',trained:'训练后模型'};
+  const modelLabels = {base:'训练前基座',trained:'我们训练后'};
   const modelNames = {base:'Qwen3-VL-8B-Instruct',trained:'posterAgent_v0'};
   const turnLabels = ['首稿','第一次修改','第二次修改','最终稿'];
   const allCases = [data.live, ...data.cases];
-  let selected = data.live;
+  let selected = data.cases[0];
   let turn = 3;
   let view = 'side';
   let page = 0;
@@ -20,7 +20,7 @@
   const pageSize = 6;
   const presets = [
     ['aurora-live','最新生成 · AURORA'],['d0_m024_v000','技术蓝图 · LEO-SYNC'],
-    ['d0_m024_v009','原始模型胜出'],['d6_m049_v002','修改退步案例'],['d5_m031_v006','训练后最高分'],
+    ['d0_m024_v009','训练前基座胜出'],['d6_m049_v002','修改退步案例'],['d5_m031_v006','训练后最高分'],
   ];
 
   function initializeMetrics() {
@@ -37,23 +37,23 @@
       const values = c.matched_final_dimensions;
       return `<div class="dimension-row"><span class="dimension-name">${label}</span><div class="dimension-bars">${['base','trained'].map(m=>`<div class="bar-track ${m}" style="--bar:${values[m][key]/9*100}%" aria-label="${modelLabels[m]}${label} ${fmt(values[m][key])}分"><i class="bar-fill ${m}"></i><b>${fmt(values[m][key])}</b></div>`).join('')}</div></div>`;
     }).join('');
-    const verdicts = [['trained','训练后胜出','#279974'],['base','原始模型胜出','#8497b0'],['tie','平局','#c6cdd2'],['order_sensitive','顺序敏感','#c69954']];
+    const verdicts = [['trained','训练后胜出','#279974'],['base','训练前基座胜出','#8497b0'],['tie','平局','#c6cdd2'],['order_sensitive','顺序敏感','#c69954']];
     $('blind-chart').innerHTML = `<div class="stacked-bar" aria-label="80组盲评结果">${verdicts.map(([key,label,color])=>`<i style="width:${c.visual_blind_verdicts[key]/80*100}%;background:${color}" title="${label} ${c.visual_blind_verdicts[key]}组"></i>`).join('')}</div><div class="blind-legend">${verdicts.map(([key,label,color])=>`<span><i class="legend-dot" style="background:${color}"></i>${label}<strong>${c.visual_blind_verdicts[key]}</strong></span>`).join('')}</div>`;
     const rows = [
-      ['可解析出设计元素的 JSON 动作',`${b.json_valid_actions}/800（41%）`,`${t.json_valid_actions}/800（100%）`],
-      ['完整有效动作',`${b.valid_actions}/800`,`${t.valid_actions}/800`],
-      ['结构有效的最终海报',`${b.final_valid}/200（40%）`,`${t.final_valid}/200（99.5%）`],
-      ['首稿均分，失败计 0',fmt(b.quality_by_turn[0],3),fmt(t.quality_by_turn[0],3)],
-      ['最终均分，失败计 0',fmt(b.final_score,3),fmt(t.final_score,3)],
-      ['同一批有效配对最终均分',fmt(c.matched_final_means.base,4),fmt(c.matched_final_means.trained,4)],
-      ['本标准下最终五维均分 ≥7','0/200','0/200'],
-      ['修改后提升 / 持平 / 下降',`${b.refinement_improved} / ${b.refinement_tied} / ${b.refinement_regressed}`,`${t.refinement_improved} / ${t.refinement_tied} / ${t.refinement_regressed}`],
-      ['动作生成被长度上限截断',`${b.truncated_actions}/800`,`${t.truncated_actions}/800`],
-      ['动作生成 token 总数',b.tokens.toLocaleString(),t.tokens.toLocaleString()],
+      ['可解析出设计元素的 JSON 动作',`${b.json_valid_actions}/800（41%）`,`${t.json_valid_actions}/800（100%）`,'+472 次 / +59.0 个百分点'],
+      ['完整有效动作',`${b.valid_actions}/800`,`${t.valid_actions}/800`,'+475 次 / +59.375 个百分点'],
+      ['结构有效的最终海报',`${b.final_valid}/200（40%）`,`${t.final_valid}/200（99.5%）`,'+119 张 / +59.5 个百分点'],
+      ['首稿均分，失败计 0',fmt(b.quality_by_turn[0],3),fmt(t.quality_by_turn[0],3),signed(t.quality_by_turn[0]-b.quality_by_turn[0])],
+      ['最终均分，失败计 0',fmt(b.final_score,3),fmt(t.final_score,3),signed(t.final_score-b.final_score)],
+      ['同一批有效配对最终均分',fmt(c.matched_final_means.base,4),fmt(c.matched_final_means.trained,4),signed(c.matched_final_means.trained-c.matched_final_means.base)],
+      ['本标准下最终五维均分 ≥7','0/200','0/200','0'],
+      ['修改后提升 / 持平 / 下降',`${b.refinement_improved} / ${b.refinement_tied} / ${b.refinement_regressed}`,`${t.refinement_improved} / ${t.refinement_tied} / ${t.refinement_regressed}`,'+37 / −74 / +37'],
+      ['动作生成被长度上限截断',`${b.truncated_actions}/800`,`${t.truncated_actions}/800`,'−7 次'],
+      ['动作生成 token 总数',b.tokens.toLocaleString(),t.tokens.toLocaleString(),'+135,423（约 +16.6%）'],
     ];
     $('metrics-table').innerHTML = rows.map(row=>`<tr>${row.map((value,i)=>`<${i?'td':'th'} scope="${i?'col':'row'}">${esc(value)}</${i?'td':'th'}>`).join('')}</tr>`).join('');
     const protocol = [
-      ['原始模型',modelNames.base],['训练后模型',modelNames.trained+' · 3 epochs / 276 步 SFT'],
+      ['训练前基座',modelNames.base],['我们训练后的模型',modelNames.trained+' · 3 epochs / 276 步 SFT'],
       ['SFT 数据','2,944 条四轮专家轨迹 / 11,776 条动作样本'],['共同设置','相同提示词、processor、采样参数与生图服务'],
       ['采样','temperature 1.0 / top_p 0.95 / max_tokens 8192'],
       ['素材 / 裁判','Gemini 3.1 Flash Image / Gemini 3.1 Pro Preview'],
@@ -63,6 +63,41 @@
     $('protocol-list').innerHTML = protocol.map(([a,b])=>`<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join('');
     renderDomainChart();
     renderRoundChart();
+    renderPaperComparison();
+  }
+
+  function signed(value, digits=3) { return `${value>0?'+':''}${fmt(value,digits)}`; }
+
+  function renderPaperComparison() {
+    const p=data.paper.models,t=data.metrics.trained;
+    const cards=[['论文：未训练基座','Qwen3-VL-8B',p.base.overall,'原文 Table 1 · GPT-5 评分'],['论文：Cold-Start','监督微调 SFT',p.cold_start.overall,'阶段上更接近我们目前的模型'],['论文：完整 PosterAgent','SFT + SARL',p.sarl.overall,'包含强化学习阶段'],['我们：posterAgent_v0','SFT · 自建 200 条测试',t.final_score,'失败计 0 · Gemini 3.1 Pro Preview']];
+    $('paper-model-cards').innerHTML=cards.map(([title,stage,value,note],i)=>`<article class="paper-model-card ${i===3?'ours':''}"><h3>${esc(title)}</h3><p>${esc(stage)}</p><strong>${fmt(value,i===3?3:2)}</strong><span>${esc(note)}</span></article>`).join('');
+    const rows=[...Object.entries(labels),['overall','总体均分']];
+    $('paper-metrics-table').innerHTML=rows.map(([key,label])=>{
+      const ours=key==='overall'?t.final_score:t.final_dimensions_valid_only[key]*t.final_valid_rate;
+      const cold=key==='overall'?p.cold_start.overall:p.cold_start.scores[key];
+      const sarl=key==='overall'?p.sarl.overall:p.sarl.scores[key];
+      return `<tr${key==='overall'?' class="total-row"':''}><th scope="row">${label}</th><td class="our-value">${fmt(ours,3)}</td><td>${fmt(cold)}</td><td class="paper-delta">${signed(ours-cold)}</td><td>${fmt(sarl)}</td><td class="paper-delta">${signed(ours-sarl)}</td></tr>`;
+    }).join('');
+    $('paper-gap-note').textContent=`总体报告数值差：我们 − 论文 Cold-Start = ${signed(t.final_score-p.cold_start.overall)}；我们 − 论文完整 SARL = ${signed(t.final_score-p.sarl.overall)}。这些差值不是同条件性能差。论文数据据项目存档的 PMLR 正式版 Table 1（第 7 页）；维度按名称对应展示，评分细则也有差异。`;
+  }
+
+  function renderCaseScores() {
+    const isLive=selected.id==='aurora-live';
+    $('case-score-heading').textContent=`本组海报的逐项评分差异 · ${turnLabels[turn]}`;
+    if(isLive){
+      $('case-score-note').textContent='这组 AURORA 是独立新生成示例，未调用裁判评分，也不纳入 200 条测试统计。';
+      $('case-score-table').innerHTML='<div class="unscored-note">两张实际海报可直接查看；本组评分与差值均为“未评分”。切换到 LEO-SYNC 或其他测试案例，可查看真实五维分数。</div>';
+      return;
+    }
+    $('case-score-note').textContent='独立裁判 Gemini 3.1 Pro Preview 的评分，并非生成模型自报；各维度 1–9 分。无效动作没有五维评分，显示“—”，综合均分按规则记 0。差值 = 我们训练后 − 训练前基座。';
+    const rows=[...Object.entries(labels),['overall','五维均分']].map(([key,label])=>{
+      const values=['base','trained'].map(m=>{const r=selected.models[m];return key==='overall'?r.scores[turn]:(r.turns[turn].valid?r.turns[turn].dimensions[key]:null);});
+      const delta=values.includes(null)?null:values[1]-values[0];
+      const display=value=>value===null?'—（未评分）':fmt(value,key==='overall'?1:0);
+      return `<tr><th scope="row">${label}</th><td>${display(values[0])}</td><td>${display(values[1])}</td><td class="${delta>0?'positive-delta':delta<0?'negative-delta':''}">${delta===null?'—':signed(delta,1)}</td></tr>`;
+    }).join('');
+    $('case-score-table').innerHTML=`<div class="table-scroll"><table><thead><tr><th>指标</th><th>训练前基座</th><th>我们训练后</th><th>差值</th></tr></thead><tbody>${rows}</tbody></table></div>`;
   }
 
   function renderDomainChart() {
@@ -75,7 +110,7 @@
     const x = [42,162,282,402], y = v => 221-v/9*184;
     const ticks = [0,3,6,9].map(v=>`<line x1="34" x2="416" y1="${y(v)}" y2="${y(v)}" stroke="#eaf0f2"/><text x="19" y="${y(v)+4}" font-size="10" text-anchor="middle" fill="#a1adb5">${v}</text>`).join('');
     const lines = ['base','trained'].map(m=>{const values=data.metrics[m].quality_by_turn,color=m==='base'?'#8497b0':'#279974';return `<polyline fill="none" stroke="${color}" stroke-width="2.5" points="${values.map((v,i)=>`${x[i]},${y(v)}`).join(' ')}"/>${values.map((v,i)=>`<circle cx="${x[i]}" cy="${y(v)}" r="4" fill="white" stroke="${color}" stroke-width="2"><title>${modelLabels[m]} · ${turnLabels[i]}：${fmt(v,3)}</title></circle><text x="${x[i]}" y="${y(v)-12}" text-anchor="middle" fill="${color}" font-size="10">${fmt(v,2)}</text>`).join('')}`;}).join('');
-    $('round-chart').innerHTML = `<svg viewBox="0 0 440 264" role="img" aria-label="原始模型1.827到1.845分；训练后模型5.286到5.311分，三轮修改净提升很小">${ticks}${lines}${['首稿','修改 1','修改 2','最终稿'].map((v,i)=>`<text x="${x[i]}" y="250" fill="#8b99a3" font-size="10" text-anchor="middle">${v}</text>`).join('')}</svg>`;
+    $('round-chart').innerHTML = `<svg viewBox="0 0 440 264" role="img" aria-label="训练前基座1.827到1.845分；我们训练后的模型5.286到5.311分，三轮修改净提升很小">${ticks}${lines}${['首稿','修改 1','修改 2','最终稿'].map((v,i)=>`<text x="${x[i]}" y="250" fill="#8b99a3" font-size="10" text-anchor="middle">${v}</text>`).join('')}</svg>`;
   }
 
   function titleOf(c) {
@@ -89,7 +124,7 @@
     if(c.id==='aurora-live') return {label:'独立新生成 · 未评分',className:'neutral',detail:'本次使用相同的几何海报 Prompt、采样设置与三次修改。该案例不计入 200 条测试统计。'};
     const v=c.pair_verdict;
     if(c.pair_kind!=='visual_blind') return {label:v==='tie'?'双方最终动作无效':'动作有效性判定',className:'neutral',detail:'至少一方最终动作无效，结果按动作有效性自动判定，未进行最终图像盲评。'};
-    const map={trained:['图像盲评 · 训练后胜','', 'A/B 与 B/A 两次盲评均选择训练后模型。'],base:['图像盲评 · 原始模型胜','base-win','A/B 与 B/A 两次盲评均选择原始模型。'],tie:['图像盲评 · 平局','neutral','两次盲评均未判断出明确优劣。'],order_sensitive:['盲评顺序敏感','amber','交换展示顺序后，裁判结果不一致，不判稳定胜出。']};
+    const map={trained:['图像盲评 · 训练后胜','', 'A/B 与 B/A 两次盲评均选择我们训练后的模型。'],base:['图像盲评 · 训练前基座胜','base-win','A/B 与 B/A 两次盲评均选择训练前基座。'],tie:['图像盲评 · 平局','neutral','两次盲评均未判断出明确优劣。'],order_sensitive:['盲评顺序敏感','amber','交换展示顺序后，裁判结果不一致，不判稳定胜出。']};
     const [label,className,detail]=map[v];return {label,className,detail};
   }
 
@@ -98,8 +133,10 @@
     const isLive=selected.id==='aurora-live', v=verdict(selected);
     $('case-kicker').textContent=isLive?'LIVE GENERATION / 2026.12.03':`${selected.id} / ${domainLabels[selected.domain]||selected.domain}`;
     $('case-title').textContent=titleOf(selected);
-    $('case-verdict').innerHTML=`<span class="verdict-label">${esc(v.label)}</span>${esc(v.detail)}`;
+    $('case-verdict').innerHTML=`<span class="verdict-label">${isLive?'':'最终稿：'}${esc(v.label)}</span>${esc(v.detail)}${isLive?'':`<p>当前${turnLabels[turn]}均分：基座 ${fmt(selected.models.base.scores[turn],1)} → 我们 ${fmt(selected.models.trained.scores[turn],1)}；差值 ${signed(selected.models.trained.scores[turn]-selected.models.base.scores[turn],1)}。</p>`}`;
     $('case-prompt').textContent=selected.instruction;
+    $('prompt-case-id').textContent=`${selected.id} · 两张海报共同的用户需求`;
+    $('case-system-prompt').textContent=isLive?data.live.system_prompt:data.system_prompt;
     $('case-protocol').textContent=isLive?'首稿 + 三次修改；相同逐轮种子 42/43/44/45；temperature=1，top_p=0.95；1000×1400。仅使用文字与几何元素，没有人工调整或工程修复。':'首稿 + 三次修改；双方共同 processor、提示词、采样设置和生图服务；修改接收自己的截图与渲染告警。事后裁判意见不回流给模型。本次评估没有额外模型重试或工程修复。';
     $('poster-grid').innerHTML=['base','trained'].map(m=>{
       const r=selected.models[m],t=r.turns[turn],score=isLive?'未评分':fmt(r.scores[turn],1)+' / 9';
@@ -111,6 +148,7 @@
       const r=selected.models[m];
       return `<div><h4>${modelLabels[m]}</h4><p>${esc(isLive?'本次用于直观对照，未调用裁判评分。':r.evidence||'最终动作无效，按 0 分统计。')}</p>${r.priority_fix?`<p>优先改进：${esc(r.priority_fix)}</p>`:''}<p class="warning-line">最终渲染告警：${esc(r.warnings.length?r.warnings.join('；'):'无')}</p>${!isLive&&selected.pair_kind==='visual_blind'?`<p class="small">配对盲评说明：${esc(selected.pair_reasons?.[m==='base'?0:1]||'')}</p>`:''}</div>`;
     }).join('');
+    renderCaseScores();
     const canSlide=['base','trained'].every(m=>selected.models[m].turns[turn].valid&&selected.models[m].turns[turn].image);
     const sliderButton=$('view-select').querySelector('[data-view="slider"]');
     sliderButton.disabled=!canSlide;sliderButton.title=canSlide?'':'本轮包含无效动作，请使用并排对比';
@@ -168,7 +206,7 @@
         const t=c.models[m].turns[3];
         return `<button type="button" data-open-case="${esc(c.id)}" aria-label="查看 ${esc(c.id)} ${modelLabels[m]}对比">${t.valid?`<img src="${esc(t.thumb)}" width="500" height="700" loading="lazy" alt="${esc(c.id)} ${modelLabels[m]}最终稿">`:'<div class="mini-invalid"><span>∅</span>最终动作无效<br>本项记 0 分</div>'}</button>`;
       }).join('');
-      return `<article class="gallery-card"><div class="gallery-pair">${images}</div><div class="gallery-content"><div class="gallery-category"><span>${domainLabels[c.domain]} · ${esc(c.id)}</span><span class="verdict-chip ${v.className}">${esc(v.label.replace('图像盲评 · ',''))}</span></div><h3 class="gallery-title">${esc(titleOf(c))}</h3><div class="gallery-scores"><span class="score-pair">原始 <b>${fmt(c.models.base.scores[3],1)}</b><span>→</span>训练后 <b>${fmt(c.models.trained.scores[3],1)}</b></span><button type="button" class="gallery-open" data-open-case="${esc(c.id)}">查看对比 ↗</button></div></div></article>`;
+      return `<article class="gallery-card"><div class="gallery-pair">${images}</div><div class="gallery-content"><div class="gallery-category"><span>${domainLabels[c.domain]} · ${esc(c.id)}</span><span class="verdict-chip ${v.className}">${esc(v.label.replace('图像盲评 · ',''))}</span></div><h3 class="gallery-title">${esc(titleOf(c))}</h3><div class="gallery-scores"><span class="score-pair">基座 <b>${fmt(c.models.base.scores[3],1)}</b><span>→</span>我们 <b>${fmt(c.models.trained.scores[3],1)}</b></span><button type="button" class="gallery-open" data-open-case="${esc(c.id)}">海报 + Prompt + 分差 ↗</button></div><div class="gallery-prompt"><span>对应 Prompt</span><p>${esc(c.instruction)}</p><details><summary>展开完整 Prompt</summary><p>${esc(c.instruction)}</p></details></div></div></article>`;
     }).join('');
     $('page-info').textContent=filtered.length?`显示第 ${page*pageSize+1}–${Math.min((page+1)*pageSize,filtered.length)} 条`:'显示 0 条';
     $('page-number').textContent=`${page+1} / ${pages}`;$('prev-page').disabled=page===0;$('next-page').disabled=page>=pages-1;
