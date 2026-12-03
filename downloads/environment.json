@@ -1,0 +1,16 @@
+{
+  "python": "3.11.6",
+  "torch": "2.6.0+cu118",
+  "transformers": "4.57.1",
+  "cuda_runtime": "11.8",
+  "gpu_hardware": [
+    "0, NVIDIA A100-SXM4-40GB, 40536 MiB, 470.239.06",
+    "1, NVIDIA A100-SXM4-40GB, 40536 MiB, 470.239.06",
+    "2, NVIDIA A100-SXM4-40GB, 40536 MiB, 470.239.06",
+    "3, NVIDIA A100-SXM4-40GB, 40536 MiB, 470.239.06",
+    "4, NVIDIA A100-SXM4-40GB, 40536 MiB, 470.239.06",
+    "5, NVIDIA A100-SXM4-40GB, 40536 MiB, 470.239.06",
+    "6, NVIDIA A100-SXM4-40GB, 40536 MiB, 470.239.06",
+    "7, NVIDIA A100-SXM4-40GB, 40536 MiB, 470.239.06"
+  ]
+}

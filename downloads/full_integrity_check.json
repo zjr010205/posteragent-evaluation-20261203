@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "checked_at_utc": "2026-12-03T09:56:04.022171+00:00",
+  "test_sha256": "79c88a3804bcfd5f2b28334ca735bc31fdde0165afd0fb81f9bd134e229995ed",
+  "unique_cases": 200,
+  "trajectories": 400,
+  "cached_actions_and_turn_scores": 1600,
+  "relative_comparisons": 400,
+  "blind_order_comparisons": 400,
+  "png_sha256_and_decoding_verified": 1128,
+  "valid_actions": 1115,
+  "csv_rows": 200,
+  "checks": [
+    "frozen test hash and exact case coverage",
+    "cached action text equality",
+    "turn and summary score equality",
+    "image SHA256 and PNG integrity",
+    "score/validity consistency",
+    "comparison task completeness"
+  ]
+}

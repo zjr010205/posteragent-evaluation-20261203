@@ -1,0 +1,8 @@
+{
+  "case_count": 200,
+  "live_example_count": 1,
+  "valid_turns": 1123,
+  "source_test_sha256": "79c88a3804bcfd5f2b28334ca735bc31fdde0165afd0fb81f9bd134e229995ed",
+  "images": "Preview images are proportion-preserving WebP exports. Live example also includes exact PNG originals.",
+  "source_summary_sha256": "1ae9b533e1ad93c7de0327ee1aea53b7c85ec718e26f785c981bd23a845df52e"
+}

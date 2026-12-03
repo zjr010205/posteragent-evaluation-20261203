@@ -1,0 +1,76 @@
+{
+  "passed": true,
+  "selection": "4 seeded random cases among currently completed paired trajectories",
+  "case_ids": [
+    "d4_m050_v001",
+    "d1_m005_v004",
+    "d0_m024_v003",
+    "d4_m090_v004"
+  ],
+  "results": [
+    {
+      "model": "base",
+      "case_id": "d4_m050_v001",
+      "turns": 4,
+      "actual_feedback_images_verified": 0,
+      "cached_actions_exact": true,
+      "actor_context_fingerprints_match": true
+    },
+    {
+      "model": "trained",
+      "case_id": "d4_m050_v001",
+      "turns": 4,
+      "actual_feedback_images_verified": 5,
+      "cached_actions_exact": true,
+      "actor_context_fingerprints_match": true
+    },
+    {
+      "model": "base",
+      "case_id": "d1_m005_v004",
+      "turns": 4,
+      "actual_feedback_images_verified": 5,
+      "cached_actions_exact": true,
+      "actor_context_fingerprints_match": true
+    },
+    {
+      "model": "trained",
+      "case_id": "d1_m005_v004",
+      "turns": 4,
+      "actual_feedback_images_verified": 5,
+      "cached_actions_exact": true,
+      "actor_context_fingerprints_match": true
+    },
+    {
+      "model": "base",
+      "case_id": "d0_m024_v003",
+      "turns": 4,
+      "actual_feedback_images_verified": 5,
+      "cached_actions_exact": true,
+      "actor_context_fingerprints_match": true
+    },
+    {
+      "model": "trained",
+      "case_id": "d0_m024_v003",
+      "turns": 4,
+      "actual_feedback_images_verified": 5,
+      "cached_actions_exact": true,
+      "actor_context_fingerprints_match": true
+    },
+    {
+      "model": "base",
+      "case_id": "d4_m090_v004",
+      "turns": 4,
+      "actual_feedback_images_verified": 0,
+      "cached_actions_exact": true,
+      "actor_context_fingerprints_match": true
+    },
+    {
+      "model": "trained",
+      "case_id": "d4_m090_v004",
+      "turns": 4,
+      "actual_feedback_images_verified": 5,
+      "cached_actions_exact": true,
+      "actor_context_fingerprints_match": true
+    }
+  ]
+}

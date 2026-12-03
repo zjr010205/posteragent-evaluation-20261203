@@ -1,0 +1,1242 @@
+{
+  "evaluation_scope": "all 200 frozen test briefs, fresh generations for both models",
+  "cases": [
+    {
+      "id": "d0_m024_v000",
+      "meta_id": "d0_m024",
+      "domain": "Technology & Innovation",
+      "instruction": "Create a vertical poster for 'LEO-SYNC 2027: Orbital Traffic & Debris Summit' aimed at orbital dynamicists, satellite engineers, and space flight controllers. The summit meets October 14–16, 2027, at the Aerospace Hall in Toulouse, France, to establish universal collision-avoidance corridors and autonomous de-orbiting standards. Design the poster in a technical blueprint style using deep navy blue, cyan line art, and crisp white typography. The visual centerpiece must be an orthographic projection of Earth enveloped by concentric orbital altitude bands (200 km to 2,000 km) and vector trajectories of illustrative debris clusters. Organize the content with technical hierarchy: bold title at top, altitude-coded agenda in the center, and registration details (register@leo-sync2027.example.com) structured in a clean monospaced telemetry footer."
+    },
+    {
+      "id": "d0_m024_v001",
+      "meta_id": "d0_m024",
+      "domain": "Technology & Innovation",
+      "instruction": "Design an authoritative vertical conference poster announcing the 'Geneva Accord for Orbital Clearance 2027', an international summit held November 3–5, 2027, at the Palais des Nations. The meeting convenes global space agencies and diplomats to finalize binding legal treaties on low Earth orbit traffic priority and mandatory derelict satellite retrieval. The visual aesthetic should be diplomatic and minimalist, utilizing an off-white background, deep charcoal typography, and muted gold foil accents. Feature an elegant central motif of interlocking metallic elliptical rings encircling a stylized Earth silhouette, symbolizing sovereign coordination. Display clear hierarchy: formal serif header, three concise agenda pillars in balanced columns, and a refined bottom bar listing credentialing protocols via secretariat@orbitalaccord2027.example.com."
+    },
+    {
+      "id": "d0_m024_v002",
+      "meta_id": "d0_m024",
+      "domain": "Technology & Innovation",
+      "instruction": "Generate a dynamic vertical poster for 'Orbital Grid 2027: LEO Congestion & Remediation Forum', scheduled for September 21–23, 2027, in Tokyo. Targeted at commercial constellation operators and robotics startups, the forum addresses autonomous rendezvous maneuvers and active harpoon and net debris removal technologies. Utilize a dark-mode industrial aesthetic with pitch black, vivid safety orange, and laser cyan. The artwork should depict a stylized orbital perspective showing a robotic remediation chaser closing in on defunct space junk with targeting reticles and telemetry readouts. Use bold, condensed sans-serif typography for high contrast. Prominently feature the dates, location, and key panels across diagonal layout bands, concluding with delegate access information via summit@orbitalgrid2027.example.com."
+    },
+    {
+      "id": "d0_m024_v003",
+      "meta_id": "d0_m024",
+      "domain": "Technology & Innovation",
+      "instruction": "Produce a retro-futuristic vertical poster announcing 'Project Clear Orbit: The 2027 Global Assembly', happening May 18–20, 2027, at the Darmstadt Space Operations Centre. The consortium unites global researchers and mission designers to standardize space traffic flight plans and space tug clearance protocols. The design must channel mid-century Swiss modernism merged with space-age optimism, using warm cream paper tone, vermilion red, petrol blue, and mustard yellow. Illustrate overlapping geometric vector arcs representing planetary orbits and crossing debris zones above a bold graphic globe. Employ strong, left-aligned grotesque sans-serif fonts with generous negative space. Feature session topics in numbered modules and include RSVP instructions at clearorbit@spaceops2027.example.com in the bottom margin."
+    },
+    {
+      "id": "d0_m024_v004",
+      "meta_id": "d0_m024",
+      "domain": "Technology & Innovation",
+      "instruction": "Design an ecological, high-concept vertical poster for the 'Orbital Stewardship Council 2027', convening July 8–10, 2027, in Vancouver, Canada. The international forum focuses on planetary environmental protection in low Earth orbit, establishing debris mitigation baselines and sustainable de-orbit propulsion rules. The tone must feel pristine, urgent, and serene, using pearlescent white, deep space graphite, and vibrant aurora teal. Visuals should show a delicate curve of Earth's atmosphere at the bottom, from which a swirling cloud of fragmented space debris dissolves into clean geometric light trails toward deep space. Set the title in an ultra-clean, tracked sans-serif across the upper third, followed by dates, key discussion tracks, and contact details (info@orbitalstewardship2027.example.com) aligned flush right."
+    },
+    {
+      "id": "d0_m024_v005",
+      "meta_id": "d0_m024",
+      "domain": "Technology & Innovation",
+      "instruction": "Create a vertical poster with a command-center dashboard aesthetic for the 'LEO Transit & Debris Mitigation Conclave', taking place August 24–26, 2027, in Singapore. Targeting satellite fleet directors and defense space liaisons, the meeting focuses on real-time ephemeris sharing and active laser-nudging protocols for hazardous orbital debris. The color scheme features obsidian black, radar phosphor green, and cold steel gray. The central visual should be a wireframe 3D globe crisscrossed by high-density orbital tracks, complete with range rings and illustrative collision probability heatmaps. Arrange text with an operational layout: stark military-style headers, tabular symposium tracks for traffic rights and kinetic disposal, and an official verification prompt directing delegates to ops@leoconclave2027.example.com at the base."
+    },
+    {
+      "id": "d0_m024_v006",
+      "meta_id": "d0_m024",
+      "domain": "Technology & Innovation",
+      "instruction": "Design a striking, typographically driven vertical poster for 'TRAFFIC / DEBRIS : LEO 2027', the International Aerospace Consortium convention held June 15–17, 2027, in Zurich, Switzerland. The conference establishes mandatory right-of-way conventions and tethered capture requirements for orbital debris. Embody a stark International Typographic Style: pure white background, jet black ink, and a single accent of fluorescent hazard red. Divide the layout along a strict asymmetrical six-column grid. Dominate the upper half with oversized, tightly kerned sans-serif typography that contrasts the words 'TRAFFIC' and 'DEBRIS'. Below, set detailed agenda modules detailing slot allocation policies and active removal mandates in crisp micro-typography, ending with venue credentials and registration via portal.leo2027.example.com."
+    },
+    {
+      "id": "d0_m024_v007",
+      "meta_id": "d0_m024",
+      "domain": "Technology & Innovation",
+      "instruction": "Produce a cinematic vertical poster announcing 'Ascent & Remediation: The 2027 LEO Accord', meeting December 1–3, 2027, in Cape Canaveral, Florida. The summit brings together launch providers and salvage contractors to ratify launch-slot scheduling algorithms and commercial debris-bounty frameworks. The aesthetic should be monumental and photographic, showing a high-contrast view of low Earth orbit: the brilliant curve of Earth lit by a hard solar rim light, contrasted against a robotic capture drone extending an articulated arm toward an abandoned upper-stage booster. The title should span the lower third in polished metallic titanium lettering, supported by legible glowing sub-text detailing keynote sessions, plenary debates, and registration inquiries via consortium@leoaccord2027.example.com."
+    },
+    {
+      "id": "d0_m024_v008",
+      "meta_id": "d0_m024",
+      "domain": "Technology & Innovation",
+      "instruction": "Craft an abstract constructivist vertical poster for the 'Kessler Reduction Consortium: Paris 2027', convening April 12–14, 2027, at the Cité des Sciences. The conference convenes aerospace navigators and roboticists to design collision-chain prevention frameworks and active debris sweep architectures in dense orbital shells. Use a tactile matte palette of raw sand beige, cobalt blue, and cadmium scarlet. Compose the visual with dynamic intersecting diagonals: bold printed lines that slice across an off-center circle, visualizing orbital trajectories and critical deflection points. The title and dates should be set diagonally along trajectory vectors in sharp geometric type, while formal session lists and RSVP contact info (paris@kesslerconsortium2027.example.com) remain anchored horizontally at the bottom."
+    },
+    {
+      "id": "d0_m024_v009",
+      "meta_id": "d0_m024",
+      "domain": "Technology & Innovation",
+      "instruction": "Design an executive corporate-tech vertical poster for the 'Global Space Traffic Management Summit 2027', running October 5–7, 2027, at the Marina Bay Sands Convention Centre. The assembly gathers aerospace CEOs, national regulators, and underwriters to negotiate global orbital liability laws and certified commercial junk-sweeper requirements. The visual style is premium enterprise: midnight blue background, brushed platinum accents, and glowing cyan glassmorphism panels. The top section showcases delicate digital ribbons tracing organized satellite flow-fields around a dark Earth globe. The bottom half organizes keynotes, roundtable schedules, and sponsor badges into translucent structured cards. Set the typography in an authoritative modern sans-serif, concluding with delegate ticketing via summit@globalstm2027.example.com."
+    },
+    {
+      "id": "d1_m005_v000",
+      "meta_id": "d1_m005",
+      "domain": "Science & Discovery",
+      "instruction": "Design a vintage botanical-plate style vertical poster titled 'The Wood Wide Web: Subterranean Commonwealth'. Target natural history museum visitors with an educational, archival aesthetic. The layout should present an intricate 19th-century style cross-section: above, mature Paper Birch and Douglas Fir stand side-by-side; below, an expansive, hand-etched network of mycorrhizal hyphae binds their root systems together. Include labeled callouts indicating the transfer of carbon, nitrogen, and phosphorus between species. At the footer, provide exhibition details: 'On Display at Linnaean Hall, November 12 – December 20, 2027 | Inquiries: linnaean-exhibits.example.com'. Use an aged parchment background, sepia linework, olive green foliage, and burnt-copper mineral arrows. Typography must combine elegant serif display headings with neat, copperplate script for anatomical labels."
+    },
+    {
+      "id": "d1_m005_v001",
+      "meta_id": "d1_m005",
+      "domain": "Science & Discovery",
+      "instruction": "Create a dark-mode, bio-digital vertical poster titled 'PROTOCOL: MYCELIUM' for a speculative science and technology symposium. The target audience is computational biologists and bio-hackers. Feature a central graphic treating forest soil as a living mainframe: glowing, fiber-optic fungal filaments weave between the root nodes of diverse trees, pulsing with data-like bio-signals. Key copy: 'Peer-to-peer nutrient routing and chemical distress signaling across diverse forest species. Nature's original distributed network.' Include date and access information: 'Apex BioCenter, October 8, 2027 | Live Stream: mycelium-protocol.example.com'. Employ a high-contrast palette of charcoal black, bioluminescent cyan, vivid fungal magenta, and electric white. Use a clean, modern monospaced typeface with sharp geometric grid markers along the poster margins."
+    },
+    {
+      "id": "d1_m005_v002",
+      "meta_id": "d1_m005",
+      "domain": "Science & Discovery",
+      "instruction": "Produce a minimalist Swiss-style vertical academic poster titled 'Symbiosis Underground' for university biology departments. Use a rigorous asymmetrical grid with generous negative space. The upper third features the stark black title and a short explanatory paragraph: 'Arbuscular and ectomycorrhizal fungi form vast subsurface conduits, dynamically redistributing carbon and mineral nutrients across deciduous and conifer canopies.' The middle section illustrates an illustrative abstract vector schematic showing conceptual bidirectional flow of water and phosphorus between Beech and Scots Pine. The lower third lists: 'Forest Ecology Lecture Series | Speaker: Dr. Aris Thorne | March 15, 2027 | Nordic Science Institute | info@nordicscience.example.com'. Use an off-white background with a restricted palette of deep forest green, charcoal gray, and vivid vermilion accent lines."
+    },
+    {
+      "id": "d1_m005_v003",
+      "meta_id": "d1_m005",
+      "domain": "Science & Discovery",
+      "instruction": "Design a whimsical, storybook-style vertical educational poster titled 'Whispering Roots & The Fungal Highway', aimed at elementary school students and visiting families. The illustration should feature a warm, subterranean cutaway where friendly illustrated root tips touch glowing mycorrhizal threads, sharing baskets of sugars and water droplets between an elder Oak and a shaded baby Sapling. Feature engaging copy in rounded, accessible lettering: 'Trees don't compete—they share! Underground fungal helpers carry food and warning messages throughout the entire forest.' Include event copy at the base: 'Join Earth Explorers Weekend, May 22–23, 2027, at Fernwood Nature Reserve. Register at fernwood-wild.example.com'. Use rich soil browns, mossy greens, sky blues, and warm honey yellows in a painterly gouache style."
+    },
+    {
+      "id": "d1_m005_v004",
+      "meta_id": "d1_m005",
+      "domain": "Science & Discovery",
+      "instruction": "Draft a vertical advocacy poster titled 'No Tree Stands Alone' for a forestry conservation summit. The target audience includes conservationists, foresters, and environmental policy planners. The visual composition uses a dramatic split view: the upper quarter shows a vibrant, mixed-species old-growth canopy in dappled daylight, while the lower three-quarters plunges into deep, textural soil revealing a hyper-dense, complex root-fungal matrix. Bold editorial typography states: 'Clear-cutting destroys more than timber. It severs the ancient fungal communication network that keeps diverse forests resilient.' Include event info: 'Pacific Forest Legacy Forum | October 14, 2027 | Portland, OR | council@cascadeforest.example.com'. Apply a moody, documentary-inspired color scheme of deep umber, slate gray, pine green, and warm sunlight ochre."
+    },
+    {
+      "id": "d1_m005_v005",
+      "meta_id": "d1_m005",
+      "domain": "Science & Discovery",
+      "instruction": "Create a sleek, modern gallery exhibition vertical poster titled 'HYPHA: The Invisible Architecture' for a contemporary bio-art installation. Target an art-and-science gallery audience using an abstract generative design style. Fill the central canvas with an intricate, web-like pattern of delicate micro-lines mimicking fungal mycelia branching outward from tree root hubs, printed in reflective metallic bronze over matte deep indigo paper. Typography should be understated, set in a lightweight grotesque sans-serif. Key text reads: 'Mapping the communal underground dialogues of temperate forests. Carbon, minerals, and collective survival.' Footer text reads: 'Exhibition runs April 3 – May 30, 2027 | Gallery 104, London | Details at gallery104.example.com'. Keep the layout strictly aligned, contemplative, and uncluttered."
+    },
+    {
+      "id": "d1_m005_v006",
+      "meta_id": "d1_m005",
+      "domain": "Science & Discovery",
+      "instruction": "Design a retro 1930s WPA-style national park vertical poster titled 'Beneath the Old Growth: Nature's Secret Grid'. Aimed at outdoor enthusiasts and park visitors, the poster uses simplified bold flat vector shapes and limited colors—rust red, forest green, warm cream, and midnight navy. The visual shows towering redwoods and hemlocks on a mountain ridge, with stylized, geometric subterranean roots seamlessly linked by glowing white mycorrhizal strands trading nutrients underground. Key copy reads: 'Discover how ancient trees nurture saplings through underground fungal partnerships.' Add footer text: 'Daily Ranger Talks at Cascade National Monument | Season 2027 | Schedule: park-ranger-tours.example.com'. Use bold, vintage condensed woodblock display type with a textured screen-printed finish across the entire image."
+    },
+    {
+      "id": "d1_m005_v007",
+      "meta_id": "d1_m005",
+      "domain": "Science & Discovery",
+      "instruction": "Produce an academic symposium vertical poster titled 'Inter-Species Resource Translocation via Fungal Networks'. Target botanical researchers and mycologists with an authoritative, data-rich aesthetic. The layout should integrate an electron-microscopy inspired centerfold showing the cellular interface of fungal mantle and cortical root cells, flanked by clean vector diagrams illustrating conceptual source-sink carbon distribution from mature trees to suppressed seedlings. Prominently display key text: '4th Annual Myco-Botanical Symposium | Keynote: Dr. Elena Vance | June 17, 2027 | Zurich BioScience Center'. Include website: 'symposium.example.com'. Use a polished corporate-academic color palette of steel blue, cool gray, bone white, and cadmium yellow data highlights, paired with a reliable geometric sans-serif for clear readability."
+    },
+    {
+      "id": "d1_m005_v008",
+      "meta_id": "d1_m005",
+      "domain": "Science & Discovery",
+      "instruction": "Design a vibrant, modular vertical classroom infographic poster titled 'The Forest Network: How Trees Talk via Fungi' for high school biology classrooms. The poster should be organized into four clear chronological panels: 1. Photosynthesis generates surplus sugar in canopy giants; 2. Mycorrhizal fungi absorb sugar at root tips; 3. Fungi transport vital minerals back to the host; 4. Starved or shaded neighbor species receive emergency nutrients through shared hyphae. Include friendly vector spot illustrations and clear flow arrows. Bottom corner badge reads: 'Apex Science Educational Charts | Curriculum Series 2027 | apexscience.example.com'. Utilize an approachable palette of leafy green, rich loam brown, sky blue, and vibrant amber with bold, legible headings."
+    },
+    {
+      "id": "d1_m005_v009",
+      "meta_id": "d1_m005",
+      "domain": "Science & Discovery",
+      "instruction": "Create a cinematic documentary vertical poster titled 'Understory: The Living Web'. Aimed at independent film and nature festival audiences, the poster features a hyper-atmospheric macro shot aesthetic: fine fungal hyphae glowing with ethereal golden dust as they wrap intimately around fibrous tree roots in dark, damp earth. Atmospheric particles and soft depth-of-field evoke a sense of hidden mystery. The typography is elegant and cinematic, centered vertically. Subtitle copy reads: 'Before language existed, the forest was already connected.' Credit block at bottom reads: 'A Fieldwork Cinema Production | World Premiere: August 14, 2027 | Horizon Film Festival | Tickets & Trailer: understory-doc.example.com'. Palette relies on deep velvety blacks, subterranean dark emerald, and radiant backlit amber."
+    },
+    {
+      "id": "d1_m077_v000",
+      "meta_id": "d1_m077",
+      "domain": "Science & Discovery",
+      "instruction": "Design a vertical academic poster announcing the symposium \"Phosphine in the Haze: Biosignature or Exotic Chemistry?\" hosted by the St. Jude Astrophysics Institute on November 12, 2027. The layout must prominently display a stylized mm-wavelength absorption line (J=1–0 transition) overlaid on a cross-section of Venus's middle cloud deck. Feature dual text columns examining the clash: \"Hypothesis A: Microbially Driven Phosphorus Cycles\" versus \"Hypothesis B: Deep Mantle Volcanism & Photochemical Traps\". Include a footer with registration details at symposium@astro-stjude.example.com. Utilize a technical, restrained visual style with a deep charcoal background, sulfur-yellow schematic data plots, and chalk-white typography. Clear visual hierarchy should place the title at the top, spectral data at the center, and the competing scientific models in balanced lower quadrants."
+    },
+    {
+      "id": "d1_m077_v001",
+      "meta_id": "d1_m077",
+      "domain": "Science & Discovery",
+      "instruction": "Create a vibrant vertical exhibition poster for the Pacific Science Pavilion's feature: \"The Venus Enigma: Signs of Life in Acid Clouds\", running June 4 to October 15, 2027. The central artwork should depict a dramatic cutaway of Venus, contrasting the scorching basalt surface with temperate cloud layers hosting suspended micro-droplets. Include punchy informational callouts: \"Trace Phosphine Detected\", \"Abiotic Volcano Pathways\", and \"Extreme Aerial Ecosystems\". Place ticket information and venue URL (visit.pacificscience.example.com) at the bottom. Use a striking color palette of acid lime, toxic amber, and deep cosmos navy. The typography should blend sleek sans-serif headers with a tactile, retro-modern look, making complex planetary science instantly accessible and thrilling for families and science enthusiasts alike."
+    },
+    {
+      "id": "d1_m077_v002",
+      "meta_id": "d1_m077",
+      "domain": "Science & Discovery",
+      "instruction": "Design a cinematic vertical poster for the documentary feature \"Spectra 1.123: Life Above the Furnace\", premiering September 18, 2027. The visual composition must be atmospheric and minimal, featuring a photorealistic crescent of Venus glowing faintly against pitch-black space, cleaved in two by a stark, glowing laser-like absorption spectrograph line. Headline copy reads: \"A chemical anomaly in the upper atmosphere. Proof of aerial life, or unknown volcanic geology?\" Supporting credits list director Elena Vance and streaming info via cinema.example.com. Employ a moody palette of burnt copper, cold starlight white, and void black, enhanced with subtle photographic grain. Prioritize strong editorial hierarchy with a bold title locked in the lower third, evoking existential mystery and rigorous scientific tension."
+    },
+    {
+      "id": "d1_m077_v003",
+      "meta_id": "d1_m077",
+      "domain": "Science & Discovery",
+      "instruction": "Produce a high-contrast editorial vertical poster for an open debate: \"The Great Cloud Debate: Abiotic Geology vs. Aerial Biospheres\", held at the Cambridge Science Forum on March 25, 2027. The poster requires an asymmetric split-screen layout: the left side in oxidized rust-orange represents \"Unknown Photochemistry & Volcanism,\" while the right side in luminescent teal represents \"Atmospheric Biomarkers.\" Central typography should announce the debate title, flanked by speaker names Dr. Aris Thorne and Dr. Maya Lin. Key body copy highlights: \"Re-evaluating the submillimeter spectral signature in hyper-acidic sulfuric clouds.\" Include RSVP contact: forum@cambridge-sci.example.com. The design aesthetic should be intellectual and typographically driven, utilizing brutalist layout grids, sharp monochrome accents, and clear demarcations between both opposing hypotheses."
+    },
+    {
+      "id": "d1_m077_v004",
+      "meta_id": "d1_m077",
+      "domain": "Science & Discovery",
+      "instruction": "Create a bold, graphic vertical poster for the National Youth Science Festival's headline showcase: \"Alien Microbes or Volcano Vapor? The Venus Mystery\", taking place August 7, 2027. The design should adopt an energetic vector illustration style featuring smiling floating probe balloons sniffing cartoonish phosphine molecules (PH3) inside swirl-patterned golden clouds. Include three distinct fact bubbles: \"The Cloud Deck Sweet Spot,\" \"Phosphine Puzzle: How Did It Get There?\", and \"Volcano Burp vs. Tiny Lifeforms.\" Use a lively palette of electric turquoise, sunburst yellow, magenta, and deep violet. Ensure high legibility with friendly rounded-sans typography, inviting middle and high school students to explore planetary chemistry. Direct attendees to youthscience2027.example.com for registration and schedule details."
+    },
+    {
+      "id": "d1_m077_v005",
+      "meta_id": "d1_m077",
+      "domain": "Science & Discovery",
+      "instruction": "Design an elegant vertical promotional poster for an evening planetarium lecture titled \"Phosphine Nocturne: Whispers from the Venusian Veil\", scheduled for May 14, 2027, at the Orion Center. The visual focus must be a fine-line, stippled engraving-style illustration of Venus with concentric atmospheric rings peeling back to reveal molecular formulas (PH3, SO2, H2O). Elegant serif typography should dominate the upper half, with subheadings summarizing the central dilemma: \"Disentangling Phosphorous Photochemistry from Extraterrestrial Metabolism.\" Reserve the lower margins for date, speaker Dr. Julian Mercer, and ticketing at orioncenter.example.com. Use a refined nocturnal color scheme of deep indigo, brushed gold foil effect, and ivory. The overall tone must feel prestigious, contemplative, and astronomically precise."
+    },
+    {
+      "id": "d1_m077_v006",
+      "meta_id": "d1_m077",
+      "domain": "Science & Discovery",
+      "instruction": "Draft a technical, infographic-heavy vertical poster titled \"Phosphine (PH3) Detection: An Atmospheric Anomaly\", intended for university laboratory corridors. The layout must follow a strict Swiss modernist grid, featuring a prominent schematic vertical altitude scale highlighting the mid-altitude \"Temperate Cloud Layer.\" Integrate concise data callouts: \"Schematic Submillimeter Absorption Spectrum (ALMA/JCMT)\", \"Abiotic Limitation: Thermodynamically Unfavorable\", and \"Biogenic Possibility: Anaerobic Aerial Niches.\" Use an austere palette of clinical white, slate grey, and sharp crimson for anomaly indicators. Clean monospaced and Helvetica-style typography should denote data sources, references, and contact info at lab-bulletin@planetarydata.example.com. The tone must be intensely analytical, objective, and information-dense, framing the phosphine debate as a rigorous quantitative challenge."
+    },
+    {
+      "id": "d1_m077_v007",
+      "meta_id": "d1_m077",
+      "domain": "Science & Discovery",
+      "instruction": "Design an indie-style vertical poster for a community science cafe: \"Cloud Cities & Chemical Ghosts: The Venusian Phosphine Mystery\", happening October 22, 2027, at Hive Commons. The design should utilize a two-color screenprint or risograph aesthetic with warm cream paper texture, layered misregistration effects, and halftone dot patterns. Illustrate a stylized cross-section of Venus with wavy acid clouds, overlaid with chemical bond diagrams and question marks. Include key discussion points: \"Phosphine gas in sulfuric acid: Impossible survivor or unknown mineral reaction?\" Add ticket and location details at the bottom with contact hello@hivecommons.example.com. Employ an eye-catching retro duo-tone palette of burnt vermilion and deep Prussian cyan. The tone should feel grassroots, intellectually curious, and artistically unconventional."
+    },
+    {
+      "id": "d1_m077_v008",
+      "meta_id": "d1_m077",
+      "domain": "Science & Discovery",
+      "instruction": "Create a sleek, aerospace-themed vertical poster for the Global Exploration Initiative briefing: \"Mission Priority: Decoding the Phosphine Anomaly\", set for December 3, 2027. The visual composition should feature an aerodynamic entry probe descending via parachute into dense, ochre-tinted cloud decks, surrounded by digital HUD telemetry elements and spectral band overlays. Key copy sections must summarize mission objectives: \"Validate Cloud-Layer Trace Gases (PH3)\", \"Constrain Geochemical Redox States\", and \"Assess Biosignature Plausibility.\" Typography should be ultra-clean geometric sans-serif with high contrast against a dark navy and warm amber gradient background. Include contact metadata for the symposium office at gei-briefings@aerospace-forum.example.com. The design must project authoritative forward-looking aerospace engineering and decisive scientific inquiry."
+    },
+    {
+      "id": "d1_m077_v009",
+      "meta_id": "d1_m077",
+      "domain": "Science & Discovery",
+      "instruction": "Design an avant-garde vertical poster for a collaborative art-and-science gallery installation: \"Vapour & Vitality: The Venusian Phosphine Dialectic\", opening April 9, 2027, at Nova Arts Warehouse. The visual concept centers on an abstract, macro fluid-art rendering of churning sulfuric acid and phosphine vapors, rendered in swirling pearlescent golds, muted olive greens, and deep charcoal. Overlay translucent geometric vector lines depicting molecular lattices and spectrometer grids. Headline typography should be bold and contemporary, followed by explanatory text: \"Between lifeless planetary geology and emergent aerial life lies a single spectral signature.\" Feature opening reception hours and web RSVP via nova-arts.example.com. The tone must be ethereal, provocative, and philosophically engaging, framing scientific uncertainty as sublime art."
+    },
+    {
+      "id": "d3_m037_v000",
+      "meta_id": "d3_m037",
+      "domain": "History & Culture",
+      "instruction": "Create an exhibition poster titled 'Ink & Iron: Voices of the Abolitionist Underground Press' for the National Heritage Atrium, running October 14 to November 20, 2027. Include the key copy: 'Before emancipation was law, truth was typeset in secret. Discover the clandestine newspapers, fugitive editors, and mobile presses that turned words into freedom.' Add contact details: www.heritage-ink2027.example.com. The design must channel a 19th-century letterpress and relief woodcut aesthetic. Feature a centered, detailed woodcut illustration of a hand cranking a clandestine Washington printing press by candlelight. Use an aged cream parchment background with iron-gall black ink and dried-blood red accents. Employ bold Victorian display serifs for the title, followed by neat antique justified text blocks, conveying historical gravity and illicit urgency."
+    },
+    {
+      "id": "d3_m037_v001",
+      "meta_id": "d3_m037",
+      "domain": "History & Culture",
+      "instruction": "Design a high-impact academic symposium poster titled 'The Radical Broadsheet: Mobilizing Freedom 1831–1865' for Oakridge University Hall on September 18, 2027. Include key text: 'Subversive circulations, secret courier networks, and the power of the printed page in dismantling American slavery.' List keynote speakers 'Dr. Marcus Vance and Prof. Elena Thorne' with registration at symposium.oakridge.example.com. Follow an austere, Swiss-modernist vertical layout on a strict multi-column grid. Dominate the top half with oversized, tightly kerned grotesque typography in charcoal black and vivid vermilion red on stark bone white. The central graphic should be a high-contrast black-and-white halftone fragment of movable lead type fractured by a bold diagonal red slash, symbolizing press disruption and moral defiance."
+    },
+    {
+      "id": "d3_m037_v002",
+      "meta_id": "d3_m037",
+      "domain": "History & Culture",
+      "instruction": "Generate a commemorative cultural poster titled 'Midnight Editions: Smuggling the Words of Liberty' hosted by the Freedom Print Collective, June 19–21, 2027, at Harpers Mill Cultural Center. Incorporate the copy: 'Carried across rivers in wagon beds and stitched into coats: how abolitionist printers weaponized the press.' Add info: info@freedomprint2027.example.com. Use a three-color silkscreen poster style with indigo night, warm lantern amber, and unbleached cotton white. Illustrate a dynamic night scene showing silhouettes of clandestine couriers loading wrapped bundles of newspapers into a hidden wagon compartment under moonlight. Combine rough hand-lettered display titles at the top with clean retro sans-serif information blocks along the bottom, creating an atmosphere of suspense, courage, and grassroots solidarity."
+    },
+    {
+      "id": "d3_m037_v003",
+      "meta_id": "d3_m037",
+      "domain": "History & Culture",
+      "instruction": "Produce a commemorative archival print poster titled 'Voice of the Unbroken: The Abolitionist Press Memorial' for a Special Collections Showcase at the Massachusetts Historical Vault, August 12, 2027. Include the copy: 'Honoring the clandestine editors, compositors, and couriers whose forbidden type ignited national conscience.' Add admission details: '$12 General Entry | archive.massvault.example.com'. The aesthetic should evoke classical Victorian fine-art engraving. Frame the composition with an intricate acanthus leaf and guilloche border printed in metallic gold line art on deep forest green paper. At the center, place an engraved emblem depicting a printing brayer striking and shattering heavy iron shackles, complemented by elegant Roman serif typography, flourishes, and a balanced, formal hierarchy."
+    },
+    {
+      "id": "d3_m037_v004",
+      "meta_id": "d3_m037",
+      "domain": "History & Culture",
+      "instruction": "Design a cinematic vertical documentary poster titled 'Ink Under Iron: The Clandestine Press', premiering October 4, 2027, at The Regent Cinema, Chicago. Include the tagline: 'When speech was treason, they printed anyway. The untold story of northern and border-state anti-slavery print networks.' Include 'Q&A with Director Sarah Lin | screenings.inkiron.example.com'. The visual tone should be dramatic chiaroscuro. Feature a hyper-focused vector rendering of hands locking lead type spelling 'FREEDOM' into an antique cast-iron printing chase, bathed in warm directional amber light against pitch-black shadows. Place an elegant, spaced transitional serif title across the upper third and standard documentary billing-block formatting across the lower margin, radiating solemnity, danger, and journalistic valor."
+    },
+    {
+      "id": "d3_m037_v005",
+      "meta_id": "d3_m037",
+      "domain": "History & Culture",
+      "instruction": "Draft a bold agitprop-style commemorative poster titled 'Type as Weapon: The Press That Fought Slavery' for an activist history exhibition at Vanguard Arts Pavilion, Philadelphia, running November 5–28, 2027. Feature the copy: 'From secret cellars to northern capitals: the printed word dismantled an empire of bondage.' Contact: vanguardarts.example.com/press. Use a Constructivist-inspired palette of weathered terracotta red, charcoal slate, and off-white. The central graphic must show strong angular rays emanating from an abstract printing press lever striking down like a thunderbolt to smash iron chains. Integrate heavy industrial sans-serif lettering along diagonal planes, ensuring maximum communicative force, revolutionary momentum, and strong visual weight across the vertical frame."
+    },
+    {
+      "id": "d3_m037_v006",
+      "meta_id": "d3_m037",
+      "domain": "History & Culture",
+      "instruction": "Create an authentic broadside revival poster titled 'The Abolitionist Gazette: Commemorative Edition' announcing a public historical installation from July 4–10, 2027, at Boston Old Town Commons. Essential copy: 'To the Friends of Humanity: Celebrating the printed resistance. Featuring facsimile displays of fugitive presses, secret manifestos, and moral broadsheets.' Include: events@bostontowncommons.example.com. Structure the poster as an authentic 1850s vertical newspaper front page. Use dense, multi-font typographic hierarchy featuring varied wood-type slabs, shaded Tuscan faces, manicules (pointing hands), and ornate horizontal printer rules. Apply a faded, foxed newsprint texture background with subtle ink smudges and misaligned letterpress impressions, giving the piece raw tactile authenticity and historical authority."
+    },
+    {
+      "id": "d3_m037_v007",
+      "meta_id": "d3_m037",
+      "domain": "History & Culture",
+      "instruction": "Design a contemporary risograph-style exhibition poster titled 'Sovereign Type: Black Abolitionist Editors' for a 2027 national lecture tour by the Douglass-Garnet Society. Include key copy: 'Reclaiming the radical legacy of self-emancipated journalists and community printers who reshaped the moral landscape of America.' Add the web link: sovereign-type.example.com. Apply a vivid two-tone risograph printing aesthetic using semi-transparent cobalt blue and fluorescent coral red ink overlays on warm flecked paper. The central visual should feature overlapping duotone silhouette profiles of 19th-century African American editors framed inside massive quotation mark glyphs. Utilize generous negative space, subtle halftone dot grain, and modern editorial serif typography to balance contemporary design with deep historical reverence."
+    },
+    {
+      "id": "d3_m037_v008",
+      "meta_id": "d3_m037",
+      "domain": "History & Culture",
+      "instruction": "Develop an educational infographic poster titled 'Underground Lines of Ink: 1835–1861' published by the National Civil Rights Learning Trust in September 2027. Key copy: 'How secret presses, river routes, and brave couriers circulated countless anti-slavery publications into hostile territory.' Contact: info@learningtrust.example.com. Lay out the design as a clean vertical narrative flow with an illustrated winding ink ribbon connecting schematic, illustrative visuals of chronological milestones, clandestine distribution routes, and circulation impact (use placeholder labels for data). Use a restrained palette of deep navy blue, warm mustard yellow, and olive green. Feature flat vector spot illustrations of ink brayers, river steamboats, and bundles disguised as dry goods, maintaining a clear educational hierarchy suitable for libraries and classrooms."
+    },
+    {
+      "id": "d3_m037_v009",
+      "meta_id": "d3_m037",
+      "domain": "History & Culture",
+      "instruction": "Produce a community printmaking workshop poster titled 'Print & Protest: The Underground Press Workshop' at Brickyard Maker Guild, Detroit, scheduled for May 15, 2027. Feature copy: 'Learn traditional relief printing and explore how 19th-century abolitionists used cheap print technology to spark national rebellion.' Add registration text: 'Sign up at brickyardguild.example.com/print'. Adopt a gritty DIY zine and collage aesthetic. Combine torn-paper edges, high-contrast photocopied textures of vintage printing equipment, and hand-cut stencil display typography. Use a color palette of stark black, cyan, and kraft cardboard tan. Arrange the provided text into distinct, energetic cut-and-paste text boxes that inspire immediate creative participation."
+    },
+    {
+      "id": "d3_m040_v000",
+      "meta_id": "d3_m040",
+      "domain": "History & Culture",
+      "instruction": "Create a vertical academic poster announcing a public lecture titled 'Convivencia and Codex: Scholastic Patronage in Moorish Cordoba' by Dr. Tariq Al-Mansoor. The lecture takes place on October 14, 2027, at 6:00 PM in the Great Hall of the Averroes Humanities Building. Include registration info directing attendees to humanities.example.com. Design the poster with a scholarly editorial aesthetic, employing a palette of deep lapis lazuli blue, warm parchment vellum, and burnished gold accents. Feature a delicate geometric wireframe of an Andalusian horseshoe arch in the upper half, framing the title in a dignified serif typeface. The lower half must organize speaker credentials, date, and venue details in an asymmetric, clean two-column grid. Ensure ample white space and clear visual hierarchy suited for university corridors."
+    },
+    {
+      "id": "d3_m040_v001",
+      "meta_id": "d3_m040",
+      "domain": "History & Culture",
+      "instruction": "Design a rich, museum-style vertical poster for an evening lecture: 'Golden Courts of Al-Andalus: Art, Philosophy, and Pluralism'. The featured speaker is Prof. Elena Morales-Vance, speaking on Thursday, November 18, 2027, at 7:30 PM inside the Royal Antiquities Gallery, Seville Wing. Add ticket details: 'Free for members; general admission at tickets.andalushistory.example.com'. The aesthetic should evoke illuminated medieval manuscripts using deep terracotta, malachite green, and gold leaf tones. Frame the entire composition with intricate arabesque corner flourishes and a stylized Moorish arch. Center the typography with classical Roman capitals for the main title and elegant italicized serifs for the lecture overview. Display speaker information at the foot of the layout, flanked by two small ornamental geometric medallions."
+    },
+    {
+      "id": "d3_m040_v002",
+      "meta_id": "d3_m040",
+      "domain": "History & Culture",
+      "instruction": "Design a modern geometric vertical poster for an architecture and culture forum lecture titled 'Patrons, Polymaths, and Poets: The Intellectual Crucible of Medieval Iberia'. Presented by Dr. Julian S. Croft on September 22, 2027, at 5:30 PM in the City Architecture Forum, Hall B. Include the web link designhistory.example.com/andalus. Visual style should bridge contemporary Swiss minimalism with historic Islamic geometry: use a bold, tessellated 12-pointed star pattern fading into an open bone-white background. The palette features deep teal, warm ochre, and charcoal. Place the title in a crisp, heavy sans-serif across the upper third, letting the geometric illustration anchor the center. Place event details, date, and registration URL in a clean horizontal footer block separated by hairline dividers."
+    },
+    {
+      "id": "d3_m040_v003",
+      "meta_id": "d3_m040",
+      "domain": "History & Culture",
+      "instruction": "Create an evocative vertical lecture poster titled 'Stars Over Toledo: Translators and Astronomers in Andalusia\\'s Royal Courts' delivered by Dr. Miriam Ben-Hayyim. Date: March 11, 2027, at 7:00 PM, Kepler Auditorium, North Science Complex. Add contact note: 'Info & streaming: toledolectures.example.com'. The visual theme focuses on medieval Iberian scholastic astronomy. Use a dark celestial palette of midnight indigo, brass gold, and aged paper white. Illustrate a detailed linework brass astrolabe intertwined with delicate geometric star charts behind the text. The title should dominate the top third in a luminous, golden serif font. Beneath the central illustration, stack the date, venue, and the short abstract: 'Discover how Jewish, Christian, and Muslim court scholars collaborated on celestial mapping.'"
+    },
+    {
+      "id": "d3_m040_v004",
+      "meta_id": "d3_m040",
+      "domain": "History & Culture",
+      "instruction": "Design a vibrant, two-color risograph-style vertical poster for a community arts center lecture: 'Crossroads of Quill and Crown: Daily Life and Patronage in 11th-Century Granada', presented by historian Zayd Qabbani. The event is scheduled for May 6, 2027, at 6:30 PM at The Mosaic Community Arts Lab, Room 4. Include 'Suggested entry $5 • Register at mosaiclab.example.com/events'. Utilize an earthy, tactile color scheme of burnt sienna and deep cobalt blue on speckled cream background. Illustrate stylized courtyard fountains, pomegranate branches, and open codex silhouettes using bold, textured linework. Place the punchy title in expressive hand-drawn display lettering, followed by cleanly structured event info in a monospace secondary font at the bottom."
+    },
+    {
+      "id": "d3_m040_v005",
+      "meta_id": "d3_m040",
+      "domain": "History & Culture",
+      "instruction": "Generate a vertical lecture poster with a literary tone announcing 'Echoes of the Alcázar: Poetic Patronage and Intercultural Dialogue in Moorish Spain' with Prof. Soraya H. Navarro. Event date: Friday, December 3, 2027, at 8:00 PM in the Madinat Music Conservatory, Main Recital Salon. Include RSVP link: alcazarlectures.example.com. The visual tone must be poetic and refined, dominated by rich burgundy, olive branch green, and soft ivory. Embellish the layout with fine botanical borders inspired by Alhambra plasterwork and an illustration of an Andalusian oud resting beside an inkwell and scroll. Position the title in an elegant transitional serif at the center-top, with the subtitle 'Poetry, Politics, and Patronage', date, and venue seamlessly integrated in a single centered column below."
+    },
+    {
+      "id": "d3_m040_v006",
+      "meta_id": "d3_m040",
+      "domain": "History & Culture",
+      "instruction": "Create an eye-catching exhibition-series vertical poster for 'The Caliph\\'s Library: Knowledge and Pluralism in Medieval Andalusia', featuring Dr. Farhan Rizvi from the Center for Mediterranean Studies. Scheduled for Saturday, April 17, 2027, at 2:00 PM at Civic Heritage Museum, Auditorium West. Include the note: 'Free with museum admission • Details: museum.example.com/lectures'. Use a bold color palette of warm saffron yellow, ultramarine blue, and chalk white. The top half should depict a modern, flat-vector architectural cross-section of a historic Cordoban palace library with scalloped arches and stacked scrolls. The bottom half should carry high-contrast, structured typography with a clear hierarchy: large title, prominent speaker name, and bulleted logistical details in a clean sans-serif."
+    },
+    {
+      "id": "d3_m040_v007",
+      "meta_id": "d3_m040",
+      "domain": "History & Culture",
+      "instruction": "Design an understated, contemplative vertical poster for a keynote lecture titled 'Reason, Faith, and Fellowship: The Tri-Cultural Courts of Moorish Iberia'. Keynote by Dr. Clara Mendelsohn on June 24, 2027, at 6:30 PM in St. Jude Interfaith Lecture Hall. Add web detail: 'Livestream and details at tri-cultural2027.example.com'. Visual style should be quiet and dignified, using muted sage green, slate grey, and alabaster white. The central artwork features a minimalist triptych motif depicting three stylized archways interlinking seamlessly, symbolizing Islamic, Jewish, and Christian intellectual collaboration. Set the primary headline in an airy, tracked-out serif typeface with generous line-spacing, followed by event timestamp and location arranged along a clean vertical baseline on the right side."
+    },
+    {
+      "id": "d3_m040_v008",
+      "meta_id": "d3_m040",
+      "domain": "History & Culture",
+      "instruction": "Produce an illustrated vertical poster for a heritage lecture: 'Gardens of Wisdom: Agronomy, Medicine, and Royal Patronage in Al-Andalus' featuring guest lecturer Dr. Bassem Haddad. Time and location: August 19, 2027, at 7:00 PM, Botanical Pavilion, Conservatory Green. Contact info: botaniclectures.example.com. The design aesthetic should reflect medieval Andalusian botanical codices, using a palette of moss green, terracotta, pomegranate red, and parchment tan. Frame the poster with botanical drawings of bitter orange trees, myrtle hedges, and irrigation rills flanking an illustrative horseshoe arch. The header should use an engraved serif with subtle flourishes, while the date, time, and the summary copy 'Exploring the intersection of agronomy and royal patronage' are housed in a rectangular parchment box at the base."
+    },
+    {
+      "id": "d3_m040_v009",
+      "meta_id": "d3_m040",
+      "domain": "History & Culture",
+      "instruction": "Design an architectural blueprint-style vertical poster for a seminar titled 'Designing the Court: Power, Architecture, and Patronage in Medieval Cordoba'. Presented by architectural historian Sofia Al-Hassan on February 8, 2027, at 5:00 PM at the School of Architecture, Lecture Hall 102. Include RSVP link cordoba-arch.example.com. Emulate a technical cyanotype blueprint aesthetic using deep blueprint navy with crisp white and warm ochre drafting lines. Incorporate precise architectural elevations of Cordoban ribbed vaults, interlocking arcade arches, and court plan layouts across the background. Overlay high-contrast modernist typography: a stark geometric sans-serif for the title and date, accented by subtle drafting measurement callouts marking lecture topics ('Vaults', 'Arcades', 'Court Plans') along the borders."
+    },
+    {
+      "id": "d3_m058_v000",
+      "meta_id": "d3_m058",
+      "domain": "History & Culture",
+      "instruction": "Create a vertical exhibition poster titled 'Draped in Defiance: The Zoot Suit as Resistance' for the Chavez Civic Cultural Center, running October 8 to November 28, 2027. The visual design should resemble a bold mid-century linocut print using deep ochre, midnight blue, and cream. Illustrate a tall, stylized silhouette of a Chicano youth in a wide-brim fedora, broad-shouldered coat, and a gleaming gold watch chain sweeping across the composition. Center the title in hand-carved, distressed woodblock lettering near the upper third. Secondary text below should read: 'Cloth as Armor, Swing as Subversion—Uncovering 1940s Pachuco Identity and Counterculture.' Anchor the bottom with dates, gallery hours, and registration info at chavezcultural.example.com, framed by subtle geometric textile border motifs."
+    },
+    {
+      "id": "d3_m058_v001",
+      "meta_id": "d3_m058",
+      "domain": "History & Culture",
+      "instruction": "Design a high-fashion vertical poster for a scholarly museum retrospective titled 'VOLUMINOUS: Tailoring the Zoot Rebellion,' presented by the Metropolitan Institute of Design from March 14 through June 20, 2027. Target fashion historians and design students using a clean, editorial Swiss-grid layout. The palette must feature muted charcoal, chalk pinstripe white, and warm wool tan. Center a dramatic macro illustration highlighting the exaggerated silhouette: deep pleated peg-top trousers, padded shoulders, and thick woven lapels. Set the title in elegant high-contrast serif typography across the top margin. Include subtitle text: 'Defying Wartime Rationing Through Radical Fabric and Panache.' Place venue address, panel discussion schedules, and ticket links to metrodesign.example.com neatly along the bottom quarter in crisp, lightweight sans-serif."
+    },
+    {
+      "id": "d3_m058_v002",
+      "meta_id": "d3_m058",
+      "domain": "History & Culture",
+      "instruction": "Develop an atmospheric, vertical noir-style poster promoting 'Midnight Stride: Swing, Style, and the Sleepy Lagoon Era' at Bronzeville Heritage Hall, July 9 to September 15, 2027. Target jazz and social history lovers with a nocturnal color scheme of smoky violet, electric amber, and pitch black. Feature a dynamic vector illustration of jitterbug dancers mid-swing, the leader's zoot suit jacket flaring out to reveal rich silk lining beneath stylized neon lamppost glow. Arrange the title in glowing, slanted retro-script that conveys syncopated musicality. Include key text: 'Music, Movement, and the Fight for Dignity in Wartime America.' Place admission hours, guest lecture listings, and bronzevilleheritage.example.com along the lower margin inside a subtle vintage ticket-stub graphic."
+    },
+    {
+      "id": "d3_m058_v003",
+      "meta_id": "d3_m058",
+      "domain": "History & Culture",
+      "instruction": "Produce a vibrant, three-color risograph-style vertical poster for 'PACHUCO ROOTS: Youth Culture on the Frontline,' an exhibition at the Mission Arts Pavilion running May 5 to August 1, 2027. Target community youth and streetwear enthusiasts with an energetic palette of fluorescent coral, teal blue, and soy black. The visual focus is an illustrated young man leaning confidently against a street corner lamppost, sporting a draped fingertip coat, peg cuffs, and classic ducktail hairstyle. Layer background textures with faux-halftone newspaper clippings of 1943 anti-zoot headlines. Position the title boldly in chunky condensed sans-serif across the upper section. Add copy: 'From Street-Corner Swagger to Civil Rights Vanguard,' followed by workshop schedules and missionarts.example.com at the base."
+    },
+    {
+      "id": "d3_m058_v004",
+      "meta_id": "d3_m058",
+      "domain": "History & Culture",
+      "instruction": "Design a vertical cultural poster in the style of 1940s Federal Art Project screen prints, titled 'MEASURED EXCESS: The Zoot Suit Phenomenon.' The event runs September 18 to December 12, 2027, at the National Historical Museum. Aim for a dignified, educational tone using a palette of olive drab, terracotta, mustard yellow, and navy. Feature a full-length, heroic portrait of an African American swing musician proudly wearing a mustard zoot suit, holding a tenor saxophone, with his pocket chain looping gracefully downward. Use clean geometric framing and classic wood-type display typography for the header. Feature descriptive copy: 'Defying the War Production Board with Boundless Style,' with ticketing details and symposium registration directing visitors to nationalhist.example.com at the bottom."
+    },
+    {
+      "id": "d3_m058_v005",
+      "meta_id": "d3_m058",
+      "domain": "History & Culture",
+      "instruction": "Create an intense, protest-inspired vertical poster titled 'THE 1943 SUIT RIOTS: FASHION UNDER FIRE' for an investigative social justice exhibition at the Detroit Center for Social Justice, April 2 to May 30, 2027. Target activists and sociology scholars using stark constructivist typography and an urgent palette of matte black, caution yellow, and raw red. The composition features heavy diagonal text blocks and torn paper textures, bisected by an graphic illustration of tailoring shears slicing through striped zoot fabric. The title cuts forcefully across the diagonal center. Prominently display copy: 'Unraveling State-Sanctioned Violence, Press Demonization, and Minoritized Resistance.' Place curator tour times, admission details, and dcsj.example.com in structured columns along the lower footer."
+    },
+    {
+      "id": "d3_m058_v006",
+      "meta_id": "d3_m058",
+      "domain": "History & Culture",
+      "instruction": "Compose an Art Deco-infused vertical exhibition poster titled 'DAPPER DISRUPTION: Swing Elegance in Harlem & Beyond,' hosted at the Apollo Cultural Gallery from June 11 to August 22, 2027. Tailor the mood to lovers of Black cultural history and vintage glamour, utilizing rich emerald green, metallic gold, and mahogany. The artwork should depict a sophisticated couple outside a ballroom, the gentleman in an opulent wide-shouldered draped suit adjusting his fedora beside a vocalist in evening satin, framed by ornate brass geometric arches. Render the title in geometric 1930s capitals with gilded bevel effects. Subtext must read: 'Style as Sovereignty from the Savoy Ballroom to Central Avenue.' Include visitor guidelines and apollogallery.example.com cleanly at the bottom edge."
+    },
+    {
+      "id": "d3_m058_v007",
+      "meta_id": "d3_m058",
+      "domain": "History & Culture",
+      "instruction": "Design a vertical pop-art poster titled 'ZOOT! The Style That Shook the Nation' for the Austin Pop Culture Archive, running October 15, 2027 to January 10, 2028. Target comic and counterculture fans with a dynamic vintage pulp-comic aesthetic featuring Ben-Day dots, expressive action lines, and vivid primary tones of cyan, magenta, and lemon yellow. The central artwork shows a zoot-suited youth strutting forward, breaking through a mock newspaper front page with the headline 'TOO MUCH FABRIC!' Letter the title inside an explosive comic burst with bold drop shadows. Include the copy: 'Killer Drapes, Pegged Cuffs, and the Rebellious Beat of 1940s Youth.' Place museum hours, student discounts, and the website austinpop.example.com neatly across a clean bottom banner."
+    },
+    {
+      "id": "d3_m058_v008",
+      "meta_id": "d3_m058",
+      "domain": "History & Culture",
+      "instruction": "Produce a documentary-style vertical poster for 'STRIPES OF SOLIDARITY: The Wartime Zoot Suiters' at the Pacific Maritime & Labor Museum, exhibiting August 7 through November 14, 2027. Design for a historical audience using a layered photomontage aesthetic in duotone sepia, steel gray, and faded industrial red. Feature silhouetted shipyard cranes in the background, overlaid with stark archival-style sketches of multicultural youth—Mexican American, Black, and Filipino—standing shoulder-to-shoulder in draped trousers. The typographic hierarchy should balance an authoritative industrial slab-serif headline with clean documentary captions: 'Race, Labor, and the Wartime Politics of Fabric Rationing.' Reserve the bottom margin for exhibition dates, weekend audio guide details, and the museum URL pacificlabor.example.com."
+    },
+    {
+      "id": "d3_m058_v009",
+      "meta_id": "d3_m058",
+      "domain": "History & Culture",
+      "instruction": "Create a contemporary, brutalist-inspired vertical poster titled 'HEAVY DRAPE: 80 Years of Subversive Tailoring' for The Subculture Warehouse in East Los Angeles, open November 12 to December 31, 2027. Speak to streetwear designers and subculture collectors using an industrial aesthetic: asphalt gray, chalk white, and electric acid-lime accents. Illustrate an edgy, low-angle perspective drawing of exaggerated pinstripe peg-top trousers and heavy double-soled shoes, juxtaposed with technical garment-pattern blueprints in the background. Place the title in bold, oversized neo-grotesque type stacked vertically along the left edge. Include secondary copy: 'How 1940s Pachucos Birthed Modern Streetwear Rebellion.' Bottom information should present opening night RSVP details, live DJ set announcements, and the link subculturela.example.com in monospaced font."
+    },
+    {
+      "id": "d3_m074_v000",
+      "meta_id": "d3_m074",
+      "domain": "History & Culture",
+      "instruction": "Design a vertical academic poster for a guest lecture: \"Masonry, Mud, and Memory: Engineering the Great Wall.\" Speaker: Dr. Elena Vance. Date: March 14, 2027, 6:00 PM at the Huxley Auditorium, East Asian Studies Department. RSVP at lecture@history-example.com. The audience includes architecture students and historians. Emphasize the evolution of construction methods from Qin tamped earth to Ming stone fortifications. Visual style should mimic architectural elevation drawings with precise technical lines, subtle cross-hatching, and an axonometric cutaway of a watchtower. Palette: slate grey, drafting blueprint blue, and raw terracotta. Layout: clean three-column modular grid with the lecture title dominating the upper third, technical illustration spanning the center, and lecture abstract and speaker credentials neatly organized in two lower sub-columns."
+    },
+    {
+      "id": "d3_m074_v001",
+      "meta_id": "d3_m074",
+      "domain": "History & Culture",
+      "instruction": "Create an atmospheric vertical poster for a public cultural lecture titled \"Dragon Across the Ridges: Myth and Reality of the Great Wall.\" Date: April 22, 2027, at 7:30 PM. Venue: Lotus Pavilion, Central Arts Library. Hosted by Professor Liang Wei. Inquiries: events@culture-example.com. Visual tone must be poetic and reflective, appealing to literature and history lovers. Feature a sweeping sumi-e style ink wash illustration depicting mist-shrouded mountain ridges where wall segments gradually dissolve into atmospheric fog. Use an organic, asymmetrical composition with ample negative space. Typography should balance refined high-contrast serif English with delicate vertical bilingual subtitles. Color palette: rice paper beige, deep soot black, dilute ink greys, and a single vermilion seal imprint bearing lecture details."
+    },
+    {
+      "id": "d3_m074_v002",
+      "meta_id": "d3_m074",
+      "domain": "History & Culture",
+      "instruction": "Design an engaging vertical museum poster for a community history lecture: \"Stones of Empire: Decoding the Great Wall Across Dynasties.\" Presented by Dr. Marcus Sterling on October 9, 2027, at 2:00 PM in the Grand Atrium, City History Museum. Contact: programs@citymuseum-example.com. Target audience is curious general adults and lifelong learners. Use a bold screen-printed vector style featuring a winding wall motif that cleverly doubles as a vertical timeline ribbon connecting the Qin, Han, and Ming dynasties. Include dynastic milestones integrated alongside the battlements. Hierarchy requires a punchy, bold sans-serif title at the top, dynamic flowing central artwork, and venue details grounded in an ochre-colored footer banner. Palette: warm imperial yellow, jade green, burnt sienna, and charcoal black."
+    },
+    {
+      "id": "d3_m074_v003",
+      "meta_id": "d3_m074",
+      "domain": "History & Culture",
+      "instruction": "Produce a vertical editorial-style poster for a philosophical history lecture: \"Dividing Heaven and Earth: The Symbolic Life of the Great Wall.\" Speaker: Dr. Sharon Rao. Date: September 18, 2027, 6:30 PM. Location: Forum Hall, Institute for Humanities. Website: humanities-example.com/wall. Target audience: contemporary humanities scholars and cultural critics. The design should feel modern and intellectually challenging, contrasting the physical reality of military defense with ideological concepts of barbarian versus civilized realms. Use an abstract, ultra-minimalist composition featuring stark geometric silhouettes of crenellated parapets casting long, sharp shadows across empty space. Palette: rich lacquer red, raw canvas cream, and deep charcoal. Typography should be avant-garde, utilizing dramatic scale contrast between an oversized title and tight, justified blocks of descriptive copy."
+    },
+    {
+      "id": "d3_m074_v004",
+      "meta_id": "d3_m074",
+      "domain": "History & Culture",
+      "instruction": "Design an evocative vertical poster for an evening lecture titled \"Flames on the Frontier: Signal Towers and Solitude on the Ming Border.\" Featuring military historian Arthur Pendelton on November 5, 2027, at 8:00 PM at the North Star Planetarium Theater. Info: borderlands@example.com. Communication goal is to transport the viewer into the sensory experience of ancient garrison soldiers and the communication networks of the wall. Visual style: dramatic cinematic digital illustration of a weathered stone watchtower silhouetted against a starlit northern desert sky, with a single glowing beacon flame casting amber light over rugged masonry. Color palette: midnight indigo, deep cyan, weathered stone grey, and blazing amber torchlight. Title in weathered, wide-tracked serif typography centered in the starry upper sky."
+    },
+    {
+      "id": "d3_m074_v005",
+      "meta_id": "d3_m074",
+      "domain": "History & Culture",
+      "instruction": "Generate a vertical poster for a historical geography lecture: \"Lines in the Loess: Mapping Dynastic Frontiers of Northern China.\" Speaker: Cartographer Dr. Nadia Al-Mansoor. Date: May 12, 2027, 4:00 PM, Hall B, Royal Geographic Society. Register: geography@example.com. The visual design should resemble an authentic 18th-century hand-drawn cartographic map combined with modern GIS contour lines. The central visual must illustrate the shifting Great Wall segments through the Gobi Desert and Ordos Loop, labeled with dynastic construction phases. Use subtle compass roses, topographic elevation rings, and calligraphic boundary markers. Palette: aged vellum cream, faded lapis lazuli, sepia line-work, and copper foil accents. Layout features framed decorative borders with title and speaker information encased in an antique cartouche at the top."
+    },
+    {
+      "id": "d3_m074_v006",
+      "meta_id": "d3_m074",
+      "domain": "History & Culture",
+      "instruction": "Create a vertical printmaking-inspired poster for the lecture: \"Earth, Straw, and Stone: The Raw Material of Empire.\" Speaker: Conservator Julian Frost. Date: June 30, 2027, 5:30 PM, Guildhall Craft Center. Tickets: craft-talks@example.com. Audience: material culture enthusiasts and craft historians. Aesthetic requires a bold, tactile relief woodblock or linocut print texture. Depict the rugged physical labor and texture of rammed earth tampers and carved stone blocks rising up jagged mountains. Use expressive, thick chiseled lines with deliberate printing imperfections. Palette: stark off-white, printer's ink black, and a muted terracotta wash. Typography must use a hand-set rustic wood type appearance for the primary title, grounded below by clean, readable humanist sans-serif for the time, date, and ticket booking details."
+    },
+    {
+      "id": "d3_m074_v007",
+      "meta_id": "d3_m074",
+      "domain": "History & Culture",
+      "instruction": "Design a vertical poster for an international relations and culture lecture: \"Border or Bridge? The Great Wall in Global Imagination.\" Speaker: Dr. Kenneth Cho. Date: July 8, 2027, 7:00 PM at Global Affairs Center, Room 102. RSVP: forum@international-example.com. The audience includes students of diplomacy and cultural history. Visual concept: a bold vertical split-screen composition. The left half shows a high-contrast black-and-white photographic-style illustration of rugged, forbidding battlements representing defensive isolation; the right half transforms those same battlements into interconnected fluid brushstrokes symbolizing cultural transmission along the Silk Road. Palette: stark monochrome with deep lapis blue and muted gold highlights. Title spans horizontally across the split boundary in a razor-sharp modern grotesk font, creating tension between the divided visual halves."
+    },
+    {
+      "id": "d3_m074_v008",
+      "meta_id": "d3_m074",
+      "domain": "History & Culture",
+      "instruction": "Design a vibrant, contemporary risograph-style vertical poster for a weekend symposium lecture: \"Walls and Wonder: Rethinking China's Northern Ramparts.\" Speaker: Cultural Historian Maya Lin-Baker. Date: February 20, 2027, 3:00 PM at Basecamp Cultural Hub. Details: info@basecamp-example.com. Aimed at creative professionals and young adults interested in cultural studies. Visual style: layered two-color riso print aesthetic with tactile dot halftones and misregistration effects. Feature an overlapping geometric collage of watchtower crenellations, soaring swallows, and undulating mountain ridges. Palette: fluorescent coral pink, deep navy blue, and unbleached paper white. Layout: dynamic diagonal text arrangement with a bold, retro-modern display typeface for the title, accompanied by playful graphic iconography representing communication beacons, bricks, and dynastic dates (221 BCE to 1644 CE)."
+    },
+    {
+      "id": "d3_m074_v009",
+      "meta_id": "d3_m074",
+      "domain": "History & Culture",
+      "instruction": "Produce a formal, vertical exhibition lecture poster titled \"The Long Citadel: Dynastic Ambition and the Great Wall.\" Delivered by Chief Curator Dr. Robert Sterling on August 21, 2027, at 6:00 PM in the Imperial Galleries, National Heritage Foundation. Inquiries: heritage@example.com. Audience consists of museum patrons and classical art collectors. Emphasize imperial grandeur and scholarly authority. Frame the poster with delicate traditional cloud motifs and key fret geometric borders reminiscent of classical Chinese silk scrolls. The central artwork is an elegant, panoramic vertical watercolor rendering of the Jinshanling wall section winding into golden sunset clouds. Typography combines dignified classical Roman serif capitals for the primary English text with gilded accent banners. Palette: imperial cinnabar red, burnished gold, warm ivory, and deep charcoal."
+    },
+    {
+      "id": "d3_m078_v000",
+      "meta_id": "d3_m078",
+      "domain": "History & Culture",
+      "instruction": "Create an architectural history poster for 'Foundations of the Flume: Calder Cut Walking Tour'. Target heritage enthusiasts and architects with an analytical, drafting-table aesthetic. The hero image should be a detailed white line schematic cross-section showing an 1840s canal lock alongside back-to-back workers' terraced housing. Use a deep Prussian blue blueprint background with chalk-white and drafting-sepia line work. Top header displays the title in an engineered sans-serif. A split lower section lists tour dates 'Every Saturday, May 15 – July 24, 2027', starting point 'Calder Basin Pumphouse', and ticket info 'Book at caldercut-tours.example.com'. Include a small scale ruler graphic along the bottom border to reinforce the technical survey feel."
+    },
+    {
+      "id": "d3_m078_v001",
+      "meta_id": "d3_m078",
+      "domain": "History & Culture",
+      "instruction": "Design a vintage travel-style poster for 'Tug & Tenement: Oakhaven Canal Heritage Days'. The audience is families and casual weekend explorers. The visual style should emulate mid-century pictorial screenprints, featuring a warm illustration of a painted wooden narrowboat passing red-brick canal cottages, towpaths, and distant smokestacks. The color palette must feature terracotta red, canal moss green, warm mustard yellow, and cream. Position the curved serif title 'Tug & Tenement' across the upper sky. Place an informational banner along the base: 'Guided 2-Mile Historic Walks • June 12–14, 2027 • Free Admission'. Include contact info 'Meet at Lock 4 Wharf • Register at oakhavenheritage.example.com' set in clear humanist typography."
+    },
+    {
+      "id": "d3_m078_v002",
+      "meta_id": "d3_m078",
+      "domain": "History & Culture",
+      "instruction": "Develop a gritty, labor-history poster titled 'Iron, Silt & Slate: The Blackridge Industrial Trail'. Tailored for social historians and students, the design uses a stark woodblock print style honoring nineteenth-century canal diggers and ironworkers. The central graphic should show towering stone aqueduct piers rising above dense, soot-stained workers' tenements. Color scheme is strictly soot charcoal, raw paper buff, and oxidized iron rust. Set the bold title in heavy condensed slab-serif capitals stacked tightly on the left. The bottom third holds dates 'September 4–6, 2027', meeting location 'Blackridge Drydock Gates', and guided tour registration details 'blackridge-archaeology.example.com'. Use strong diagonal contrast lines and raw textural grain throughout."
+    },
+    {
+      "id": "d3_m078_v003",
+      "meta_id": "d3_m078",
+      "domain": "History & Culture",
+      "instruction": "Produce an atmospheric evening poster promoting 'Echoes in the Embankment: Gaslamp Canal Walk'. Aimed at cultural tourists seeking atmospheric night tours, the layout should emphasize nocturnal mystery. Center a dramatic illustration looking down a narrow cobblestone towpath, illuminated by glowing amber gaslamps reflecting off still canal water, flanked by towering brick warehouses and workers' courts. Palette requires midnight teal, cast-iron black, and warm amber-gold highlights. The header 'Echoes in the Embankment' should appear in an elegant, high-contrast transitional serif. Bottom details state: '90-Minute Nightly Lantern Tours • October 8–31, 2027 • Departs 7:30 PM from the Weighmaster’s Office • Reserve at echoes-canal.example.com'. Keep text minimal and luminous against dark scenery."
+    },
+    {
+      "id": "d3_m078_v004",
+      "meta_id": "d3_m078",
+      "domain": "History & Culture",
+      "instruction": "Generate a contemporary editorial poster titled 'Arteries of Industry: The Basin to Block Heritage Circuit'. Targeted at urban planners and design students, the layout follows a clean Swiss grid. Feature a crisp, two-tone axonometric diagram showing the spatial relationship between the 1838 canal basin, lime kilns, and high-density mill-worker row houses. Use a sophisticated palette of warm slate gray, safety yellow accents, and crisp white. Place the bold sans-serif title prominently in the upper left quadrant. The right column details: 'Field Study & Heritage Walk • August 14, 2027 • Expert commentary on industrial housing typologies • Tickets & schedule at arteriescircuit.example.com'. Maintain generous white space and sharp geometric alignment."
+    },
+    {
+      "id": "d3_m078_v005",
+      "meta_id": "d3_m078",
+      "domain": "History & Culture",
+      "instruction": "Design a nineteenth-century Victorian broadside poster for 'Grand Excursion: The Weaver’s Cut & Row-House Survey'. Targeted at antique lovers and local history buffs, the poster must resemble an authentic 1870s letterpress handbill. Fill the vertical space with decorative filigree borders, typographic variety (including Tuscan serifs, shaded grotesques, and ornate italic scripts), and engraved pointing hands (manicules). The central graphic is a small black-and-white engraving of a canal packet boat entering a bustling brick wharf. Text copy reads: 'A Special Heritage Walk Through Our Industrial Canal Town • Saturday, July 17th, 2027 • Commencing at St. Jude’s Basin • Details at weaverscut.example.com'. Palette is aged vellum parchment, deep printer's ink black, and faded madder red."
+    },
+    {
+      "id": "d3_m078_v006",
+      "meta_id": "d3_m078",
+      "domain": "History & Culture",
+      "instruction": "Construct an urban-exploration style poster titled 'Back-to-Back & Basin: Port Sterling Archaeology Tour'. Aimed at young heritage travelers and amateur industrial archaeologists, the tone is rugged, documentary, and tactile. The composition features a dynamic vertical photograph-style illustration looking up a steep flight of locks toward rows of chimney pots and slate roofs under an overcast northern sky. Color palette consists of damp slate gray, industrial brick crimson, weathered timber brown, and pale canal foam. The title is stamped across the center in stencil-cut typography. Bottom copy provides vital logistics: 'Discover hidden cellars, towpath stables, and workers' courts • May 22–23, 2027 • portsterling-history.example.com'."
+    },
+    {
+      "id": "d3_m078_v007",
+      "meta_id": "d3_m078",
+      "domain": "History & Culture",
+      "instruction": "Craft an active heritage poster for 'Pedal the Lock Flight: Wharf & Worker Heritage Route'. Target cycling tourists and active families with a dynamic 1930s-inspired lithographic rail-poster aesthetic. The main illustration depicts a cyclist on a towpath pausing beside an original iron lock balance beam, overlooking terraced weavers' cottages nestled in the canal valley. Palette includes sky blue, sage towpath green, brick ochre, and warm off-white borders. The header 'Pedal the Lock Flight' arches across the top in stylized hand-lettering. Bottom footer includes 'Guided Towpath Bike Tours • July 10 & 24, 2027 • Hire bikes available • Details at lockflight-tours.example.com' organized in clean, balanced ribbon banners."
+    },
+    {
+      "id": "d3_m078_v008",
+      "meta_id": "d3_m078",
+      "domain": "History & Culture",
+      "instruction": "Create a community arts-focused poster promoting 'Voices from the Cut: Millhands & Bargemen Walking Tour'. Designed for folk-culture lovers and local residents, the design uses a multi-layered screenprint approach with visible halftone dots and overlay textures. The artwork illustrates silhouettes of canal boatmen with towing mules against a backdrop of textile mills and tightly packed chimney rows. The color palette incorporates rose terracotta, dusty teal, and unbleached calico beige. The title is hand-rendered in expressive, humanist brush lettering. Include copy: 'An oral history & architectural walking journey • September 18–19, 2027 • Meeting at Forge Basin Heritage Centre • Reserve free passes at voicesfromthecut.example.com'."
+    },
+    {
+      "id": "d3_m078_v009",
+      "meta_id": "d3_m078",
+      "domain": "History & Culture",
+      "instruction": "Design a minimalist exhibition-style vertical poster titled 'Bricks, Barges & Basins: The 1840 Boomtown Survey'. Aimed at museum patrons and cultural tourists, the layout adopts a refined fine-art approach. The primary focal point is an intricate circular woodcut medal illustration placed dead-center, depicting a nineteenth-century canal lock-keeper's cottage flanked by a four-story workers' tenement. A muted palette of bone white, graphite black, and olive-drab wash lends gravitas. Position the title cleanly above the medallion in an understated classical serif typeface. Beneath the artwork, neatly format the text: 'Curator-Led Architectural Walking Tour • June 5, 2027 • Port Mercer Heritage Trust • Info at portmercer1840.example.com'."
+    },
+    {
+      "id": "d4_m050_v000",
+      "meta_id": "d4_m050",
+      "domain": "Education & Learning",
+      "instruction": "Create a vertical poster for Oakridge Elementary's 'Meet the Orchestra Safari!' taking place October 18–22, 2027, in the school library. The event invites children to explore four interactive listening stations featuring Strings, Woodwinds, Brass, and Percussion. Include the headline 'Meet the Orchestra Safari!', followed by 'Put on your ears, follow the sound trails, and stamp your passport at every instrument family!' Include contact details 'music@oakridge.example.com'. The visual style should evoke a vintage storybook adventure, featuring gentle animal characters playfully demonstrating cello, flute, trumpet, and snare drum. Use a warm palette of sage green, mustard yellow, terracotta, and soft cream. The layout must place the playful title at the top, illustrated stations in the center, and clear event logistics along the bottom banner."
+    },
+    {
+      "id": "d4_m050_v001",
+      "meta_id": "d4_m050",
+      "domain": "Education & Learning",
+      "instruction": "Design a vibrant, modern educational vertical poster for Pinecrest Elementary's 'Symphony Explorer Week,' running November 8–12, 2027, in the school commons. The poster must feature the main title 'Symphony Explorer Week: 4 Audio Hubs, Infinite Sounds' and explain the four instrument zones: Bowed Strings, Wind Changers, Bold Brass, and Rhythm Makers. Add key copy: 'Grab a pair of headphones, press play, and discover how an orchestra creates magic! Passports stamped daily.' Direct parents to 'pinecrest.example.com/music'. Use a bold Bauhaus-inspired design with clean geometric color blocking in royal blue, vermilion, lemon yellow, and white. Incorporate minimalist, graphic instrument silhouettes entwined with oversized headphones, using clean, structured sans-serif typography with strong visual hierarchy."
+    },
+    {
+      "id": "d4_m050_v002",
+      "meta_id": "d4_m050",
+      "domain": "Education & Learning",
+      "instruction": "Generate a whimsical vertical poster for Maple Hill Elementary promoting 'The Enchanted Instrument Woods,' held March 15–19, 2027, in the Music Hall. Main copy: 'Step into the Enchanted Woods! Put on glowing headphones and listen to the secret voices of Strings, Woodwinds, Brass, and Percussion.' Include the footer note: 'Classroom tours & recess listening sessions daily. Teacher sign-up: contact@maplehill.example.com'. The aesthetic should be magical and story-driven, set against deep twilight indigo with glowing gold, emerald green, and violet accents. Illustrate stylized fairytale trees with branches blossoming into violins, clarinets, french horns, and xylophones. The headline should feature an expressive, organic display font, with well-spaced, legible body text positioned neatly below the central fantasy scene."
+    },
+    {
+      "id": "d4_m050_v003",
+      "meta_id": "d4_m050",
+      "domain": "Education & Learning",
+      "instruction": "Produce an informative and friendly vertical poster for Crestview Elementary titled 'Discover the Four Instrument Families,' celebrating Music Appreciation Week from April 12–16, 2027, in the Sound Lab. Clearly outline the four dedicated listening booths: 1. Strings (Violin to Double Bass), 2. Woodwinds (Reeds and Air), 3. Brass (Bells and Buzz), 4. Percussion (Beats and Mallets). Copy: 'Interactive audio stations open during lunch and after school! Can you hear the difference?' Add website: 'crestview.example.com/soundlab'. Use a clean modular card layout with cheerful pastel tones including soft cyan, apricot coral, mint green, and buttercup yellow. Accompany each station with clear, friendly line-art icons of instruments and headphones, maintaining a balanced educational hierarchy ideal for hallway noticeboards."
+    },
+    {
+      "id": "d4_m050_v004",
+      "meta_id": "d4_m050",
+      "domain": "Education & Learning",
+      "instruction": "Design an energetic, comic-book-styled vertical poster for Horizon Elementary's 'Sonic Squad: Orchestra Mission!', scheduled for May 3–7, 2027, in the school auditorium. Headline: 'Join the Sonic Squad!' Subhead: 'Audio Mission: Decode the Orchestra Families!' Body copy: 'Suit up with interactive listening headsets! Tackle audio clues to unlock the superpowers of Strings, Brass, Woodwinds, and Percussion. Complete the mission to earn your Sound Hero Badge.' Include contact link 'horizon.example.com/orchestra'. The visual tone must be dynamic and heroic, using halftone dots, action bursts, bold diagonal panel lines, and high-contrast comic typography. Utilize electric cyan, magenta, energetic yellow, and heavy black outlines, creating an exciting atmosphere that engages reluctant older elementary students."
+    },
+    {
+      "id": "d4_m050_v005",
+      "meta_id": "d4_m050",
+      "domain": "Education & Learning",
+      "instruction": "Create an artistic cut-paper collage vertical poster for Sunnyvale Elementary's 'Sound Garden: Music Discovery Week', running September 20–24, 2027, in the atrium. Headline: 'Listen & Grow in the Sound Garden'. Key details: 'Tour 4 interactive listening pods and hear how Strings, Woodwinds, Brass, and Percussion blossom together. Audio passports available for Grades K–5!' Include contact info: 'arts@sunnyvale.example.com'. Visual style should feature textured, layered papercraft cutouts in a palette of warm terracotta, olive green, dusty lavender, and marigold on an oatmeal-textured background. Illustrate abstract botanical shapes gracefully transforming into brass bells, violin scrolls, and drum heads, paired with friendly, slightly rounded serif type that communicates warmth, creativity, and tactile discovery."
+    },
+    {
+      "id": "d4_m050_v006",
+      "meta_id": "d4_m050",
+      "domain": "Education & Learning",
+      "instruction": "Generate a futuristic sci-fi vertical poster promoting Valley View Elementary's 'Galactic Sound Lab: Instrument Explorers', taking place February 8–12, 2027, at the Media Center. Headline: 'Mission: Galactic Sound Lab'. Subtitle: 'Dock your headphones at 4 planetary audio stations: The Brass Nebula, String Constellation, Woodwind Orbit, and Percussion Core.' Include copy: 'Listen closely, log sound frequencies, and earn your Space Cadet Conductor Wings!' Footer details: 'Learn more at valleyview.example.com/space'. The design should feature deep cosmos navy and dark purple with luminous neon teal and lime green accents. Depict a friendly retro astronaut floating alongside rocket-shaped horns, satellite timpani, and constellation string instruments, with sleek, readable sans-serif typography guiding viewers downward."
+    },
+    {
+      "id": "d4_m050_v007",
+      "meta_id": "d4_m050",
+      "domain": "Education & Learning",
+      "instruction": "Produce an elegant yet kid-friendly vertical poster designed like a vintage concert ticket for Birchwood Academy's 'All Ears! Music Appreciation Week', October 4–8, 2027. Main header: 'All Ears! The Great Orchestra Experience'. Core copy: 'Collect your golden listening badge at the door! Four hands-on audio stations: Bows & Strings, Reeds & Whistles, Horns & Tubes, Sticks & Skins. Put on your headphones and choose your favorite sound!' Add the school contact: 'info@birchwood.example.com'. The aesthetic should evoke traditional letterpress printing, featuring cream textured paper with deep navy blue and metallic antique gold ink. Use playful decorative borders, engraved-style instrument illustrations adapted with cheerful expressions, and distinct section dividers to keep all event details crisp and easy to scan."
+    },
+    {
+      "id": "d4_m050_v008",
+      "meta_id": "d4_m050",
+      "domain": "Education & Learning",
+      "instruction": "Design a vibrant chalkboard-style vertical poster for Meadowbrook Elementary's 'Tune In! Orchestra Discovery Week', scheduled for January 25–29, 2027. Large headline: 'Tune In! Discover the Orchestra'. Feature four clearly labeled chalk-drawn corners: 'Pluck (Strings)', 'Blow (Woodwinds)', 'Buzz (Brass)', and 'Strike (Percussion)'. Key copy: 'Visit our interactive headphone corners in the music room. Complete the sound scavenger hunt to win your golden treble clef ribbon!' Include web address: 'meadowbrook.example.com/musicweek'. The visual approach requires a rich slate chalkboard background with colorful hand-drawn chalk textures in mint, sky blue, butter yellow, and coral pink. Incorporate hand-lettered chalk typography, swirling musical staves, headphones, and sketch-style instrument doodles for a warm, participatory classroom feel."
+    },
+    {
+      "id": "d4_m050_v009",
+      "meta_id": "d4_m050",
+      "domain": "Education & Learning",
+      "instruction": "Create a vertical poster with a clean Scandinavian design aesthetic for Greenfield Primary School's 'Little Ears, Big Symphony', happening November 15–19, 2027, in the gymnasium. Headline: 'Little Ears, Big Symphony: An Interactive Sound Lab'. Body copy: 'Step into four dedicated listening pods. Discover how violins sing, flutes flutter, trumpets blast, and drums thunder! Designed especially for young listeners in Grades K–6.' Add contact information: 'hello@greenfield.example.com'. The aesthetic must emphasize generous whitespace, minimalist geometric silhouettes of instruments, and clean circular headphone listening pod motifs. Use a refined, child-friendly palette of muted cobalt blue, warm clay, mustard, and soft blush on an off-white background, paired with balanced, elegant modern typography that appeals equally to educators, parents, and curious students."
+    },
+    {
+      "id": "d4_m090_v000",
+      "meta_id": "d4_m090",
+      "domain": "Education & Learning",
+      "instruction": "Create a vertical academic poster for a faculty development workshop titled 'Beyond Badges & Points: Cultivating Autonomy in Higher Ed.' The audience is university professors and instructional designers. Key copy includes: 'A Deep-Dive Workshop on Intrinsic Motivation and Gameful Course Design,' 'Date: October 14, 2027,' 'Location: Alden Hall & Virtual Stream,' 'Speaker: Dr. Elena Rostova,' and 'Register at example.com/gamify27.' Use a refined Swiss-style grid with ample negative space. Visuals should feature clean, abstract geometric tangram shapes subtly locking into an open book motif. The color palette must focus on muted slate blue, rich terracotta, and warm off-white. Establish strong typographical hierarchy with heavy sans-serif headers and legible serif body text."
+    },
+    {
+      "id": "d4_m090_v001",
+      "meta_id": "d4_m090",
+      "domain": "Education & Learning",
+      "instruction": "Design a vibrant, welcoming vertical workshop poster targeted at K-12 educators, titled 'Play to Learn, Not Just to Win.' The session focuses on self-determination theory and cooperative classroom mechanics. Essential details to display: 'Fostering Curiosity Over Extrinsic Rewards,' 'Hosted by Marcus Vance, M.Ed.,' 'March 22, 2027 | 9:00 AM – 3:30 PM,' 'Oakridge Education Center,' and 'Reserve your seat: example.com/playlearn.' The aesthetic should feel organic and approachable, featuring a textured vector illustration of diverse students navigating an open-ended botanical maze. Use a grounded palette of forest green, golden marigold, and soft linen. Organize information cleanly using rounded rectangular cards layered over subtle pencil-sketch background textures."
+    },
+    {
+      "id": "d4_m090_v002",
+      "meta_id": "d4_m090",
+      "domain": "Education & Learning",
+      "instruction": "Generate a tech-forward vertical promotional poster titled 'Designing Curiosity: Gamification Architecture for EdTech.' Target curriculum engineers, LMS administrators, and digital educators. Include the copy: 'Bridge Engagement and Deep Learning Without Skinner-Box Tactics,' 'Lead Instructor: Talia Lin,' 'May 8, 2027 | Interactive Virtual Studio,' and 'Enrollment: example.com/curiosity-lab.' Use an isometric blueprint aesthetic showing branching learner progression pathways transitioning from glowing circuitry into intricate organic tree rings. The palette should use deep navy blue, electric cyan, cool grey, and crisp white. Prioritize technical precision, monospace subheaders, high contrast, and a razor-sharp modular split-screen layout with key workshop takeaways displayed in concise bulleted callouts."
+    },
+    {
+      "id": "d4_m090_v003",
+      "meta_id": "d4_m090",
+      "domain": "Education & Learning",
+      "instruction": "Craft a bold Bauhaus-inspired vertical poster for a secondary STEM educator seminar titled 'Fuel the Drive: Intrinsic Gamification in STEM.' Key information: 'Move Beyond Leaderboards to Authentic Problem-Based Quests,' 'Featuring Keynote by Dr. Aris Thorne,' 'September 18, 2027 | Metro Science Institute,' and 'Details: stem-engage@example.com.' The design must rely on striking constructivist geometry—interlocking compasses, gears, and polyhedral dice forming a unified dynamic spiral. Use a stark primary palette of deep cobalt, warm cadmium red, ochre, and parchment cream. Apply bold, diagonal typography and strong structural rules to guide the eye directly from the workshop title down to the date and registration call to action."
+    },
+    {
+      "id": "d4_m090_v004",
+      "meta_id": "d4_m090",
+      "domain": "Education & Learning",
+      "instruction": "Produce a vertical Risograph-styled poster for an alternative education workshop titled 'The Joy of Mastery: Ethical Game Dynamics.' Target progressive, Montessori, and project-based educators. Feature the text: 'Empowering Student Agency Through Meaningful Challenge,' 'Facilitated by Nina Patel,' 'Saturday, June 5, 2027,' 'Beacon Community Campus,' and 'Sign up at example.com/mastery-workshop.' The visual style requires a two-color overlay print texture in dusty coral and deep forest teal on speckled recycled paper. The central artwork should depict stylized hands building a puzzle tower where pieces organically turn into soaring birds. Keep the typography handcrafted yet clean, with an unhurried, thoughtful layout celebrating craftsmanship and mindful pedagogy."
+    },
+    {
+      "id": "d4_m090_v005",
+      "meta_id": "d4_m090",
+      "domain": "Education & Learning",
+      "instruction": "Create an editorial, sophisticated vertical poster titled 'Autonomous Engagement: Adult Learning Beyond the Leaderboard.' The intended audience is corporate trainers and workforce educators. Workshop copy: 'Aligning Game Mechanics with Real Workplace Competency,' 'Guest Speaker: Julian Croft,' 'November 12, 2027 | The Zenith Executive Center,' and 'Secure Passes: example.com/autonomous.' The visual style should mimic a prestigious design magazine cover: dramatic high-contrast typography, an elegant modern serif headline, and generous white space. Incorporate an abstract 3D sculpture illustration representing multidimensional skill growth in burnished brass and emerald green set against charcoal black. The layout must feel restrained, professional, and authoritative, emphasizing intellectual depth."
+    },
+    {
+      "id": "d4_m090_v006",
+      "meta_id": "d4_m090",
+      "domain": "Education & Learning",
+      "instruction": "Design a vertical medical-education workshop poster titled 'Simulated Stakes: Meaningful Gamification in Clinical Training.' Targeted at healthcare instructors and nursing preceptors. Key copy: 'Designing Scenario Challenges That Build Clinical Intuition Without Anxiety,' 'Speaker: Dr. Soren Møller,' 'April 16, 2027,' 'St. Jude Health Sciences Auditorium,' and 'Information: example.com/clinical-game.' Adopt a clean, clinical-modernist aesthetic with an icy cyan, soft sage, and slate grey palette. The central graphic should show an elegant vector electrocardiogram waveform harmoniously transforming into a cooperative labyrinth. Structure the layout with crisp horizontal divider lines, data-card badges for workshop schedules, and immaculate sans-serif typographic alignment to project clinical credibility and pedagogical rigor."
+    },
+    {
+      "id": "d4_m090_v007",
+      "meta_id": "d4_m090",
+      "domain": "Education & Learning",
+      "instruction": "Construct a retro-modern vertical poster titled 'Ignite the Spark: Engaging Nontraditional Learners.' Audience: community college faculty and adult literacy instructors. Key details to incorporate: 'Gamified Frameworks That Honor Learner Autonomy and Experience,' 'Workshop Leader: Prof. Clara Gomez,' 'July 20, 2027 | Cascade Civic Library,' and 'RSVP: example.com/ignite-spark.' The visual design should draw from warm 1970s informational graphics: undulating parallel contour lines, rounded sans-serif display typography, and a warm color scheme of mustard yellow, burnt umber, and olive green. Visual motifs include open textbooks smoothly transitioning into game board stepping-stones. Maintain a friendly, supportive tone with centered text hierarchy and clear visual flow."
+    },
+    {
+      "id": "d4_m090_v008",
+      "meta_id": "d4_m090",
+      "domain": "Education & Learning",
+      "instruction": "Develop a vertical poster for language teachers titled 'Quest for Fluency: Narrative Gamification in Language Acquisition.' Audience: ESL and world-language educators. Key information: 'How Role-Playing and Story-Driven Challenges Foster Natural Communication,' 'Presenter: Kenji Sato,' 'August 27, 2027,' 'Global Linguistics Hub,' and 'Apply: example.com/quest-fluency.' The visual tone should evoke contemporary literary book cover design. Use a palette of midnight plum, antique gold, and warm ivory. Feature a delicate line-art illustration of an open passport unfolding into a fantasy topographical map with conversational quest markers. Keep typography literary and refined, employing an elegant transitional serif title paired with tidy, unobtrusive schedule details."
+    },
+    {
+      "id": "d4_m090_v009",
+      "meta_id": "d4_m090",
+      "domain": "Education & Learning",
+      "instruction": "Design an accessible vertical poster titled 'Balanced Play: Neurodiversity-Affirming Gamification in Education.' Audience: special education teachers and school counselors. Key text includes: 'Crafting Low-Stress, High-Agency Classrooms for Diverse Learners,' 'Hosted by Dr. Maya Lindqvist,' 'October 29, 2027,' 'Horizon Learning Center,' and 'Register online at example.com/balanced-play.' Apply universal design principles: high legibility, clean visual hierarchy, and sensory-friendly spacing. The color palette features soothing periwinkle, buttercup yellow, and deep charcoal on an off-white background. The central graphic should feature soft, rounded modular blocks rearranging into a supportive archway. Organize the event details into clearly delimited, rounded text blocks to maximize readability."
+    },
+    {
+      "id": "d4_m095_v000",
+      "meta_id": "d4_m095",
+      "domain": "Education & Learning",
+      "instruction": "Create a vertical poster announcing a faculty training session titled 'Design for Every Learner: Screen-Reader Ready Syllabi.' The event takes place on October 14, 2027, from 2:00 PM to 4:00 PM in North Hall 302 and via Zoom. Instructors will learn semantic heading structure, meaningful hyperlink styling, and accessible slide layouts. Key copy includes 'Register at example.com/accessible-syllabi' and 'Presented by the Office of Digital Inclusion.' Adopt a high-contrast Swiss typographic style using a stark palette of pure white, jet black, and international safety orange. Layout must feature a rigid grid with oversized sans-serif typography, prominent visual badges mimicking '<H1>' and '<H2>' heading tags, and a bold footer bar containing all scheduling and registration details."
+    },
+    {
+      "id": "d4_m095_v001",
+      "meta_id": "d4_m095",
+      "domain": "Education & Learning",
+      "instruction": "Design a vertical campus poster for graduate teaching assistants titled 'Readable by All: Syllabi & Slide Accessibility.' Date and location: November 9, 2027, from 10:00 AM to 12:00 PM at Teaching Commons Room 114, with inquiries sent to workshop@example.com. The workshop covers writing concise alternative text for figures and formatting presentation master slides for screen readers. Utilize a warm humanist collage aesthetic with muted sage green, terracotta, and warm paper textures. The central visual should showcase layered paper cutouts of documents blooming into rhythmic soundwaves to symbolize screen-reader speech. Use an elegant book serif headline, clear bullet points for session takeaways, and a clean, grounded cream footer block."
+    },
+    {
+      "id": "d4_m095_v002",
+      "meta_id": "d4_m095",
+      "domain": "Education & Learning",
+      "instruction": "Generate a vertical poster targeted at STEM instructors titled 'Code-Free Accessibility: Digital Course Materials.' The workshop runs on September 22, 2027, from 1:00 PM to 3:30 PM in Science & Engineering Center Lab 4B. Highlight topics: reading-order sequencing in PowerPoint, accessible PDF export from LaTeX/Word, and descriptive equation tags. Include call-to-action: 'RSVP at digitalpedagogy@example.com.' Adopt a dark-mode technical UI aesthetic with deep navy background, electric cyan lines, and lime-green accents. Visually frame the poster around a wireframe lecture slide diagram displaying numbered focus-order paths. Keep typography sharp with clean monospace subheadings, organized card-based content modules, and high-visibility contact details at the base."
+    },
+    {
+      "id": "d4_m095_v003",
+      "meta_id": "d4_m095",
+      "domain": "Education & Learning",
+      "instruction": "Design a vibrant vertical risograph-style poster titled 'Clear Paths: Making Syllabi Screen-Reader Ready.' Scheduled for Friday, October 29, 2027, from 11:00 AM to 1:00 PM in Memorial Union Suite B. Participants will practice testing course files with real screen readers and fixing common table header errors. Include 'Sign up at example.com/clearpaths.' The visual tone should feel approachable and creative, utilizing a two-color risograph look in sunflower yellow and cobalt blue with subtle halftone dot textures. Illustrate an open course syllabus unspooling into smooth audio waveforms and friendly cursor motifs. Employ bold retro-academic display typography, diagonal section banners, and a distinct stamped registration box at the bottom."
+    },
+    {
+      "id": "d4_m095_v004",
+      "meta_id": "d4_m095",
+      "domain": "Education & Learning",
+      "instruction": "Produce a vertical poster for department chairs and senior lecturers titled 'Universal Design in Practice: Accessible Course Assets.' The session is scheduled for December 3, 2027, from 9:30 AM to 11:30 AM in the Faculty Senate Lounge; contact access@example.com for reserved seating. Core copy outlines institutional standards for syllabus navigation, contrast ratios, and screen-reader document trees. Apply a minimalist editorial aesthetic inspired by high-end academic journals, featuring deep forest green, warm cream, and rich burgundy accents. The layout should emphasize generous negative space, refined thin rules, a centered classical serif title, and a single precise line-art icon representing acoustic speech and document structure."
+    },
+    {
+      "id": "d4_m095_v005",
+      "meta_id": "d4_m095",
+      "domain": "Education & Learning",
+      "instruction": "Create a bold Bauhaus-inspired vertical poster titled 'Form, Function & Screen Readers: Slide & Syllabus Workshop.' Event details: Wednesday, November 17, 2027, from 3:00 PM to 5:00 PM in Art & Architecture Hall 205. Key copy: 'Master structural headings, table summaries, and slide reading order' and 'Register: design.edu/workshop.' Use a striking geometric constructivist style using vermilion red, deep royal blue, and warm canvas beige. Construct the visual hierarchy with interlocking geometric shapes forming stylized letterforms and audio frequency bars. Use asymmetrical layout balances, stark sans-serif typography set along geometric color blocks, and a crisp framed information panel across the lower third."
+    },
+    {
+      "id": "d4_m095_v006",
+      "meta_id": "d4_m095",
+      "domain": "Education & Learning",
+      "instruction": "Design a contemporary vertical poster titled 'Beyond the Visual: Accessible Slides & Syllabi Workshop.' The session takes place October 5, 2027, from 1:00 PM to 3:00 PM EDT at the Virtual Campus Hub with live hands-on practice. Registration link: example.com/inclusive-hub. Highlight key learning points: 'Alt-Text Essentials,' 'Screen Reader Audio Testing,' and 'Clean Slide Structure.' Visual style should be sleek and modern, using soft lavender, slate gray, and crisp white cards. The main graphic should display a floating lecture slide preview enclosed by softly illuminated focus rings demonstrating proper screen-reader traversal. Use rounded button-style date badges, modern neo-grotesque type, and clear hierarchical spacing."
+    },
+    {
+      "id": "d4_m095_v007",
+      "meta_id": "d4_m095",
+      "domain": "Education & Learning",
+      "instruction": "Generate a friendly vertical poster for new instructors titled 'Tune In: Building Screen-Reader Friendly Syllabi.' The workshop happens August 26, 2027, from 10:00 AM to 12:30 PM in Student Success Center Room 12. Information note: 'Bring your current syllabus draft on a laptop. Contact ta-training@example.com to register.' Use a welcoming, flat-vector illustrative style with mustard yellow, cornflower blue, and coral on an off-white background. The central artwork should depict an instructor wearing headphones listening to a floating document marked with cheerful validation checkmarks and tag badges. Present workshop details in rounded pastel containers with playful sans-serif headers and clear, legible body text."
+    },
+    {
+      "id": "d4_m095_v008",
+      "meta_id": "d4_m095",
+      "domain": "Education & Learning",
+      "instruction": "Produce an ultra-accessible, high-contrast vertical poster titled 'A11Y ON CAMPUS: Digital Document Accessibility Intensive.' Held on November 4, 2027, from 1:30 PM to 4:00 PM in Central Library Auditorium and online. Registration details: example.com/a11y-intensive. Copy emphasizes: 'Hands-on training for syllabi, slide decks, and handouts. Compliant with universal digital standards.' Practice strict accessibility principles in the poster itself: deep black background, large high-visibility yellow text (#FFE500), and crisp white accents. Avoid low-contrast decorative elements. Organize the poster with a stark, brutalist grid featuring large tabular content blocks for time, location, and curriculum highlights, ensuring maximum immediate legibility."
+    },
+    {
+      "id": "d4_m095_v009",
+      "meta_id": "d4_m095",
+      "domain": "Education & Learning",
+      "instruction": "Design a technical vertical poster titled 'Architecting Inclusive Documents: Syllabi & Slide Decks.' Date: October 19, 2027, 2:00 PM to 4:30 PM in Innovation Hall Room 408. RSVP via stem-access@example.com. Topics cover nested heading hierarchies, reading-order verification, and screen-reader compatibility for complex diagrams. Visual concept is an engineering blueprint style featuring deep cyan-blue background with crisp white precision drafting lines and grid marks. The central illustration breaks down a sample lecture slide into exploded schematic layers showing text tags, image descriptions, and audio flow vectors. Use technical monospaced type for subheads and dates, aligned within ruled grid modules and measurement markers."
+    },
+    {
+      "id": "d5_m031_v000",
+      "meta_id": "d5_m031",
+      "domain": "Art & Creativity",
+      "instruction": "Create a vertical poster for 'The Oakhaven Solstice Lantern Procession' celebrating the winter solstice. Key text: 'Mark the longest night. Saturday, December 18, 2027. Procession departs Town Green at 6:00 PM. Hand-built willow and tissue-paper sculptures welcome. Community workshop information at oakhavenarts.example.com.' Adopt a folkloric woodblock-print style. The visual focus is a towering, glowing stag lantern constructed of visible bent willow branches and translucent paper, illuminating a snowy village trail. Use an earthy, mystic palette of deep indigo, soot black, and warm glowing ochre. Feature centered, hand-carved rustic serif display typography framed by stylized willow boughs along the borders, establishing a quiet, artisanal, and reverent community mood."
+    },
+    {
+      "id": "d5_m031_v001",
+      "meta_id": "d5_m031",
+      "domain": "Art & Creativity",
+      "instruction": "Design a whimsical vertical poster for 'Starlight Beasts: Winter Solstice Lantern Walk'. Event copy: 'Bramble Park Pavilion, Sunday, December 19, 2027. Gathering at 5:00 PM, parade at 5:30 PM. Warm cider provided! Carry your own willow lantern or carry ours. Register at bramblepark.example.com.' Target families with a storybook watercolor illustration style showing children and parents walking through gentle snowfall carrying illuminated fox, hare, and owl tissue-paper lanterns. Use soft midnight navy, muted lavender, and brilliant buttercup-yellow glows. Arrange playful, friendly hand-lettered display typography across the top, placing clear sans-serif logistical details in an open snowy foreground at the bottom to create an inviting, magical tone."
+    },
+    {
+      "id": "d5_m031_v002",
+      "meta_id": "d5_m031",
+      "domain": "Art & Creativity",
+      "instruction": "Produce a contemporary vertical poster for 'LUMEN: Solstice Lantern Procession 2027'. Required copy: 'December 21, 2027. Depart North Atrium at 7:00 PM. Celebrating community sculptural forms in willow reed and tissue paper. Organized by Civic Arts Guild. Details: lumenparade.example.com.' Target art students and design enthusiasts using a high-concept, minimalist visual approach. The centerpiece is a macro photograph-style render of an abstract, geometric lantern showing taut willow framework and glowing golden paper planes against an obsidian background. Apply a disciplined Swiss-style layout with an asymmetrical grid, stark high-contrast typography, and a restricted palette of pure black, parchment white, and radiant cadmium amber."
+    },
+    {
+      "id": "d5_m031_v003",
+      "meta_id": "d5_m031",
+      "domain": "Art & Creativity",
+      "instruction": "Draft a vertical screen-printed festival poster for the 'Rivertown Solstice Lantern Carnival'. Information to include: 'Light up the riverbank! Tuesday, December 21, 2027. 6:00 PM to 8:30 PM. Meet at Pier 4 Plaza. Handcrafted tissue lanterns, live brass band, and warm treats. Info: rivertownlanterns.example.com.' Aim for a celebratory, vibrant tone using bold retro screen-print graphics with subtle halftone textures. The lower half features silhouettes of cheering neighbors hoisting giant glowing paper fish and river-boat sculptures, while the upper half features bold arched carnival lettering. Use a palette of deep teal, rich plum, marigold yellow, and warm cream, accented by clear date and venue badges."
+    },
+    {
+      "id": "d5_m031_v004",
+      "meta_id": "d5_m031",
+      "domain": "Art & Creativity",
+      "instruction": "Develop a vertical poster for 'Solstice Flora: Lantern Walk at the Arboretum'. Essential copy: 'Saturday, December 18, 2027. Gates open 5:30 PM. Botanical lantern procession starts at 6:15 PM. Pinecrest Arboretum, Meadow Gate. RSVP: pinecrestarb.example.com.' The aesthetic should reflect vintage botanical illustration mixed with luminous craft art. The central illustration features an enormous, glowing lantern sculpture shaped like an acorn and winter seedpod, highlighting intricate woven willow ribs under translucent paper. Frame the composition with finely inked winterberry and pine boughs. Use an organic palette of antique parchment, forest green, sepia line work, and radiant core yellow, complemented by classical serif typography for an elegant, naturalist audience."
+    },
+    {
+      "id": "d5_m031_v005",
+      "meta_id": "d5_m031",
+      "domain": "Art & Creativity",
+      "instruction": "Construct a vertical poster for 'The Longest Night: Solstice Lantern March'. Event details: 'Stand against the dark. Tuesday, December 21, 2027. 6:30 PM. Assembly at High Bridge Overlook. Bring handcrafted paper lanterns. Safety rules and route maps: longestnight.example.com.' Target evening walkers and photographers with a dramatic, cinematic chiaroscuro style. A colossal, glowing willow-and-tissue lunar moth lantern dominates the midground, casting harsh warm light across misty winter trees and the shadowed figures walking beneath it. Palette consists of pitch black, cold slate, and intense lantern gold. Use heavy, condensed modern grotesque typography arranged in a strong flush-left alignment, delivering a serious, evocative, and powerful visual tone."
+    },
+    {
+      "id": "d5_m031_v006",
+      "meta_id": "d5_m031",
+      "domain": "Art & Creativity",
+      "instruction": "Design a tactile vertical craft poster for 'Willow & Light: Community Solstice Parade'. Main copy: 'Join our handmade winter procession. Sunday, December 19, 2027. 5:00 PM at Mill Creek Center. Featuring live acoustic music and neighborhood lantern sculptures. Details: millcreekarts.example.com.' Use a dimensional cut-paper shadowbox style with visible layered paper textures and gentle drop shadows. Illustrate charming paper-cut houses along the base beneath a night sky filled with glowing geometric lanterns made of willow twigs and crinkled tissue paper. Employ a gentle palette of twilight mauve, dusky blue, soft peach, and warm candlelight gold, paired with friendly, rounded slab-serif typography to convey warmth, community togetherness, and approachable crafting."
+    },
+    {
+      "id": "d5_m031_v007",
+      "meta_id": "d5_m031",
+      "domain": "Art & Creativity",
+      "instruction": "Generate a vertical heritage poster for the 'Old Town Solstice Lantern Pageant'. Key information: 'An ancient midwinter ritual reborn. December 21, 2027. Gather at Market Cross at 6:00 PM. Procession through historic cobbled lanes. Music and hot spiced punch. Inquiries: oldtownsolstice.example.com.' Use an illuminated-manuscript-inspired aesthetic with medieval folk influences. Center a magnificent willow-frame sun sculpture glowing through amber tissue, held aloft by long timber poles against medieval gables. Incorporate an ornate decorative border of interwoven willow stems and ivy. The color scheme features deep garnet red, twilight blue, and rich gold leaf tones, with traditional uncial-styled display headlines and refined classical serif body text."
+    },
+    {
+      "id": "d5_m031_v008",
+      "meta_id": "d5_m031",
+      "domain": "Art & Creativity",
+      "instruction": "Create an urban vertical poster for 'SOLSTICE GLOW 2027: Lantern Action'. Mandatory text: 'Reclaim the longest night with light and sound. 12.21.2027 | 7:00 PM Sharp. Launch: Warehouse District Rail Yard. Bring DIY willow and tissue creations. Sound stages and maps: solsticeglow2027.example.com.' Direct this toward a young urban audience using an expressive, kinetic street-poster style. Massive, diagonal sans-serif typography slices across the page, layered over high-contrast silhouette figures carrying glowing, oversized abstract willow sculptures. Use a gritty palette of industrial charcoal, raw plaster white, electric amber, and neon marigold. Integrate distressed textures and stencil details to establish an urgent, high-energy, DIY community-art atmosphere."
+    },
+    {
+      "id": "d5_m031_v009",
+      "meta_id": "d5_m031",
+      "domain": "Art & Creativity",
+      "instruction": "Design a vertical poster for 'Constellations in Willow: Winter Solstice Walk'. Copy requirements: 'Carry the stars through the dark. Tuesday, December 21, 2027. Meet at 6:30 PM, Lakeside Promenade. Featuring floating celestial lanterns of bent willow and paper. Silent walk begins at dusk. Details: constellationwalk.example.com.' Target romantic and reflective evening visitors with an ethereal celestial design. The illustration showcases delicate star, moon, and comet lanterns glowing softly along a dark reflective lake, surrounded by faint astronomical chart line-work. Use an atmospheric palette of midnight blue, deep violet, and shimmering lemon chiffon. Utilize widely spaced, elegant serif typography with generous negative space to create a serene, meditative, and poetic mood."
+    },
+    {
+      "id": "d5_m073_v000",
+      "meta_id": "d5_m073",
+      "domain": "Art & Creativity",
+      "instruction": "Design a warm, community-centered vertical poster for 'Threads Across Borders: A Living Tapestry,' a collaborative fiber art installation at the Haven Community Center. From April 12–28, 2027, residents are invited to stitch their personal migration routes onto a massive suspended canvas. Visually, incorporate a rich patchwork border framing an illustration of diverse hands threading needles into a communal fabric map. Use an earthy, inviting palette of terracotta, ochre, forest green, and unbleached cotton. Top hierarchy should feature the bold serif title, followed by the workshop dates, daily drop-in hours (10 AM–6 PM), and call to action: 'No experience needed—materials provided.' Bottom footer must display 'Join the circle: info@havenarts.example.com | 404 Willow Avenue.' Ensure a cozy, handcrafted aesthetic with visible textile textures and loose embroidery stitches looping around key text blocks."
+    },
+    {
+      "id": "d5_m073_v001",
+      "meta_id": "d5_m073",
+      "domain": "Art & Creativity",
+      "instruction": "Create a striking, minimalist vertical exhibition poster for 'The Common Weave: Diasporic Cartographies,' hosted at the Lumina Gallery of Contemporary Art from June 5 to July 20, 2027. The project invites global diaspora communities to embroider their relocation narratives onto a monumental 40-foot linen scroll. Emphasize an avant-garde Swiss typographic style with generous negative space. The composition should feature an asymmetrical split: crisp stark-white background on the left and deep charcoal on the right, spliced by a single vivid vermilion embroidered stitch line running top to bottom. Key copy includes 'Open Community Stitching Sessions Every Saturday' and 'Register at luminagallery.example.com/weave.' Use an elegant modern grotesk typeface, maintaining rigorous grid alignment. The visual tone must feel contemplative, architectural, and deeply intentional."
+    },
+    {
+      "id": "d5_m073_v002",
+      "meta_id": "d5_m073",
+      "domain": "Art & Creativity",
+      "instruction": "Design a vibrant, culturally rich vertical poster announcing 'Raíces y Rutas: Embroidering Our Journeys,' an outdoor communal textile installation at Plaza del Sol. From September 18 to October 3, 2027, community members will weave and stitch personal family migration memories into a 50-foot hanging textile. Visual style should draw inspiration from Latin American arpilleras and Otomí textile art, bursting with marigold yellow, deep indigo, cochineal red, and turquoise. The central illustration should show stylized birds and floral vines morphing into topographic route lines stitched across textured burlap. Prominently display the bilingual subline: 'Every stitch carries a home / Cada puntada lleva un hogar.' Include essential details: 'Free workshops daily | Materials and translation available | Contact: raices@plazadelsol.example.com.' Tone must be celebratory, communal, and intensely tactile."
+    },
+    {
+      "id": "d5_m073_v003",
+      "meta_id": "d5_m073",
+      "domain": "Art & Creativity",
+      "instruction": "Draft a clean, informative vertical poster for the Westside Civic Library announcing 'Stitch by Stitch: Our City’s Migration Story,' running May 1–15, 2027. The poster must communicate a structured municipal arts initiative where patrons of all ages embroider personal family arrivals onto a collaborative textile wall. Use a crisp modular three-tier layout: the top section holds a friendly bold sans-serif title; the middle displays an architectural illustration of the suspended multi-panel tapestry within the library atrium; the lower third houses dates, hourly stitching schedules, and contact info (librarycrafts@westside.example.com). Use a civic-minded yet artistic palette of slate blue, mustard, off-white, and warm coral. The design must feel welcoming, highly legible, accessible to seniors and children, and structured with neat informational badges."
+    },
+    {
+      "id": "d5_m073_v004",
+      "meta_id": "d5_m073",
+      "domain": "Art & Creativity",
+      "instruction": "Design an energetic, risograph-style vertical poster for 'MAP THE UNSEEN: Collective Needlework Action,' an art-activism installation at The Factory Basement, running August 14–22, 2027. Youth and migrant solidarity groups will embroider untold crossing narratives onto a continuous raw-denim banner. Visual direction requires a raw, two-color riso print aesthetic using fluorescent hot pink and deep petrol blue with simulated screen-print misregistration and halftone grain. Typography should be loud, distressed, and arranged in dynamic diagonal banners intersecting an abstract illustration of tangled embroidery skeins and compass needles. Feature key text: 'Bring your story. Take up the needle.' and 'All generations welcome | RSVP at maptheunseen.example.com.' The tone must feel urgent, grassroots, rebellious, and deeply collaborative."
+    },
+    {
+      "id": "d5_m073_v005",
+      "meta_id": "d5_m073",
+      "domain": "Art & Creativity",
+      "instruction": "Create an ethereal, poetic vertical poster for 'Cartographies of Thread: Memory, Displacement, and Kinship,' an open-participation textile project at the Oakhaven Heritage Museum, October 8–30, 2027. Participants are invited to add delicate stitches denoting personal journeys onto a vast, semi-translucent silk organza veil. The visual design should evoke stillness and contemplation, featuring an expanse of pale misty grey and unbleached silk tones, accented with shimmering metallic gold and sage embroidery vectors. Center a refined transitional serif headline over a ghosted silhouette of an antique navigational map laced with gold filament. Include the poetic copy: 'A communal veil of where we came from and where we stand.' Place session registration info (oakhavenmuseum.example.com/threads) neatly in small, tracked-out capitals at the bottom margin."
+    },
+    {
+      "id": "d5_m073_v006",
+      "meta_id": "d5_m073",
+      "domain": "Art & Creativity",
+      "instruction": "Produce a high-impact, urban industrial vertical poster for 'THE SHARED HEMS PROJECT,' an expansive public art residency at Dock 14 Cultural Center from July 10 to August 2, 2027. The initiative asks commuters and immigrant workers to contribute embroidered yarn patches detailing journeys of labor and relocation to a towering burlap wall. The layout must utilize heavy condensed industrial type stacked across the top and bottom in stark asphalt black and safety orange, contrasted with a raw canvas background. The central artwork should depict a photorealistic close-up vector of rough woven sacking pierced by thick, multicolored knitting yarns forming interconnected transit lines. Key details: 'Open Daily 12–8 PM | Drop In Any Time | dock14arts.example.com.' Tone: rugged, authentic, civic, and bold."
+    },
+    {
+      "id": "d5_m073_v007",
+      "meta_id": "d5_m073",
+      "domain": "Art & Creativity",
+      "instruction": "Design an archival, storybook-style vertical poster for 'Woven Memories: The Intergenerational Migration Tapestry,' staged at the St. Jude Archive & Reading Rooms from November 5–20, 2027. The project invites elders and grandchildren to co-embroider family departure and arrival dates into a collaborative heirloom quilt. Emphasize a vintage botanical bookplate look with a warm parchment background, deckled edges, and an intricate floral-and-vine border intertwined with sewing needles and thimbles. Typography must feature classic antique serifs paired with handwritten cursive accents in faded walnut ink and dusty rose. Key information includes: 'Oral History Recordings & Stitching Circles Every Thursday' and 'Materials Provided | Inquiries: archive@stjudecommunity.example.com.' The visual mood must be nostalgic, respectful, warm, and deeply historic."
+    },
+    {
+      "id": "d5_m073_v008",
+      "meta_id": "d5_m073",
+      "domain": "Art & Creativity",
+      "instruction": "Construct a vibrant, folk-modernist vertical poster for 'PULLING TOGETHER: The Grand Community Tapestry,' displayed at the Riverside Arts Pavilion from March 6–21, 2027. The poster invites neighbors across all cultural backgrounds to contribute embroidered symbols of heritage to a giant 30-meter suspended linen mural. Use bold, Matisse-inspired gouache cut-out silhouettes in cobalt blue, cadmium red, sunshine yellow, and mint green against an oatmeal linen texture. Illustrate stylized communal hands stretching across the poster holding threaded needles around a collective central circle. Prominently display the playful, hand-lettered headline, with secondary clean sans-serif text detailing workshop hours (Tues–Sun, 11 AM–7 PM) and web link (riversidearts.example.com/pulling). The overall atmosphere should be joyous, bold, optimistic, and radically community-driven."
+    },
+    {
+      "id": "d5_m073_v009",
+      "meta_id": "d5_m073",
+      "domain": "Art & Creativity",
+      "instruction": "Design an organic, sustainable-art vertical poster for 'Indigo Lines & Wild Silks: Embroidering Diaspora' at the Greenwood Botanical Conservatory, May 14–31, 2027. Visitors will embroider personal migration paths onto a collaborative banner naturally dyed with neighborhood plants. The visual style must celebrate botanical craft: a rich background of deep indigo blue layered with delicate sketches of dye plants (madder root, marigold, indigofera) whose stems transform into hand-embroidered running stitch paths across an abstracted globe. Use crisp copperplate and naturalist serif type in warm ecru and soft terracotta. Include copy: 'Add your route to the living cloth,' followed by 'Drop-in sessions: Fri–Sun, 1 PM–5 PM' and contact 'dyestudio@greenwoodbotanical.example.com.' The tone should feel grounded, meditative, ecological, and deeply interconnected."
+    },
+    {
+      "id": "d6_m044_v000",
+      "meta_id": "d6_m044",
+      "domain": "Business & Finance",
+      "instruction": "Design a vertical educational poster for a retail bank branch titled 'Navigating Rate Shifts: HYSA vs. CD'. Target everyday retail savers seeking to optimize returns as interest rates fluctuate. Use a clean, corporate split-screen layout comparing High-Yield Savings Accounts (HYSA) and Certificates of Deposit (CD). Include copy explaining: 'Rising Rates: HYSA rates adjust upward automatically while existing CDs stay fixed. Falling Rates: CDs lock in current high yields for the full term, while HYSA returns decline.' Include fictional seminar details: 'Hosted by Apex Horizon Bank, April 14, 2027. Register at apexhorizon.example.com.' Visual requirements: Crisp dual-column infographic layout with navy blue and mint green accents, subtle upward and downward rate trendline icons, clear sans-serif typography, and a prominent bottom takeaway box on laddering cash reserves."
+    },
+    {
+      "id": "d6_m044_v001",
+      "meta_id": "d6_m044",
+      "domain": "Business & Finance",
+      "instruction": "Create a vertical poster for a university economics workshop titled 'The Yield Curve Playbook: Tactical Cash Management'. The audience is finance students and young professionals. The design must adopt a Swiss modern typography aesthetic using stark charcoal, warm cream, and signal orange. Central copy should detail: 'Variable Flexibility: HYSA captures rapid rate hikes with zero liquidity penalty. Fixed Certainty: CDs guarantee nominal yields against future central bank cuts, trading liquidity for rate insurance.' Add an illustrative central graphic representing an interest rate cycle sine wave, annotating theoretical entry points for liquid floating savings versus fixed CD terms. Bottom footer must feature event info: 'FinEd Forum, October 12, 2027. Lecture Hall B. Details at financeclub.example.com.' Keep text strictly aligned to a modular six-column grid."
+    },
+    {
+      "id": "d6_m044_v002",
+      "meta_id": "d6_m044",
+      "domain": "Business & Finance",
+      "instruction": "Produce a vertical poster for a tech-focused wealth management startup with the headline 'Master the Spread: Liquid Yield vs. Fixed Lock'. Target digital-first millennial investors. Use a dark mode aesthetic with deep obsidian background, neon cyan, and electric purple gradients. Body text must explain: 'When benchmark rates climb, HYSA accounts float yields upward instantly without locking up your capital. When rates pivot downward, multi-month or multi-year CDs shield your interest earnings from market compression.' Include a structured 2x2 comparison matrix visualizing 'Liquidity vs. Yield Protection'. Conclude with a clear call-to-action: 'Join the webinar on June 18, 2027, powered by Lumina Wealth. Visit luminawealth.example.com.' Ensure sleek futuristic sans-serif headers, clean data-node iconography, and generous negative space."
+    },
+    {
+      "id": "d6_m044_v003",
+      "meta_id": "d6_m044",
+      "domain": "Business & Finance",
+      "instruction": "Generate a vertical community workshop poster titled 'Protect Your Nest Egg Through Changing Interest Rates'. The audience is suburban families and retirees. The tone must be approachable, trustworthy, and clear, utilizing warm earth tones like terracotta, sage green, and oatmeal. Layout should feature a central scales-of-balance illustration comparing flexibility and certainty. Main copy: 'High-Yield Savings: Best for rising rate cycles; maintains daily access while your APY grows. Certificates of Deposit: Ideal before anticipated rate cuts; locks in your annual percentage yield regardless of market drops.' Add fictional contact info: 'Community Financial Guild, Saturday, May 8, 2027. Reserve your seat at cfguild.example.com.' Use friendly human-centered serif typography for headings, clear bulleted comparison cards, and a warm, inviting overall aesthetic."
+    },
+    {
+      "id": "d6_m044_v004",
+      "meta_id": "d6_m044",
+      "domain": "Business & Finance",
+      "instruction": "Design an executive-level vertical financial briefing poster titled 'Tactical Cash Allocation Across Shifting Rate Regimes'. Target high-net-worth clients and corporate treasurers. Use a minimalist luxury palette of deep slate, brushed champagne gold, and stark white. Structure the content into two distinct analytical horizontal tiers. Top tier: 'Rate Expansion Phase: HYSAs capture variable rate increases with zero lockup.' Lower tier: 'Rate Deceleration Phase: CD laddering insulates yields against rate decay.' Feature fine geometric grid lines, technical graph accents, and refined editorial typography. Include institutional disclaimer copy and meeting notice: 'Private Wealth Roundtable, September 22, 2027. RSVP at crestviewadvisors.example.com.' Avoid clutter; emphasize precision, spacious margins, and authoritative layout balance."
+    },
+    {
+      "id": "d6_m044_v005",
+      "meta_id": "d6_m044",
+      "domain": "Business & Finance",
+      "instruction": "Create a bold, retro-modern risograph-style vertical poster titled 'Ride the Rate Wave: HYSA & CD Basics'. Target first-time savers attending a public library financial literacy week. Use a high-contrast two-color palette of cobalt blue and warm sunflower yellow on textured paper. The composition should center on a dynamic stylized ocean wave graphic depicting rising and falling rate cycles. Include punchy copy blocks: 'Floating Wave: HYSA rates rise when central rates rise—keeps emergency funds fully liquid! Surf the Crest: CDs locked in at the peak preserve top yields before rates crash back down.' Include footer copy: 'Civic Financial Literacy Series, July 9, 2027. Free admission. Sign up at citylibrary.example.com.' Utilize expressive mid-century modern display lettering, textured halftone dot shading, and prominent bullet points."
+    },
+    {
+      "id": "d6_m044_v006",
+      "meta_id": "d6_m044",
+      "domain": "Business & Finance",
+      "instruction": "Draft a vertical corporate workplace wellness poster titled 'Make Cash Work Harder in Volatile Markets'. The audience consists of enterprise employees during an annual benefits fair. The visual style should be contemporary and corporate flat-art, using slate blue, soft peach, and mint green. Layout must feature a central decision-tree flow chart guiding readers: 'Expect rates to climb? HYSA keeps your cash liquid while capturing automatic yield increases. Expect rates to fall? A fixed CD secures today's peak interest rate for the long haul.' Place a prominent note on 'Laddering Strategy: Combining both accounts for balancing liquidity and yield.' Conclude with footer copy: 'Employee Lunch & Learn, March 24, 2027. Host: Vanguard HR Benefits. Details at workwell.example.com.' Ensure balanced card containers and clean legibility."
+    },
+    {
+      "id": "d6_m044_v007",
+      "meta_id": "d6_m044",
+      "domain": "Business & Finance",
+      "instruction": "Develop a technical vertical advisory poster for independent brokers titled 'Optimizing Yield Capture Across Rate Transitions'. Audience: licensed investment advisors and financial planners. The style should be technical and analytical, featuring a deep petroleum teal background with precise white wireframes and technical chart motifs. Copy must articulate: 'HYSA captures upside momentum during monetary tightening cycles without term commitments. Fixed-term CDs insulate client balances against easing cycles by locking yields across 6 to 60-month tenors.' Integrate a structured comparison table detailing Liquidity, Yield Stability, and Rate Sensitivity. Display footer text: 'Advisory Summit 2027 | Chicago Financial Center, August 17, 2027. Learn more at capitalbrief.example.com.' Utilize monospaced subheadings, sharp data callouts, and clean technical vector lines."
+    },
+    {
+      "id": "d6_m044_v008",
+      "meta_id": "d6_m044",
+      "domain": "Business & Finance",
+      "instruction": "Design a vertical geometric Bauhaus-inspired poster titled 'Float or Lock: Cash Yield Dynamics'. Target creative professionals looking for smart cash management principles. Use a primary color palette featuring cadmium red, ultramarine blue, and warm cream with heavy geometric shapes like circles, arcs, and diagonals representing economic shifts. Typographic hierarchy should feature massive sans-serif headers. Informational copy: 'FLOAT: High-Yield Savings Accounts adjust dynamically. When baseline interest rises, your yield captures the upside. LOCK: Certificates of Deposit seal your return. When market rates fall, your interest remains untouched.' Include bottom event details: 'Designers & Dollars Workshop, November 5, 2027. Hosted by Metro Creative Collective at metrocollective.example.com.' Keep shapes bold, layout strictly structured yet artistic, with high typographic tension."
+    },
+    {
+      "id": "d6_m044_v009",
+      "meta_id": "d6_m044",
+      "domain": "Business & Finance",
+      "instruction": "Create a sleek vertical transit kiosk poster for an airport business lounge titled 'Lock In or Float Up? The Cash Strategy Matrix'. The audience is traveling executives and entrepreneurs. Design should feature a high-contrast dark aesthetic with charcoal gray, brilliant white, and vivid lime green highlights. The core graphic is a clean 2x2 matrix plotting Rate Trend (Rising vs. Falling) against Access Needs (Liquid vs. Locked). Body copy: 'Rising Environment: High-yield savings capture instant yield gains with immediate access. Peaking Environment: CDs lock premium yields before central bank cuts reduce returns.' Bottom callout bar reads: 'Download the 2027 Cash Allocation Blueprint at horizoncapital.example.com. Horizon Capital Management.' Ensure high-visibility typography, crisp card borders, and an authoritative, sophisticated airport advertising feel."
+    },
+    {
+      "id": "d6_m047_v000",
+      "meta_id": "d6_m047",
+      "domain": "Business & Finance",
+      "instruction": "Create a vertical financial announcement poster for institutional investors titled 'Capital Refined, Future Secured'. The poster announces Meridian Holdings' landmark $1.2B debt refinancing program via Series A Green Bonds, successfully reducing corporate WACC. Include bullet points: 'Tranche A: 7-Year Maturity at 3.85%', 'Tranche B: 12-Year Maturity at 4.20%', and contact 'ir@meridian-example.com'. Layout must feature a prominent header, an elegant three-part financial breakdown card, and a minimalist footer with verification stamps. Adopt an executive institutional tone with a deep navy blue background, crisp ivory typography, and subdued emerald foil line accents. Use a clean geometric sans-serif typeface and avoid clutter, reserving 40% of the surface for breathing room."
+    },
+    {
+      "id": "d6_m047_v001",
+      "meta_id": "d6_m047",
+      "domain": "Business & Finance",
+      "instruction": "Design a high-impact vertical investor poster for Vantage Infrastructure Corp titled 'Decarbonizing the Balance Sheet'. Key text highlights a comprehensive debt restructuring replacing legacy high-yield credit facilities with inaugural Sustainability-Linked Green Bonds, trimming WACC by a projected 95 basis points. Include copy: 'Total Issuance: $850 Million', 'Framework Certified by Second-Party Opinion', 'Settlement Date: April 14, 2027', and 'investors@vantagecorp-example.com'. Use an industrial brutalist aesthetic with high-contrast slate gray, stark white, and vibrant pine green. Incorporate a technical isometric wireframe of a renewable facility as a low-opacity watermark, with heavy tabular data blocks and bold grotesque typography."
+    },
+    {
+      "id": "d6_m047_v002",
+      "meta_id": "d6_m047",
+      "domain": "Business & Finance",
+      "instruction": "Produce a sleek, Swiss-style vertical poster titled 'The Cost of Capital, Reimagined' announcing Solis Energy’s 2027 Green Debt Refinancing. The copy highlights: 'Retiring $600M in legacy senior notes', 'Issuing $750M Green Senior Notes due 2034', and 'Optimizing weighted average cost of capital to fund clean-grid expansion'. Add contact line: 'treasury@solisenergy-example.com'. Organize content using an asymmetric 12-column grid. Visual tone should be modern, rational, and transparent. The color palette must feature off-white background, deep charcoal text, and bright botanical green graphic indicators. Include a distinct callout badge summarizing 'WACC Compression & ESG Alignment'. Ensure generous margins and strict typographical hierarchy."
+    },
+    {
+      "id": "d6_m047_v003",
+      "meta_id": "d6_m047",
+      "domain": "Business & Finance",
+      "instruction": "Design a vertical corporate town-hall poster for Novus Tech Group titled 'Financing Sustainable Growth'. Announce the corporate treasury’s completion of its $500M convertible green bond offering, successfully refinancing higher-coupon debt to drive down blended WACC. Prominent details must include: 'Coupon: 2.125% Due 2032', 'Proceeds Dedicated to Zero-Emission Data Centers', and 'Effective: June 2027'. The visual style should emulate a premium dark-mode interface: deep obsidian background, sharp neon-emerald accents, and clean sans-serif type. Include a stylized timeline graphic showing debt maturity extensions. Conclude with internal contact 'finance-desk@novustech-example.com' and a small disclaimer box along the bottom."
+    },
+    {
+      "id": "d6_m047_v004",
+      "meta_id": "d6_m047",
+      "domain": "Business & Finance",
+      "instruction": "Create an editorial vertical poster for Kestrel Logistics REIT titled 'Portfolio Optimization Through Green Capital'. Announce the successful refinancing of $1.1B in bank term loans using oversubscribed Green Eurobonds, yielding significant WACC reduction across core logistics hubs. Key copy points: 'Triple-Tranche Green Notes (5yr, 8yr, 10yr)', 'Rated A- by Primary Agencies', and 'Offering Circular at kestrel-reit-example.com'. Style should evoke high-end financial journalism: warm cream paper texture, deep forest green and burnished brass palette, and refined transitional serif headings paired with clean sans-serif data tables. Structure the layout with an illustrative central comparative yield curve diagram and a structured lower summary grid."
+    },
+    {
+      "id": "d6_m047_v005",
+      "meta_id": "d6_m047",
+      "domain": "Business & Finance",
+      "instruction": "Develop a clean corporate vertical poster titled 'Lowering Hurdles, Powering Transition' for Pacific Horizon Maritime. The announcement covers a $900M green bond issuance replacing legacy syndicated loans to lower overall WACC and finance fleet retrofitting. Essential copy: 'Issuance Volume: $900M', 'Maturity: October 2037', 'Green Framework Rated Dark Green', and 'Direct inquiries to capitalmarkets@pacifichorizon-example.com'. Visual aesthetic should combine maritime motifs with financial rigor: deep oceanic navy, seafoam green accents, and crisp white typography. Employ bold diagonal dividers that separate key transaction metrics from narrative copy, maintaining an authoritative, institutional look with no decorative distractions."
+    },
+    {
+      "id": "d6_m047_v006",
+      "meta_id": "d6_m047",
+      "domain": "Business & Finance",
+      "instruction": "Draft a vertical financial poster titled 'Strategic Refinancing / Sustainable Horizon' for Ardent Chemical Holdings. The purpose is to communicate to rating agencies and debtholders how the new $450M Green Bond issuance successfully compresses corporate WACC while funding circular-economy initiatives. Key elements to display: 'Legacy Debt Retired: 6.50% Coupon', 'New Green Bond: 3.90% Fixed Coupon', 'Maturity: August 2027', and 'investorrelations@ardentchem-example.com'. Design should be ultra-minimalist Scandinavian: expansive light-gray canvas, deep graphite typography, and subtle sage-green metric boxes. Organize the data with large numerical callouts in the upper half and a neat three-column narrative structure below."
+    },
+    {
+      "id": "d6_m047_v007",
+      "meta_id": "d6_m047",
+      "domain": "Business & Finance",
+      "instruction": "Construct a vertical executive presentation poster titled 'Capital Evolution' for Sterling Commercial Trust. The brief announces the closing of a $650M dual-tranche green bond offering aimed at refinancing short-term credit facilities and lowering portfolio WACC. Key text blocks must include: 'Tranche I: $350M @ 3.45% Due 2031', 'Tranche II: $300M @ 3.95% Due 2035', and 'Inquiries: debtcapital@sterlingtrust-example.com'. The visual theme is Wall Street heritage meets sustainability: rich dark olive background, crisp bone-white lettering, and muted bronze borders. Use elegant typography with a formal grid layout, featuring an abstract engraved-style emblem of an oak branch interwoven with illustrative geometric financial charts."
+    },
+    {
+      "id": "d6_m047_v008",
+      "meta_id": "d6_m047",
+      "domain": "Business & Finance",
+      "instruction": "Design a contemporary vertical poster titled 'A Greener Balance Sheet' for Aethelgard Consumer Brands. The poster announces the enterprise's strategic debt swap: issuing €500M in Green Senior Bonds to retire legacy revolving credit facilities, driving down corporate WACC. Include highlighted copy: 'Sustainable Financing Framework 2027', 'Subscribed 3.2x', 'Use of Proceeds: 100% Recycled Packaging Transition', and 'contact: treasury@aethelgard-example.com'. The visual treatment should follow modern corporate minimalism: crisp alpine white backdrop, dark petrol blue text, and bright mint green data containers. Emphasize a vertical timeline graphic depicting the capital structure transformation from 2025 to 2027."
+    },
+    {
+      "id": "d6_m047_v009",
+      "meta_id": "d6_m047",
+      "domain": "Business & Finance",
+      "instruction": "Create a vertical civic-finance poster titled 'Investing in Sustainable Transit' for the Metropolitan Rail Authority. Announce the restructuring of capital debt through a $1.4B Green Municipal Bond offering, reducing blended WACC for regional rail electrification. Required copy: 'Pricing Date: September 2027', 'Series 2027A & 2027B Green Certificates', 'S&P Certified Green Evaluation', and 'Full prospectus at metrofinance-example.com'. Visual style should be punchy civic modernism: bold geometric sans-serif type, deep charcoal background with striking emerald and hazard-cyan accents. The hierarchy must place the bond volume front and center, supported by an illustrative clean infographic showing annual debt service savings."
+    },
+    {
+      "id": "d6_m049_v000",
+      "meta_id": "d6_m049",
+      "domain": "Business & Finance",
+      "instruction": "Create a clean vertical infographic poster titled 'The Tech Worker's ISO Playbook' aimed at startup software engineers navigating stock vesting cliffs. The design must use an analytical layout with a deep slate navy, emerald green, and warning amber color palette. Include a central decision flowchart mapping the path from grant to exercise: define the 'AMT Spread Trigger' where exercise price meets fair market value, and contrast 'Qualifying Holding Period' (two years from grant, one year from exercise) against a 'Disqualifying Disposition' (early sale taxed as ordinary income). Use segmented data cards, thin vector connector lines, and subtle grid textures. Place registration details for the October 14, 2027 workshop at the bottom with contact email equity@startup-edu.example.com."
+    },
+    {
+      "id": "d6_m049_v001",
+      "meta_id": "d6_m049",
+      "domain": "Business & Finance",
+      "instruction": "Design a high-contrast, Swiss-style vertical poster titled 'Demystifying Equity: ISOs, AMT, & Timing' for senior tech leads facing liquidity events. The visual style should feature strict modular grid alignment, heavy sans-serif typography, and a stark palette of charcoal, off-white, and bright vermilion red. Feature three structured typographic blocks: '1. The Exercise Gap' explaining the Alternative Minimum Tax on unrealized gains, '2. The Disqualifying Sale' detailing the shift to standard income rates, and '3. Liquidity Buffers' emphasizing cash reserves for tax season. Avoid decorative illustrations in favor of bold proportional rules, numbered headers, and crisp geometric data boxes. Display session details for March 18, 2027, along with tax-summit@fintech-guide.example.com."
+    },
+    {
+      "id": "d6_m049_v002",
+      "meta_id": "d6_m049",
+      "domain": "Business & Finance",
+      "instruction": "Generate a vintage 1970s instructional handbook-style vertical poster titled 'Don't Let Your Options Tax You', crafted for mid-level developers at newly public companies. Use a warm palette of mustard yellow, burnt orange, forest green, and oatmeal paper texture. Divide the layout into two columns with retro line art of stock certificates and tax scales. Include clear copy: 'Step 1: Exercise & Hold triggers the Alternative Minimum Tax on paper spread. Step 2: Selling before the one-year mark creates a Disqualifying Disposition, taxed as ordinary wage income. Step 3: Consider cash reserves before exercise.' Feature a prominent bottom banner announcing the Fall Equity Clinic on September 22, 2027, with inquiries directed to hr-equity@techcorpplan.example.com."
+    },
+    {
+      "id": "d6_m049_v003",
+      "meta_id": "d6_m049",
+      "domain": "Business & Finance",
+      "instruction": "Create a neo-brutalist tech poster titled 'SYS_CALL: UNLOCK_EQUITY' targeting Silicon Valley engineers and tech specialists. The visual tone must be stark and terminal-inspired, utilizing acid green, pure white, and pitch black with monospace typography and thick box borders. Structure the poster as code documentation: 'IF exercise_price < FMV THEN calculate_AMT_liability; ELSE proceed.' Below, explain disqualifying dispositions as an unhandled exception that resets preferential long-term capital gains back to ordinary income tax brackets. Incorporate ASCII-inspired dividing lines, high-contrast warning badges, and a bold footer advertising an interactive Q&A session on November 12, 2027. Contact details should state equity-ops@terminal-tax.example.com."
+    },
+    {
+      "id": "d6_m049_v004",
+      "meta_id": "d6_m049",
+      "domain": "Business & Finance",
+      "instruction": "Design an elegant editorial vertical poster titled 'The Equity Paradox: Navigating ISOs Without the Tax Shock' for tech professionals and startup founders. The tone should be sophisticated and modern, using terracotta, muted sage green, deep midnight blue, and cream. The layout requires a central abstract illustration of balanced geometric scales representing paper gains versus liquid tax burdens. Prominently display key educational points: explaining how Alternative Minimum Tax impacts unmonetized exercise spread, the mandatory holding periods to secure long-term capital gains, and the tax implications of a disqualifying disposition during market downturns. Include event details for May 5, 2027, and RSVP information at options@womenintech-tax.example.com."
+    },
+    {
+      "id": "d6_m049_v005",
+      "meta_id": "d6_m049",
+      "domain": "Business & Finance",
+      "instruction": "Produce an isometric vector educational poster titled 'Mapping Your Stock Options' tailored for employees at growth-stage tech unicorns. The visual aesthetic should feature an isometric pathway winding from top to bottom against a soft indigo background, accented with cyan, coral, and white. Each stop along the path represents a tax checkpoint: 'Vesting Cliff', 'Exercise Point (Warning: AMT liability triggers on paper gains)', and a fork in the road comparing 'Qualified Disposition' with 'Disqualifying Disposition'. Use floating 3D icons, clean callout cards, and clear hierarchy leading to a bottom registration block for the Annual Equity Clinic on April 22, 2027, contacting clinic@equitypath.example.com."
+    },
+    {
+      "id": "d6_m049_v006",
+      "meta_id": "d6_m049",
+      "domain": "Business & Finance",
+      "instruction": "Draft a minimalist typographic vertical poster titled 'Clarity in Equity' aimed at product managers and remote tech workers. The aesthetic must reflect Nordic minimalism with generous negative space, crisp black ink on an off-white background, and a single crimson circular accent. Present three quiet, precise statements: '1. Exercising incentive stock options triggers AMT on the spread, creating immediate liability on paper wealth. 2. Selling within twelve months triggers a disqualifying disposition, forfeiting capital gains treatment. 3. Timing liquidity to tax deadlines is a common strategy.' Separate points with hairline horizontal rules. Include equity seminar details for June 18, 2027, with contact email seminar@clearwealth.example.com."
+    },
+    {
+      "id": "d6_m049_v007",
+      "meta_id": "d6_m049",
+      "domain": "Business & Finance",
+      "instruction": "Design a blueprint-style technical schematic vertical poster titled 'ISO Architecture & Tax Mechanics' aimed at backend developers and systems engineers. Use a blueprint cyan background with drafting grid lines and crisp white typography. The layout must resemble an engineering schematic, featuring flow diagrams with logic gates: 'Input: Exercise ISOs' branching into 'AMT Calculation Node (FMV minus Strike)' and 'Disposition Router'. Define the disqualifying disposition fail-safe where early sale reclassifies gains to ordinary wages. Include dimension callouts, crosshair marks, and a formal title block in the bottom right corner showing event date September 8, 2027, and contact guild@blueprint-tax.example.com."
+    },
+    {
+      "id": "d6_m049_v008",
+      "meta_id": "d6_m049",
+      "domain": "Business & Finance",
+      "instruction": "Create an internal corporate wellness bulletin vertical poster titled 'Financial Wellness Alert: Understanding Your ISOs' for engineering and product teams. The design should feel approachable and trustworthy, using corporate navy blue, soft teal, light gray, and golden yellow accents. Organize the content into three distinct rounded cards: 'Exercise Timing & AMT' explaining paper profit tax traps, 'Disqualifying Dispositions' outlining ordinary income consequences of premature selling, and 'Preparation Checklist' recommending professional tax counsel before executing options. Include an illustrated calendar icon highlighting the company-wide briefing on July 20, 2027, and direct queries to benefits@innovatecorp.example.com."
+    },
+    {
+      "id": "d6_m049_v009",
+      "meta_id": "d6_m049",
+      "domain": "Business & Finance",
+      "instruction": "Construct a dynamic Bauhaus-inspired vertical poster titled 'EXERCISE WITH CAUTION: A Tech Worker's Guide to ISOs' designed to educate tech startup employees approaching an IPO. Employ an energetic constructivist layout using primary cobalt blue, mustard yellow, stark black, and off-white. Use diagonal typographic bands and bold circular framing elements. Emphasize three core rules: 'AMT hits paper gains at exercise regardless of liquidity', 'Disqualifying dispositions surrender favorable capital gains rates', and 'Consider liquidity before vesting deadlines'. Maintain strong visual hierarchy with heavy geometric display type, high-contrast section dividers, and a bottom banner for the October 29, 2027 briefing via taxprep@bauhaus-equity.example.com."
+    },
+    {
+      "id": "d7_m032_v000",
+      "meta_id": "d7_m032",
+      "domain": "Lifestyle & Hobbies",
+      "instruction": "Create a refined vertical poster for horology collectors titled 'The Calibre Revealed: Escapements & Tension'. The workshop runs October 16, 2027, at Chronos Atelier, Zurich. Key copy: 'Master balance wheel poise, anchor escapement impulse, and mainspring power delivery in an intimate four-hour hands-on session. Micro-loupes and demagnetizers provided.' Add registration note: 'RSVP at workshop@chronos-zurich.example.com.' Design in a luxury minimalist style using deep obsidian black and brushed champagne gold. Feature a solitary, hyper-detailed vector illustration of a detached Swiss lever escapement and ruby pallet fork suspended in space. Place the title in an ultra-light tracked serif at the top, the mechanical illustration dead center with generous negative space, and practical seminar logistics aligned along the bottom margin."
+    },
+    {
+      "id": "d7_m032_v001",
+      "meta_id": "d7_m032",
+      "domain": "Lifestyle & Hobbies",
+      "instruction": "Design a technical blueprint-style vertical poster aimed at DIY hobbyists titled 'Deconstructing the Ticking Heart'. Event details: Saturday, May 8, 2027, at Detroit Horological Lab. Essential copy: 'Interactive Workshop: Regulating Beat Error, Anchor Friction, and Mainspring Torque Decay. Bring your tweezers or borrow our precision kits.' Include 'Seats limited; register at lab.example.com.' The visual style should mimic vintage cyanotype drafting paper with deep Prussian blue and crisp white drafting lines. Emphasize an exploded schematic showing mainspring barrel arbor assembly and balance cock with leader lines labeling each micro-component. Use monospaced engineering typography, structured boxed coordinate grids along the poster borders, and clear hierarchy dividing theoretical dynamics from practical bench adjustment exercises."
+    },
+    {
+      "id": "d7_m032_v002",
+      "meta_id": "d7_m032",
+      "domain": "Lifestyle & Hobbies",
+      "instruction": "Generate a striking Swiss International Typographic Style vertical poster for modern watch enthusiasts titled 'Mainspring Dynamics: A Practical Seminar'. Dates: June 12–13, 2027, hosted by the Basel Mechanical Arts Society. Key copy includes: 'Hands-on calibration of escapement geometry, hairspring breathing, and reserve torque curves. Work directly on ETA and Miyota movements.' Add contact: 'Register at basel@horologyworkshops.example.com.' Use a stark color palette of primary signal red, pure white, and jet black. The central graphic should be an abstract, geometric vector of a tightly coiled spiral mainspring expanding outward, dissected by stark grid lines. Headline text must be set in bold, oversized grotesque sans-serif spanning the top third, with bilingual German-English workshop modules organized in clean asymmetrical columns below."
+    },
+    {
+      "id": "d7_m032_v003",
+      "meta_id": "d7_m032",
+      "domain": "Lifestyle & Hobbies",
+      "instruction": "Produce an antique engraving-style vertical poster targeting pocket watch collectors titled 'Mastery of the Escapement'. The event takes place November 6, 2027, at London Horology Guild, St. Jude's Hall. Workshop copy: 'A practical day of vintage movement restoration: diagnosing pallet stone displacement, adjusting jewel endshake, and winding barrel tension.' Include: 'Reserve bench space at clockwork@antiquewatch.example.com.' Palette consists of warm parchment, aged sepia ink, and dull tarnished brass. Center a copperplate-style woodcut etching of an anchor escapement framed by an intricate Victorian acanthus leaf border. Use classic Caslon typography with decorative drop caps, displaying session times and tool requirements in centered ribbon banners beneath the central medallion illustration."
+    },
+    {
+      "id": "d7_m032_v004",
+      "meta_id": "d7_m032",
+      "domain": "Lifestyle & Hobbies",
+      "instruction": "Design a high-contrast futuristic vertical poster for contemporary microbrand collectors titled 'Zeroing Friction: Mechanical Escapements & Torque'. Date: March 20, 2027, at NeoChron Labs, Tokyo. Key copy: 'Demystifying co-axial escapements, silicone hairsprings, and non-linear torque curves through hands-on timing-machine regulation.' Registration link: 'tickets@neochron.example.com.' The aesthetic is dark cyberpunk horology: pitch black backdrop accented by glowing electric cyan, laser lavender, and stark white. Illustrate a wireframe 3D cutaway of a modern skeletonized watch movement focusing on the escape wheel tooth interacting with synthetic jewels. Use a clean technical sans-serif with HUD-style bracketed metadata, numeric dial graduations framing the canvas, and bold vertical title typography hugging the left edge."
+    },
+    {
+      "id": "d7_m032_v005",
+      "meta_id": "d7_m032",
+      "domain": "Lifestyle & Hobbies",
+      "instruction": "Create an artisanal, warm-toned vertical poster for craft enthusiasts titled 'Under the Loupe: The Mechanics of Time'. Workshop date: April 17, 2027, at Portland Craftsmen Collective. Workshop copy: 'Learn to adjust pallet jewel depth, unbind stuck hairsprings, and measure mainspring amplitude using real bench microscopes. No prior watchmaking experience needed.' Contact: 'contact@benchcrafthorology.example.com.' The aesthetic features a warm studio feel with rich walnut brown, olive canvas, and creamy matte paper. Include a painterly gouache illustration showing a watchmaker's wooden bench viewed from above, scattered with brass tweezers, pegwood, an escapement testing jig, and a magnifying loupe catching soft golden light. Employ a rustic humanist serif typeface with soft, centered text grouping in the bottom half."
+    },
+    {
+      "id": "d7_m032_v006",
+      "meta_id": "d7_m032",
+      "domain": "Lifestyle & Hobbies",
+      "instruction": "Craft a Bauhaus-inspired constructivist vertical poster for design-minded hobbyists titled 'Form, Force & Friction: Escapement Calibration'. Workshop date: September 25, 2027, Dessau Mechanics Studio. Copy reads: 'A hands-on studio on the physics of mechanical movements. Master isochronism, gear train transmission, and barrel spring energy.' Add RSVP: 'reserve@formkraft.example.com.' Utilize a bold Bauhaus palette of mustard yellow, cobalt blue, off-white, and charcoal black. Build the visual around overlapping flat geometric shapes: a bold red circle representing the balance wheel, a blue segmented gear for the escape wheel, and dynamic black diagonal bars representing pallet levers. Typography should be stark, functional geometric sans-serif arranged perpendicularly along strong horizontal and vertical compositional axes."
+    },
+    {
+      "id": "d7_m032_v007",
+      "meta_id": "d7_m032",
+      "domain": "Lifestyle & Hobbies",
+      "instruction": "Design a dramatic chiaroscuro vertical poster for luxury watch enthusiasts titled 'The Impulse Beat: Interactive Movement Regulation'. The session takes place August 14, 2027, at Greenwich Horological Pavilion. Copy: 'Exclusive masterclass on escapement resonance, mainspring elasticity, and precision balance regulation under the guidance of master chronometer makers.' Contact details: 'guild@greenwichtime.example.com.' Color scheme comprises deep British racing green, polished rhodium silver, and intense ruby red accents. The primary visual is a dramatic macro graphic of synthetic ruby pallet jewels striking an escape wheel tooth, illuminated by a single focused studio spotlight. Place an elegant, widely-spaced modern serif title across the upper quarter, keeping the central macro composition unobstructed, with logistical details neatly organized across a silver footer rule."
+    },
+    {
+      "id": "d7_m032_v008",
+      "meta_id": "d7_m032",
+      "domain": "Lifestyle & Hobbies",
+      "instruction": "Generate an academic laboratory-style vertical poster titled 'Isochronism & Escapement Dynamics' for precision engineering students and clockmakers. Date: October 2, 2027, at Munich Technical Campus, Lab 3. Text reads: 'Hands-on laboratory workshop: measuring amplitude decay across a 48-hour barrel discharge, correcting beat error, and calculating impulse angles with digital timing equipment.' Register via: 'chronos@munich-poly.example.com.' The layout follows a crisp research format with pure white background, faint grey millimeter graph grids, and deep navy text accented with warning-amber highlights. Feature an illustrative schematic line chart mapping mainspring torque curves over time, juxtaposed with cross-sectional diagrams of club-tooth escape mechanisms. Use clean modular info-cards, monospaced data callouts, and clear typographical hierarchy."
+    },
+    {
+      "id": "d7_m032_v009",
+      "meta_id": "d7_m032",
+      "domain": "Lifestyle & Hobbies",
+      "instruction": "Create a retro 1970s technical manual vertical poster titled 'Hands-On Calibre Tuning: Taming the Spring' for vintage tool-watch restorers. Event runs July 24, 2027, hosted by Brooklyn Watch Guild, Studio 4B. Key text: 'Roll up your sleeves: learn mainspring extraction without breaking arbors, regulate loose balance springs, and balance escapement banking pins.' Sign-up copy: 'RSVP at tuning@brooklynwatch.example.com.' Design in a warm two-color Risograph print aesthetic using terracotta orange and petrol green on oatmeal flecked paper. The artwork features a stylized, slightly dithered cross-section of a mainspring barrel casing alongside an exaggerated lever escapement click-spring. Utilize chunky, friendly slab-serif display headers, bold horizontal rule dividers, and a nostalgic circular workshop badge in the upper right corner."
+    },
+    {
+      "id": "d7_m073_v000",
+      "meta_id": "d7_m073",
+      "domain": "Lifestyle & Hobbies",
+      "instruction": "Create a vertical poster for a high-intensity speedcubing meetup titled 'SUB-15 PROTOCOL'. The event targets competitive teenage and young adult cubers looking to break their speed plateaus. Key text includes: 'Date: Saturday, March 13, 2027', 'Time: 2:00 PM – 6:00 PM', 'Location: Neon Hub Gaming Lounge, 5th Floor', 'Featuring: Advanced F2L intuition, memory palace methods for 57 OLLs, and high-cadence finger-trick drills', and 'Register at speedcube.example.com'. Style should evoke a cyberpunk esports tournament with a dark grid background, glowing cyan and hot magenta neon highlights, and futuristic sans-serif typography. The primary graphic should depict a dynamic, partially rotated 3D cube emitting neon light trails from flicked corner pieces, with structured informational panels framed below."
+    },
+    {
+      "id": "d7_m073_v001",
+      "meta_id": "d7_m073",
+      "domain": "Lifestyle & Hobbies",
+      "instruction": "Design a vertical event poster with a vibrant 1980s Memphis design aesthetic titled 'TWIST & SOLVE: The Speedcubing Clinic'. Target audience is university students and casual puzzle hobbyists wanting practical techniques to beat their personal bests. Copy must state: 'April 10, 2027 | 10:00 AM – 1:00 PM', 'Student Union Hall, Room 402', 'Learn fluid index-flicks, double-flick U2 triggers, and mnemonic association for fast PLL execution', and 'RSVP: cubingclub.example.com'. Visuals must feature playful pastel turquoise, warm melon pink, and sunny yellow geometric patterns, squiggles, and floating Rubik's cube fragments with motion arrows. Use bold slab-serif headlines, angled text blocks, and clean white badges to clearly delineate event details against the decorative background."
+    },
+    {
+      "id": "d7_m073_v002",
+      "meta_id": "d7_m073",
+      "domain": "Lifestyle & Hobbies",
+      "instruction": "Generate a minimalist Swiss-style vertical poster titled 'ALGORITHM LAB // 01'. The audience is design-oriented professionals and analytical hobbyists seeking systematic speed-reduction methods. Required text: 'Date: May 8, 2027', 'Time: 15:00 – 18:00', 'Venue: Metro Makerspace, 104 Pine Street', 'Curriculum: Ergonomic finger-trick execution, regrip elimination, and spaced-repetition algorithm retention', and 'Inquiries: algolab.example.com'. The aesthetic must be strictly modernist with a white and charcoal monochrome palette accented solely by electric cobalt blue. Use a rigorous asymmetrical grid, crisp Helvetica typography, and an abstract, deconstructed vector diagram showing the mechanical rotational axes and fingertip contact vectors of a speedcube rather than a literal toy illustration."
+    },
+    {
+      "id": "d7_m073_v003",
+      "meta_id": "d7_m073",
+      "domain": "Lifestyle & Hobbies",
+      "instruction": "Design a high-energy athletic vertical poster for an intensive weekend workshop titled 'APEX ROTATION: Speedcubing Masterclass'. Aimed at ambitious youth speedcubers preparing for regional competitions. Copy includes: 'June 19, 2027 | 1:00 PM to 5:00 PM', 'Apex Arena, Sector 4', 'Topics: Muscle-memory trigger sets, blindfold algorithm encoding, and high-TPS finger dexterity', and 'Secure your timer mat: apexsolve.example.com'. Use an energetic diagonal split composition with a fiery palette of charcoal, vivid orange, and stark white. Visuals should feature an impactful vector illustration of two hands executing an explosive fingertip turn on a speedcube with bold kinetic speed lines. Typography should be bold, italicized, and condensed to convey extreme velocity."
+    },
+    {
+      "id": "d7_m073_v004",
+      "meta_id": "d7_m073",
+      "domain": "Lifestyle & Hobbies",
+      "instruction": "Create a warm, community-centered vertical poster titled 'The Saturday Scramble' welcoming families, kids, and neighborhood puzzle enthusiasts. Event copy: 'February 20, 2027 | 10:30 AM – 1:30 PM', 'Bean & Board Boardgame Cafe, Oakridge', 'Unlock faster solves! Friendly coaching on smooth finger turns, beginner-to-intermediate algorithm mnemonics, and stress-free timer practice', and 'Free admission | Details at scramble.example.com'. Visual tone should be cozy and inviting, using a kraft-paper textured background with warm terracotta, deep forest green, and creamy white accents. Include friendly hand-lettered display typography alongside charming, hand-drawn colored-pencil illustrations of a speedcube sitting next to a steaming mug of cocoa and a stack of colorful algorithm flashcards."
+    },
+    {
+      "id": "d7_m073_v005",
+      "meta_id": "d7_m073",
+      "domain": "Lifestyle & Hobbies",
+      "instruction": "Design an engineering blueprint-style vertical poster for an analytical meetup titled 'KINETIC LOGIC: Cubing Mechanics & Memory'. Audience is STEM students and logic puzzle enthusiasts. Key information required: 'July 24, 2027', '11:00 AM – 3:00 PM', 'TechCore Hall, Room B12', 'Focus: Finger-trick kinetic optimization, ergonomic turning physics, and algorithmic chunking strategies', and 'Sign up: kineticlogic.example.com'. The aesthetic must emulate technical cyanotype drafting paper with deep blue background and crisp white technical lines. Feature an isometric exploded-view technical drawing of a magnetic core puzzle with labeled rotational axes, callout arrows pointing to contact pads, and clean monospaced typography arranged neatly in titled specification boxes."
+    },
+    {
+      "id": "d7_m073_v006",
+      "meta_id": "d7_m073",
+      "domain": "Lifestyle & Hobbies",
+      "instruction": "Create a vertical risograph-print style poster titled 'FINGER TRICKS & FLASHCARDS' for an indie underground cubing workshop. Targeted at artistic teens and creative solvers. Poster copy: 'September 18, 2027 at 4:00 PM', 'The Art Basement, 22 Elm Street', 'Hands-on speed sessions: Master the U-perm and T-perm flick mechanics, map algorithmic visual cues, and build muscle memory. Bring your main cube!', and 'Contact: indiecube.example.com'. The design should use a two-color riso print aesthetic featuring bright sunflower yellow and warm scarlet red ink with visible dot-screen halftones and organic misregistration. Visuals must showcase a grainy, stylized collage of hands manipulating a cube, accompanied by raw, heavy grotesque typography with textured edges."
+    },
+    {
+      "id": "d7_m073_v007",
+      "meta_id": "d7_m073",
+      "domain": "Lifestyle & Hobbies",
+      "instruction": "Produce a serene, Japanese minimalist vertical poster titled 'MUSCLE & MIND: The Way of the Cube'. Geared towards adult hobbyists looking for mindful focus and mechanical precision. Text: 'October 2, 2027 | 1:30 PM – 4:30 PM', 'Zen Pavilion, Harbor Arts District', 'Master effortless fingertip mechanics, eliminate turning pauses, and retain CFOP algorithms through structured visual chunking', and 'Register: flowcube.example.com'. Visual style requires ample negative space, an off-white textured washi-paper background, deep sumi black ink lettering, and a single vermilion red circular stamp mark. The central illustration should be an elegant, single-line ink drawing of poised hands lightly holding a minimalist geometric cube, complemented by refined vertical typographic hierarchy."
+    },
+    {
+      "id": "d7_m073_v008",
+      "meta_id": "d7_m073",
+      "domain": "Lifestyle & Hobbies",
+      "instruction": "Design a bold typographic brutalist vertical poster titled 'DROP THE SECONDS' for an urban speedcubing speed-session. Target audience is young intermediate cubers wanting to break the 20-second barrier. Essential copy: 'November 13, 2027 | 12:00 PM – 4:00 PM', 'The Warehouse, Dock 7', 'Workshop modules: Zero-pause lookahead, high-efficiency finger drills, and bulletproof algorithm recall systems', and 'Reserve a station: droptheseconds.example.com'. The aesthetic must be gritty and industrial with stark black, acid lime green, and pure white. Fill the upper half with massive, distorted, wide sans-serif text resembling algorithm notation (R U R' U'). The lower section should display structured event details inside heavy utilitarian tabular borders with barcode-style accents."
+    },
+    {
+      "id": "d7_m073_v009",
+      "meta_id": "d7_m073",
+      "domain": "Lifestyle & Hobbies",
+      "instruction": "Create a vintage mid-century educational vertical poster titled 'THE SCIENCE OF THE SOLVE'. Audience is multi-generational puzzle collectors and curious learners. Poster copy reads: 'August 14, 2027 | 2:00 PM – 5:30 PM', 'Central Library Discovery Room', 'A practical seminar on neuro-mnemonic techniques for rapid algorithm recall and anatomical finger-trigger mechanics', and 'Free public admission | Learn more: sciencesolve.example.com'. The design should resemble a 1960s science museum exhibit plate, using an aged cream background, olive green, mustard yellow, and deep navy blue. Feature an elegant retro lithograph-style anatomical hand diagram illustrating index-finger flicks on an antique wooden-textured puzzle cube, accompanied by classic serif typography and neatly numbered instructional bullet points."
+    },
+    {
+      "id": "d7_m088_v000",
+      "meta_id": "d7_m088",
+      "domain": "Lifestyle & Hobbies",
+      "instruction": "Create a vintage letterpress-inspired vertical poster titled 'The Back Porch Breakdown' to gather regional acoustic musicians for an authentic bluegrass jam circle. Key copy: 'Saturday, June 12, 2027 | 2:00 PM to Dusk | Cedar Creek Mill Porch, Black Mountain, NC. Acoustic instruments only: banjo, fiddle, mandolin, flat-top guitar, upright bass. Pass the rhythm, swap hot breakdown licks, and keep old-time traditions alive. Admission is free. Details at example.com/backporch.' Design requirements: Hatch Show Print aesthetic with bold, weathered woodcut typefaces in varying weights. Include an engraved-style woodblock illustration of a five-string banjo neck overlapping mountain pine boughs. Palette should feature split-fountain printing tones: walnut brown, warm tobacco, and aged crimson over textured kraft paper. Structure with strong vertical typographic stacking and antique printer's rule borders."
+    },
+    {
+      "id": "d7_m088_v001",
+      "meta_id": "d7_m088",
+      "domain": "Lifestyle & Hobbies",
+      "instruction": "Design an energetic, screen-printed vertical gig poster promoting 'Circle & Strum: Community Bluegrass Jam' targeting amateur bedroom pickers ready to play with others. Essential copy: 'Third Sunday Monthly | Launching April 18, 2027 | 4:00 PM – 7:00 PM | High Holler Brewery Lawn. All speeds welcome: Slow-pitch circle on the patio, lightning breakdown circle by the fire pit. Bring your porch chops! Contact: jam@example.com.' Layout constraints: Dynamic three-color flat screenprint style using mustard yellow, forest green, and midnight navy. The visual centerpiece should feature a stylized aerial view of acoustic pickers seated in an open circle of folding chairs, with soundwaves radiating outward like tree rings. Use bold, contemporary geometric sans-serif lettering for headers and clean monospace for the event schedule, maintaining high contrast against clean off-white cardstock."
+    },
+    {
+      "id": "d7_m088_v002",
+      "meta_id": "d7_m088",
+      "domain": "Lifestyle & Hobbies",
+      "instruction": "Produce an airy, rustic vertical poster titled 'Front Porch Picker’s Circle' aimed at welcoming multi-generational porch strummers and family musicians. Key text: 'Sunday, July 11, 2027 | 1:00 PM – 5:00 PM | Sycamore Grove Pavilion. Dust off your dreadnought, resonator, or fiddle. Celebrating traditional boom-chick rhythm, fiddle tunes, and open breakdown trades. All acoustic players welcome. Registration: example.com/sycamorejam.' Visual tone: Warm cottagecore and handcrafted folk art. Include delicate watercolor illustrations of a weathered wooden porch railing entwined with flowering honeysuckle, framing an open acoustic guitar case resting on sunlit floorboards. Palette: Honey amber, soft sage green, warm cream, and sepia. Typographic hierarchy: Centered hand-lettered brush-script title paired with an elegant, readable transitional serif for schedule and venue details, surrounded by generous negative space."
+    },
+    {
+      "id": "d7_m088_v003",
+      "meta_id": "d7_m088",
+      "domain": "Lifestyle & Hobbies",
+      "instruction": "Generate a gritty, high-octane vertical poster for experienced acoustic improvisers titled 'High-Gear Breakdown Jam'. Key event details: 'Friday, August 20, 2027 | Doors at 6:30 PM | Ironclad Community Hall, Floyd, VA. Bring your fastest chops and cleanest drive. Rotating standard breakdown licks in G, A, and D. Free cider & pickers circle. RSVP at example.com/highgearjam.' Design style: Comic-book linework and dynamic hatch shading. Illustrate hands flatpicking an acoustic guitar with blurred motion lines, paired with a smoking fiddle bow to convey intense tempo and driving rhythm. Color palette: High-contrast monochrome black ink and charcoal on vibrant cadmium-orange paper with chalk-white highlights. Layout: Diagonal header placement slashing across the upper third, supported by angular, condensed display typography and high-impact boxed information blocks at the foot."
+    },
+    {
+      "id": "d7_m088_v004",
+      "meta_id": "d7_m088",
+      "domain": "Lifestyle & Hobbies",
+      "instruction": "Design a mid-century folk revival vertical poster titled 'Appalachian Strings: Open Porch Jam' in the iconic style of 1960s Folkways vinyl album jackets. Event copy: 'September 18, 2027 | 3:00 PM – 8:00 PM | Pine Ridge Barn, Asheville. Honoring traditional Carter scratch, Scruggs banjo rolls, and three-finger breakdowns. Beginners rhythm circle downstairs; open drive upstairs. Info: example.com/appalachianstrings.' Layout requirements: Strict Swiss-inspired grid balanced with playful, organic cut-paper collage silhouettes of a mandolin, flat-top guitar, and fiddle. Color scheme: Earthy two-tone duotone using raw terracotta and charcoal black against unbleached oatmeal paper. Typography: Flush-left, tightly kerned grotesque sans-serif title with small, structured paragraphs underneath, separated by fine hairline dividers to evoke historical archives and field recordings."
+    },
+    {
+      "id": "d7_m088_v005",
+      "meta_id": "d7_m088",
+      "domain": "Lifestyle & Hobbies",
+      "instruction": "Create a welcoming chalkboard-style vertical poster for 'Porch Pickers Sunday Session' inviting timid front-porch strummers to learn jamming etiquette. Key copy: 'Sunday, May 23, 2027 | 2:00 PM – 6:00 PM | Blue Heron Roasters Courtyard. Keep the rhythm rock-solid or try your first breakdown solo. Friendly tempos, supportive ear-play, and open porch vibes. Bring your acoustic strings! Details: example.com/porchpickers.' Visual style: Authentic hand-drawn chalkboard art on a dark slate-textured background. Include whimsical chalk-style illustrations of mason jar tea glasses, flying musical notes, and an acoustic soundhole with floral scrollwork. Color palette: Dusty chalk white, warm marigold yellow, and faded robin's egg blue. Hierarchy: Arched ribbon banner for the main title, central bullet points for rhythm tips, and neat, framed chalkboard lettering for venue and time."
+    },
+    {
+      "id": "d7_m088_v006",
+      "meta_id": "d7_m088",
+      "domain": "Lifestyle & Hobbies",
+      "instruction": "Produce a contemporary, minimalist Risograph-style vertical poster titled 'The Breakdown Ring' for urban acoustic players reconnecting with bluegrass roots. Key details: 'October 9, 2027 | 5:00 PM – 9:00 PM | Warehouse 4 Folk Collective, Louisville. Acoustic open circle: Traditional rhythm backing, alternating breakdown solos, and porch harmonies. All acoustic string instruments welcome. Reserve your stool: example.com/breakdownring.' Visual aesthetic: Two-color simulated Risograph overlay with intentional slight ink misregistration and stippled grain texture. Illustration: Minimalist continuous-line art showing a player's perspective looking down at their strumming hand over a guitar soundboard. Palette: Warm sunflower yellow and rich indigo blue on cream paper. Layout: Asymmetric modern arrangement with oversized lowercase display type at the top, a generous central visual field, and compact justified metadata at the bottom."
+    },
+    {
+      "id": "d7_m088_v007",
+      "meta_id": "d7_m088",
+      "domain": "Lifestyle & Hobbies",
+      "instruction": "Design a vintage 1930s WPA-style vertical national park poster titled 'Mountain Echoes Bluegrass Circle'. Key text: 'Saturday, June 26, 2027 | 12:00 PM – 6:00 PM | Stone Mountain Amphitheater Meadow. Join the open circle under the pines. Share driving rhythm chords and learn traditional breakdown licks in the open air. Hosted by Piedmont Roots Trust. Info: example.com/mountainechoes.' Aesthetic: Classic Works Progress Administration silkscreen travel poster look. Illustrate a scenic mountain ridge with towering longleaf pines framing a ring of seated pickers in silhouette against a vibrant sunset sky. Palette: Dusk violet, burnt sienna, dusty ochre, and deep evergreen. Typography: Sturdy, geometric slab-serif headers in an arch across the top border, with venue and date details integrated into a solid color footer block."
+    },
+    {
+      "id": "d7_m088_v008",
+      "meta_id": "d7_m088",
+      "domain": "Lifestyle & Hobbies",
+      "instruction": "Craft a rugged Americana vertical poster titled 'Timber Creek Porch Jam' celebrating blue-collar porch musicians and weekend flatpickers. Necessary copy: 'Saturday, July 24, 2027 | 1:00 PM 'til the strings snap | Old Timber Mill Yard, Knoxville, TN. Lock in the boom-chick rhythm, trade blazing breakdown licks, and share traditional tunes. Acoustic guitars, banjos, mandolins, and fiddles only. Free kettle corn for pickers. RSVP: example.com/timbercreekjam.' Visual theme: Worn workshop textures, industrial wood grain, and denim stitch motifs. Focal art: A detailed pencil-and-ink rendering of a battle-scarred spruce-top guitar showing heavy pick wear around the pickguard. Color palette: Indigo blue, rusted iron red, tobacco brown, and bone white. Hierarchy: Bold stamp-textured block typography with circular emblem badges indicating free admission and food."
+    },
+    {
+      "id": "d7_m088_v009",
+      "meta_id": "d7_m088",
+      "domain": "Lifestyle & Hobbies",
+      "instruction": "Create an atmospheric, dusk-themed vertical poster titled 'Midnight Fiddle & Banjo Breakdown' aimed at evening porch pickers and harmony singers. Key information: 'Saturday, August 14, 2027 | 7:00 PM until late | Willow Creek Farmhouse Porch. Driving breakdown licks, rolling banjo tunes, and deep front-porch grooves under lantern light. Listeners welcome, pickers honored. Bring acoustic instruments. Full tune list at example.com/midnightfiddle.' Artistic style: Ethereal and moody woodcut illustration featuring a glowing kerosene lantern hanging from weathered porch rafters, illuminating resting instrument cases and moth silhouettes. Color palette: Deep midnight navy, indigo, warm luminous lantern amber, and touches of metallic copper ink. Typographic design: Handcrafted rustic serif for the title that catches the warm amber glow, paired with crisp, clean white sans-serif for logistical copy anchored neatly at the base."
+    },
+    {
+      "id": "d7_m091_v000",
+      "meta_id": "d7_m091",
+      "domain": "Lifestyle & Hobbies",
+      "instruction": "Design an elegant, Japanese-inspired vertical poster for 'Submerged Zen: The Art of Aquascaping,' taking place May 15, 2027, at Studio Aqua in Kyoto Arts Annex (register at example.com/zen-aqua). The masterclass covers three core pillars: sculptural driftwood hardscape assembly, lush aquatic plant carpeting techniques, and balanced pressurized CO2 injection systems. Target minimalist home designers and contemplative hobbyists. Use a tranquil, wabi-sabi aesthetic with ample negative space. The visual center should feature a delicate sumi-ink and watercolor illustration of twisting bogwood draped in fine moss above an emerald carpet. Employ a palette of muted sage green, charcoal black, and warm rice-paper cream. Typography must balance a refined serif heading with clean vertical rule accents and legible, light body copy."
+    },
+    {
+      "id": "d7_m091_v001",
+      "meta_id": "d7_m091",
+      "domain": "Lifestyle & Hobbies",
+      "instruction": "Create a sleek, high-tech vertical poster targeting aquarium enthusiasts and DIY makers for 'Precision Flora: Advanced Aquascape Lab.' The workshop runs September 18, 2027, at the Seattle Innovation Hub; register at example.com/tech-scape. Key topics include structural driftwood framing principles, dense foreground carpeting with Glossostigma, and dual-stage CO2 regulator calibration for optimal plant growth. The layout should mimic an engineering blueprint or schematic, utilizing a deep navy background, electric cyan line drawings, and crisp white modular text boxes. Include technical vector wireframes of a planted aquarium setup with callouts pointing to bubble counters, diffusers, and wood anchors. Use clean monospaced subheadings paired with a sharp, contemporary geometric sans-serif title."
+    },
+    {
+      "id": "d7_m091_v002",
+      "meta_id": "d7_m091",
+      "domain": "Lifestyle & Hobbies",
+      "instruction": "Develop a warm, vintage naturalist vertical poster for 'The Living Glass: Aquatic Gardening Workshop' scheduled for October 9, 2027, at Greenleaf Conservatory (RSVP at example.com/livingglass). Designed for botanical enthusiasts and indoor plant lovers, the session covers gnarled spiderwood placement, growing thick Eleocharis hairgrass carpets, and safe carbon dioxide diffuser installation. Adopt a 19th-century botanical plate style on aged parchment paper with delicate double-line borders. The central graphic should be an intricate hand-drawn engraving of an underwater landscape with gnarled roots and rising oxygen bubbles. The color palette features deep moss green, warm raw umber, and antique cream, set with classical serif typography and ornate italicized section headers."
+    },
+    {
+      "id": "d7_m091_v003",
+      "meta_id": "d7_m091",
+      "domain": "Lifestyle & Hobbies",
+      "instruction": "Produce a bright, modern Scandinavian vertical poster promoting 'Urban Waters: Crafting Tabletop Ecosystems' on June 12, 2027, at Nordic Craft Studio, Austin. Tickets are available at example.com/urbanwaters. The workshop teaches urban apartment dwellers how to craft living rimless aquariums, focusing on balancing natural Malaysian driftwood, cultivating plush Micranthemum carpets, and operating compact CO2 injection kits. Utilize an airy, hyper-clean layout with a soft oatmeal-white background and muted olive and terracotta accents. The hero graphic is a crisp, photo-styled vector cutout of a glowing rimless glass cube filled with vibrant greenery. Typography should be understated, featuring an airy neo-grotesque sans-serif with generous kerning and clear hierarchical spacing."
+    },
+    {
+      "id": "d7_m091_v004",
+      "meta_id": "d7_m091",
+      "domain": "Lifestyle & Hobbies",
+      "instruction": "Design a dramatic, cinematic vertical poster for 'Depths & Drift: Masterclass in Planted Hardscapes,' taking place November 6, 2027, at Apex Aquatics Lounge in Denver (visit example.com/depths). Geared toward dedicated aquarists seeking competition-level results, the event covers dramatic ironwood focal layouts, high-density carpeting using dwarf baby tears, and automated solenoid CO2 dosing. Establish a moody, high-contrast visual tone with a rich black-to-midnight-green gradient. Highlight a backlit close-up illustration of underwater driftwood glowing with vibrant pearl-green plant carpets and ascending micro-bubbles. Use striking metallic gold serif lettering for the title, supported by crisp, modern condensed sans-serif body text aligned cleanly along a left-weighted margin."
+    },
+    {
+      "id": "d7_m091_v005",
+      "meta_id": "d7_m091",
+      "domain": "Lifestyle & Hobbies",
+      "instruction": "Create an approachable, indie-printmaker vertical poster for 'Green Under Glass: Community Aquascaping Day,' happening July 24, 2027, at the Riverside Maker Space (register at example.com/greenglass). Designed for curious beginners and families, the community event covers beginner driftwood assembly, spreading lush carpet plants, and demystifying pressurized CO2 canisters and bubble counters. The visual style should emulate a playful three-color risograph print using seafoam green, burnt apricot, and warm off-white. Feature bold, hand-drawn vector illustrations of tangled branches, little aquarium scissors, and effervescent bubbles rising from leafy groundcover. Use friendly, rounded block typography for headings and a readable, open sans-serif for event schedules and details."
+    },
+    {
+      "id": "d7_m091_v006",
+      "meta_id": "d7_m091",
+      "domain": "Lifestyle & Hobbies",
+      "instruction": "Design a striking avant-garde brutalist vertical poster for 'TERRA AQUATICA // INTENSIVE WORKSHOP' on August 21, 2027, hosted at the Portland Industrial Center (portal: example.com/terra-aquatica). Aimed at modern art and design aficionados, the intensive breaks down sculptural manzanita wood geometry, micro-groundcover carpeting, and high-output industrial CO2 injection apparatus. Adopt a raw, editorial aesthetic featuring an asymmetrical grid, stark black-and-white contrast, and acid-lime green highlight blocks. Incorporate a high-grain, photocopied-style cross-section image of a planted glass tank with bold technical labels. Typography must be unapologetic and architectural, using an extra-bold grotesque sans-serif title running vertically alongside compact, justified columns of event information."
+    },
+    {
+      "id": "d7_m091_v007",
+      "meta_id": "d7_m091",
+      "domain": "Lifestyle & Hobbies",
+      "instruction": "Develop an educational, infographic-inspired vertical poster for 'Underwater Botany: The Science of Aquascaping' held March 20, 2027, at the Marine Bio Institute in Boston (details at example.com/underwater-botany). Tailored for biology students and nature hobbyists, the seminar details the golden ratio in driftwood composition, photosynthetic biology of carpeting plants, and water chemistry under CO2 gas fertilization. The layout should be structured into three distinct illustrated steps or panels against a crisp light teal backdrop. Include clean flat-vector diagrams showing root anchoring, runner propagation, and bubble diffusion paths. Pair a clean editorial serif headline with legible geometric sans-serif informational labels and small icon bullets."
+    },
+    {
+      "id": "d7_m091_v008",
+      "meta_id": "d7_m091",
+      "domain": "Lifestyle & Hobbies",
+      "instruction": "Design a refined architectural vertical poster for 'AQUA ARCHITECTURE: Living Sculptural Environments' on December 4, 2027, at The Atrium Gallery, Chicago (inquiries at example.com/aqua-arch). Aimed at interior architects and luxury home decorators, the masterclass focuses on large-scale Malaysian driftwood architecture, velvet foreground flora carpets, and fully concealed CO2 injection infrastructure. The visual tone must be ultra-sophisticated and gallery-ready, utilizing a cool slate-grey field with deep forest green and polished silver accents. Present a single, high-impact minimalist graphic: a dramatic floating driftwood layout suspended in transparent glass. Utilize an ultra-light, wide-tracked serif headline with immaculate alignment, thin hairline dividing rules, and understated, perfectly balanced event copy."
+    },
+    {
+      "id": "d7_m091_v009",
+      "meta_id": "d7_m091",
+      "domain": "Lifestyle & Hobbies",
+      "instruction": "Create a vibrant mid-century modern papercut-style vertical poster for 'Canopy Below: Hands-On Aquascaping Intensive,' taking place April 17, 2027, at The Glasshouse Collective in San Francisco (reserve a seat at example.com/canopybelow). Geared toward design-conscious terrarium and houseplant hobbyists, this practical workshop explores structural driftwood framing, cultivating dense aquatic moss carpets, and mastering pressurized CO2 injection systems. Adopt an organic cut-paper gouache collage aesthetic featuring stylized, textured vector silhouettes of gnarled branches, layered scalloped plant leaves, and playful ascending circular bubbles. The palette combines deep riverbed teal, warm mustard ochre, rich terracotta, and soft lichen green. Feature a bold, expressive retro serif header anchored at the top, balanced by clean, structured sans-serif informational blocks and delicate geometric separator dashes along the bottom third."
+    }
+  ],
+  "test_file": "data/posteragent_2944/splits/test.jsonl",
+  "test_sha256": "79c88a3804bcfd5f2b28334ca735bc31fdde0165afd0fb81f9bd134e229995ed",
+  "domains": {
+    "Technology & Innovation": 10,
+    "Science & Discovery": 20,
+    "History & Culture": 50,
+    "Education & Learning": 30,
+    "Art & Creativity": 20,
+    "Business & Finance": 30,
+    "Lifestyle & Hobbies": 40
+  },
+  "meta_groups": 20,
+  "train_test_meta_overlap": 0,
+  "batch_size": 4,
+  "refinements": 3,
+  "model_action_retries": 0,
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "max_new_tokens": 8192,
+  "max_context": 32768,
+  "generation_seed_base": 20261203,
+  "seed_rule": "20261203 + batch_index * 100 + turn_index, identical for the two models",
+  "image_provider": "gemini-3.1-flash-image",
+  "judge": "gemini-3.1-pro-preview",
+  "judge_temperature": 0.0,
+  "max_image_calls": 4096,
+  "repair_applied": false,
+  "is_paper_benchmark": false,
+  "common_processor": "models/posterAgent_v0",
+  "model_paths": {
+    "base": "models/Qwen3-VL-8B-Instruct",
+    "trained": "models/posterAgent_v0"
+  },
+  "trained_revision": "536bcd569432b6523f5a06c4d0d11f85527fa78f",
+  "infrastructure_handling": "Retry transport errors with the exact cached policy action; never replace failures with synthetic scores.",
+  "started_at_utc": "2026-12-03T07:12:08.623812+00:00",
+  "backend": "transformers 4.57.1, BF16 SDPA, batched four sequences per GPU"
+}
