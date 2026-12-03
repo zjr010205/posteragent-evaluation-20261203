@@ -70,7 +70,8 @@
 
   function renderPaperComparison() {
     const p=data.paper.models,t=data.metrics.trained;
-    const cards=[['论文：未训练基座','Qwen3-VL-8B',p.base.overall,'原文 Table 1 · GPT-5 评分'],['论文：Cold-Start','监督微调 SFT',p.cold_start.overall,'阶段上更接近我们目前的模型'],['论文：完整 PosterAgent','SFT + SARL',p.sarl.overall,'包含强化学习阶段'],['我们：posterAgent_v0','SFT · 自建 200 条测试',t.final_score,'失败计 0 · Gemini 3.1 Pro Preview']];
+    const strongest=data.paper.baselines.reduce((a,b)=>a.overall>b.overall?a:b);
+    const cards=[['论文最高 baseline',strongest.name,strongest.overall,'Table 1 的 9 个 baseline 中总体分最高'],['论文：Cold-Start','监督微调 SFT',p.cold_start.overall,'阶段上更接近我们目前的模型'],['论文：完整 PosterAgent','SFT + SARL',p.sarl.overall,'包含强化学习阶段'],['我们：posterAgent_v0','SFT · 自建 200 条测试',t.final_score,'失败计 0 · Gemini 3.1 Pro Preview']];
     $('paper-model-cards').innerHTML=cards.map(([title,stage,value,note],i)=>`<article class="paper-model-card ${i===3?'ours':''}"><h3>${esc(title)}</h3><p>${esc(stage)}</p><strong>${fmt(value,i===3?3:2)}</strong><span>${esc(note)}</span></article>`).join('');
     const rows=[...Object.entries(labels),['overall','总体均分']];
     $('paper-metrics-table').innerHTML=rows.map(([key,label])=>{
@@ -80,6 +81,10 @@
       return `<tr${key==='overall'?' class="total-row"':''}><th scope="row">${label}</th><td class="our-value">${fmt(ours,3)}</td><td>${fmt(cold)}</td><td class="paper-delta">${signed(ours-cold)}</td><td>${fmt(sarl)}</td><td class="paper-delta">${signed(ours-sarl)}</td></tr>`;
     }).join('');
     $('paper-gap-note').textContent=`总体报告数值差：我们 − 论文 Cold-Start = ${signed(t.final_score-p.cold_start.overall)}；我们 − 论文完整 SARL = ${signed(t.final_score-p.sarl.overall)}。这些差值不是同条件性能差。论文数据据项目存档的 PMLR 正式版 Table 1（第 7 页）；维度按名称对应展示，评分细则也有差异。`;
+    const methods=[...data.paper.baselines, ...['cold_start','sarl'].map(key=>({...p[key],group:'论文方法',role:p[key].stage}))];
+    $('paper-baselines-table').innerHTML=methods.map(m=>`<tr class="${m.group==='论文方法'?'paper-author-row':''}"><th scope="row">${esc(m.name)}</th><td class="method-group">${esc(m.group)}</td>${Object.keys(labels).map(key=>`<td>${fmt(m.scores[key])}</td>`).join('')}<td class="method-overall">${fmt(m.overall)}</td><td class="paper-delta">${signed(t.final_score-m.overall)}</td></tr>`).join('')+`<tr class="our-baseline-row"><th scope="row">posterAgent_v0（我们）</th><td class="method-group">本次 SFT · 不同评测条件</td>${Object.keys(labels).map(key=>`<td>${fmt(t.final_dimensions_valid_only[key]*t.final_valid_rate,3)}</td>`).join('')}<td class="method-overall">${fmt(t.final_score,3)}</td><td>—</td></tr>`;
+    const ood=data.paper.out_of_domain;
+    $('paper-baselines-ood-table').innerHTML=ood.rows.map(m=>`<tr class="${m.group==='论文方法'?'paper-author-row':''}"><th scope="row">${esc(m.name)}</th><td class="method-group">${esc(m.group)}</td>${Object.keys(ood.dimension_labels).map(key=>`<td>${fmt(m.scores[key])}</td>`).join('')}<td class="method-overall">${fmt(m.overall)}</td></tr>`).join('')+'<tr class="our-baseline-row"><th scope="row">posterAgent_v0（我们）</th><td>未评测</td><td colspan="6">该基准暂无我们的评分</td></tr>';
   }
 
   function renderCaseScores() {

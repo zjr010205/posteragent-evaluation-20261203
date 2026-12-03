@@ -9,7 +9,7 @@
   "models": {
     "base": {
       "name": "Qwen3-VL-8B",
-      "stage": "论文未训练基座",
+      "stage": "论文基座（零样本）",
       "scores": {
         "text_quality": 5.06,
         "image_quality": 6.04,
@@ -46,6 +46,319 @@
   },
   "comparability": "Different test instructions, judges, image services and training stages. Differences are differences between reported numbers, not controlled estimates of model performance gaps.",
   "paper_model_run_in_this_project": false,
+  "baselines": [
+    {
+      "name": "HunyuanImage 3.0",
+      "group": "文生图",
+      "role": "论文 baseline",
+      "open_source_as_reported": true,
+      "scores": {
+        "text_quality": 1.88,
+        "image_quality": 6.94,
+        "layout_composition": 6.61,
+        "instruction_adherence": 3.5,
+        "aesthetics_impact": 4.38
+      },
+      "overall": 4.66
+    },
+    {
+      "name": "Qwen-Image",
+      "group": "文生图",
+      "role": "论文 baseline",
+      "open_source_as_reported": true,
+      "scores": {
+        "text_quality": 2.29,
+        "image_quality": 6.52,
+        "layout_composition": 6.18,
+        "instruction_adherence": 4.1,
+        "aesthetics_impact": 4.5
+      },
+      "overall": 4.72
+    },
+    {
+      "name": "Seedream 3.0",
+      "group": "文生图",
+      "role": "论文 baseline",
+      "open_source_as_reported": false,
+      "scores": {
+        "text_quality": 2.23,
+        "image_quality": 6.96,
+        "layout_composition": 6.57,
+        "instruction_adherence": 4.1,
+        "aesthetics_impact": 4.6
+      },
+      "overall": 4.89
+    },
+    {
+      "name": "Seedream 4.0",
+      "group": "文生图",
+      "role": "论文 baseline",
+      "open_source_as_reported": false,
+      "scores": {
+        "text_quality": 5.04,
+        "image_quality": 7.24,
+        "layout_composition": 6.62,
+        "instruction_adherence": 6.34,
+        "aesthetics_impact": 6.15
+      },
+      "overall": 6.28
+    },
+    {
+      "name": "DeepSeek-V3.2",
+      "group": "(多模态)大语言模型",
+      "role": "论文 baseline",
+      "open_source_as_reported": true,
+      "scores": {
+        "text_quality": 5.14,
+        "image_quality": 5.72,
+        "layout_composition": 5.14,
+        "instruction_adherence": 4.74,
+        "aesthetics_impact": 4.95
+      },
+      "overall": 5.14
+    },
+    {
+      "name": "Kimi K2",
+      "group": "(多模态)大语言模型",
+      "role": "论文 baseline",
+      "open_source_as_reported": true,
+      "scores": {
+        "text_quality": 6.52,
+        "image_quality": 7.09,
+        "layout_composition": 6.39,
+        "instruction_adherence": 6.16,
+        "aesthetics_impact": 6.24
+      },
+      "overall": 6.48
+    },
+    {
+      "name": "Gemini 2.5 Pro",
+      "group": "(多模态)大语言模型",
+      "role": "论文 baseline",
+      "open_source_as_reported": false,
+      "scores": {
+        "text_quality": 7.38,
+        "image_quality": 7.46,
+        "layout_composition": 7.19,
+        "instruction_adherence": 7.32,
+        "aesthetics_impact": 7.2
+      },
+      "overall": 7.31
+    },
+    {
+      "name": "GPT-5",
+      "group": "(多模态)大语言模型",
+      "role": "论文 baseline",
+      "open_source_as_reported": false,
+      "scores": {
+        "text_quality": 7.34,
+        "image_quality": 7.58,
+        "layout_composition": 7.14,
+        "instruction_adherence": 7.8,
+        "aesthetics_impact": 7.3
+      },
+      "overall": 7.43
+    },
+    {
+      "name": "Qwen3-VL-8B",
+      "group": "(多模态)大语言模型",
+      "role": "论文 baseline",
+      "open_source_as_reported": true,
+      "scores": {
+        "text_quality": 5.06,
+        "image_quality": 6.04,
+        "layout_composition": 4.74,
+        "instruction_adherence": 4.77,
+        "aesthetics_impact": 4.76
+      },
+      "overall": 5.08
+    }
+  ],
+  "out_of_domain": {
+    "table": "Table 2",
+    "pdf_page": 8,
+    "evaluator": "GPT-4V",
+    "benchmark": "外部域外图形设计基准",
+    "dimension_labels": {
+      "design_layout": "设计与布局",
+      "content_relevance": "内容相关性",
+      "typography_color": "字体与配色",
+      "graphics_images": "图形与图像",
+      "innovation_originality": "创新与原创性"
+    },
+    "rows": [
+      {
+        "name": "HunyuanImage 3.0",
+        "group": "文生图",
+        "role": "论文 baseline",
+        "scores": {
+          "design_layout": 7.67,
+          "content_relevance": 6.74,
+          "typography_color": 6.54,
+          "graphics_images": 8.6,
+          "innovation_originality": 6.36
+        },
+        "overall": 7.18
+      },
+      {
+        "name": "Qwen-Image",
+        "group": "文生图",
+        "role": "论文 baseline",
+        "scores": {
+          "design_layout": 7.26,
+          "content_relevance": 6.8,
+          "typography_color": 6.38,
+          "graphics_images": 8.1,
+          "innovation_originality": 5.89
+        },
+        "overall": 6.88
+      },
+      {
+        "name": "Seedream 3.0",
+        "group": "文生图",
+        "role": "论文 baseline",
+        "scores": {
+          "design_layout": 7.64,
+          "content_relevance": 6.66,
+          "typography_color": 6.83,
+          "graphics_images": 8.57,
+          "innovation_originality": 6.1
+        },
+        "overall": 7.16
+      },
+      {
+        "name": "Seedream 4.0",
+        "group": "文生图",
+        "role": "论文 baseline",
+        "scores": {
+          "design_layout": 7.8,
+          "content_relevance": 7.68,
+          "typography_color": 7.43,
+          "graphics_images": 8.39,
+          "innovation_originality": 6.04
+        },
+        "overall": 7.47
+      },
+      {
+        "name": "DeepSeek-V3.2",
+        "group": "(多模态)大语言模型",
+        "role": "论文 baseline",
+        "scores": {
+          "design_layout": 6.24,
+          "content_relevance": 6.7,
+          "typography_color": 5.92,
+          "graphics_images": 7.13,
+          "innovation_originality": 5.11
+        },
+        "overall": 6.22
+      },
+      {
+        "name": "Kimi K2",
+        "group": "(多模态)大语言模型",
+        "role": "论文 baseline",
+        "scores": {
+          "design_layout": 6.65,
+          "content_relevance": 7.26,
+          "typography_color": 6.32,
+          "graphics_images": 7.36,
+          "innovation_originality": 5.47
+        },
+        "overall": 6.61
+      },
+      {
+        "name": "Gemini 2.5 Pro",
+        "group": "(多模态)大语言模型",
+        "role": "论文 baseline",
+        "scores": {
+          "design_layout": 7.49,
+          "content_relevance": 7.72,
+          "typography_color": 7.3,
+          "graphics_images": 7.92,
+          "innovation_originality": 5.84
+        },
+        "overall": 7.25
+      },
+      {
+        "name": "GPT-5",
+        "group": "(多模态)大语言模型",
+        "role": "论文 baseline",
+        "scores": {
+          "design_layout": 7.85,
+          "content_relevance": 8.1,
+          "typography_color": 7.58,
+          "graphics_images": 8.43,
+          "innovation_originality": 6.2
+        },
+        "overall": 7.63
+      },
+      {
+        "name": "COLE",
+        "group": "结构化 IR 方法",
+        "role": "论文 baseline",
+        "scores": {
+          "design_layout": 6.0,
+          "content_relevance": 6.9,
+          "typography_color": 5.7,
+          "graphics_images": 6.2,
+          "innovation_originality": 5.1
+        },
+        "overall": 6.0
+      },
+      {
+        "name": "OpenCOLE",
+        "group": "结构化 IR 方法",
+        "role": "论文 baseline",
+        "scores": {
+          "design_layout": 6.3,
+          "content_relevance": 7.0,
+          "typography_color": 5.6,
+          "graphics_images": 7.1,
+          "innovation_originality": 5.3
+        },
+        "overall": 6.3
+      },
+      {
+        "name": "Qwen3-VL-8B",
+        "group": "(多模态)大语言模型",
+        "role": "论文 baseline",
+        "scores": {
+          "design_layout": 6.18,
+          "content_relevance": 6.82,
+          "typography_color": 5.98,
+          "graphics_images": 7.21,
+          "innovation_originality": 5.63
+        },
+        "overall": 6.36
+      },
+      {
+        "name": "PosterAgent (Cold-Start)",
+        "group": "论文方法",
+        "role": "论文方法",
+        "scores": {
+          "design_layout": 6.95,
+          "content_relevance": 7.3,
+          "typography_color": 6.75,
+          "graphics_images": 7.63,
+          "innovation_originality": 5.72
+        },
+        "overall": 6.87
+      },
+      {
+        "name": "PosterAgent",
+        "group": "论文方法",
+        "role": "论文方法",
+        "scores": {
+          "design_layout": 7.81,
+          "content_relevance": 8.18,
+          "typography_color": 7.6,
+          "graphics_images": 8.5,
+          "innovation_originality": 6.2
+        },
+        "overall": 7.66
+      }
+    ],
+    "our_model_evaluated": false
+  },
   "publication_url": "https://proceedings.mlr.press/v306/yu26br.html",
   "source_pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/yu26br/yu26br.pdf",
   "source_pdf_sha256": "bacb60131f18df9f1ee716b802bfbf48fcb49a440fab1532aa6d91bb26f0ddd2",
